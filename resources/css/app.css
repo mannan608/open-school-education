@@ -1099,3 +1099,32 @@ pre[class*='language-'] {
 .hero-gradient-overlay {
     background: linear-gradient(90deg, rgba(13, 82, 181, 0.94) 0%, rgba(9, 52, 117, 0.88) 45%, rgba(15, 23, 42, 0.78) 100%);
 }
+
+
+   /* Mobile: Vertical downward-pointing interlocking chevron arrows */
+    .chevron-step-1 {
+        clip-path: polygon(0% 0%, 100% 0%, 100% calc(100% - 22px), 50% 100%, 0% calc(100% - 22px));
+    }
+
+    .chevron-step-mid {
+        clip-path: polygon(0% 0%, 50% 22px, 100% 0%, 100% calc(100% - 22px), 50% 100%, 0% calc(100% - 22px));
+    }
+
+    .chevron-step-last {
+        clip-path: polygon(0% 0%, 50% 22px, 100% 0%, 100% calc(100% - 22px), 50% 100%, 0% calc(100% - 22px));
+    }
+
+    /* Desktop (md+): Horizontal right-pointing interlocking chevron arrows */
+    @media (min-width: 768px) {
+        .chevron-step-1 {
+            clip-path: polygon(0% 0%, calc(100% - 32px) 0%, 100% 50%, calc(100% - 32px) 100%, 0% 100%);
+        }
+
+        .chevron-step-mid {
+            clip-path: polygon(0% 0%, calc(100% - 32px) 0%, 100% 50%, calc(100% - 32px) 100%, 0% 100%, 32px 50%);
+        }
+
+        .chevron-step-last {
+            clip-path: polygon(0% 0%, calc(100% - 32px) 0%, 100% 50%, calc(100% - 32px) 100%, 0% 100%, 32px 50%);
+        }
+    }
