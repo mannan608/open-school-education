@@ -262,6 +262,10 @@
     @apply relative font-normal font-sans z-1 bg-neutral-50;
   }
 
+  [x-cloak] {
+    display: none !important;
+  }
+
   button,
   input,
   select,
@@ -953,74 +957,36 @@ pre[class*='language-'] {
 }
 
 
- .surface-hero {
-        background: linear-gradient(120deg, oklch(24% .045 248 / .94) 0%, oklch(30% .07 225 / .82) 55%, oklch(40% .1 60 / .55) 100%);
-    }
-
-    .surface-stats {
-        background: linear-gradient(120deg, oklch(24% .045 248 / .94) 0%, oklch(30% .07 225 / .82) 55%, oklch(40% .1 60 / .55) 100%);
-    }
+  /* ── Homepage surfaces ─────────────────────────────────────────── */
+  .surface-hero,
+  .surface-stats {
+    background:
+      radial-gradient(circle at 12% 8%, oklch(48% .13 232 / .35), transparent 45%),
+      radial-gradient(circle at 88% 92%, oklch(62% .12 65 / .22), transparent 45%),
+      linear-gradient(120deg, oklch(20% .045 248) 0%, oklch(26% .07 225) 55%, oklch(33% .09 60 / .75) 100%);
+  }
 
     .shadow-lift {
         box-shadow: 0 2px 6px oklch(24% .045 248 / .08), 0 24px 48px -20px oklch(24% .045 248 / .28);
     }
 
-    @keyframes university-left-to-right {
-        from {
-            transform: translateX(-50%);
-        }
-
-        to {
-            transform: translateX(0);
-        }
-    }
-
-    @keyframes university-right-to-left {
-        from {
-            transform: translateX(0);
-        }
-
-        to {
-            transform: translateX(-50%);
-        }
-    }
-
+    /* ── Seamless, continuous marquee ────────────────────────────
+       The track holds the exact same list twice, so a -50% shift
+       lands on an identical frame — no jump, no pause, no break. */
     @keyframes marquee {
-        0% {
-            transform: translateX(0%);
-        }
-
-        100% {
-            transform: translateX(-50%);
-        }
+        from { transform: translate3d(0, 0, 0); }
+        to   { transform: translate3d(-50%, 0, 0); }
     }
 
-    /* Enable custom animation class */
-    @keyframes marquee {
-        0% {
-            transform: translateX(0%);
-        }
-
-        100% {
-            transform: translateX(-50%);
-        }
-    }
-
-    /* Base Marquee Animation Class */
     .animate-marquee {
-        animation: marquee 50s linear infinite !important;
+        animation: marquee var(--marquee-duration, 40s) linear infinite;
+        will-change: transform;
+        backface-visibility: hidden;
     }
 
-    /* Pause when hovering the container OR any child element inside it */
-    .animate-marquee:hover,
-    .animate-marquee *:hover {
-        animation-play-state: paused !important;
-    }
-
-    @media (min-width: 640px) {
-        .animate-marquee {
-            animation: marquee 50s linear infinite !important;
-        }
+    .marquee-mask {
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+        mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
     }
 
 
