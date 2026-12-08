@@ -3,15 +3,15 @@
         activeSlide: 0,
         slides: [
             {
-                src: '/images/hero/rpl-construction-work-Studyin.webp',
+                src: '/images/hero/rpl-construction-work.webp',
                 alt: 'Modern Australian collaborative learning space with natural window light'
             },
             {
-                src: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop',
+                src: '/images/hero/health-and-community-services.webp',
                 alt: 'Contemporary architectural study lounge in Australia'
             },
             {
-                src: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2070&auto=format&fit=crop',
+                src: '/images/hero/hospitality-commercial-cookery.webp',
                 alt: 'Professionals collaborating in a bright modern Australian campus'
             }
         ],
@@ -30,7 +30,7 @@
             <img
                 :src="slide.src"
                 :alt="slide.alt"
-                class="absolute inset-0 h-full w-full object-cover object-right transition-all duration-[2200ms] ease-in-out"
+                class="absolute inset-0 h-full w-full object-contain object-right transition-all duration-[2200ms] ease-in-out"
                 :class="activeSlide === index ? 'opacity-100 scale-100' : 'opacity-0 scale-105'"
             >
         </template>

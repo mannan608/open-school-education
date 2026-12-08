@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 @import 'prismjs/themes/prism.min.css';
 @import 'tailwindcss';
 @plugin "flowbite/plugin";
@@ -15,8 +15,8 @@
 
 @theme {
   --font-*: initial;
-  --font-sans: "Public Sans", sans-serif;
-  --font-outfit: "Public Sans", sans-serif;
+  --font-sans: "Nunito", sans-serif;
+  --font-outfit: "Nunito", sans-serif;
 
   --breakpoint-*: initial;
   --breakpoint-2xsm: 375px;
@@ -260,6 +260,7 @@
   }
   body {
     @apply relative font-normal font-sans z-1 bg-neutral-50;
+    font-family: "Nunito", sans-serif;
   }
 
   [x-cloak] {
