@@ -13,18 +13,11 @@ class FrontendController extends Controller
 
     public function homePage()
     {
-        //   $industries = json_decode(
-        //     File::get(resource_path('data/categories.json')),
-        //     true
-        // );
-
         $industries = json_decode(
         file_get_contents(resource_path('data/industries.json')),
         true
     );
-
-        // return $industries;
-
+// return $industries;
         return view('frontend.pages.home.home', compact('industries'));
     }
 
