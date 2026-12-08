@@ -26,7 +26,7 @@
                                     WATCH CLIENT STORY · 2 MIN
                                 </span>
                                 <span class="font-mono text-[11px] text-amber-300">
-                                    STUDYIN AUSTRALIA
+                                    Open School AUSTRALIA
                                 </span>
                             </div>
                         </div>

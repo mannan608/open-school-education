@@ -34,7 +34,7 @@
         ],
         [
             'num' => 9,
-            'title' => 'Why STUDYIN?',
+            'title' => 'Why Open School?',
         ],
         [
             'num' => 10,
