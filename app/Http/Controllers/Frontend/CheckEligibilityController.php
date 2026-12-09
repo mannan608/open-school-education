@@ -10,55 +10,94 @@ use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Validator;
+use Illuminate\Validation\Rule;
 use Throwable;
+use Illuminate\View\View;
+
+use Illuminate\Http\RedirectResponse;
+use Symfony\Component\HttpFoundation\StreamedResponse;
+
 
 class CheckEligibilityController extends Controller
 {
-    public function index()
+     public function export(Request $request): StreamedResponse
     {
-        $industries = json_decode(
-            File::get(resource_path('data/categories.json')),
-            true
-        );
+        $request->user()->can('eligibility.list') || abort(403);
 
-        $courses = json_decode(
-            File::get(resource_path('data/courses.json')),
-            true
-        );
+        $validated = $request->validate([
+            'application_ids' => ['sometimes', 'array'],
+            'application_ids.*' => ['integer', 'distinct', 'exists:eligibility_applications,id'],
+        ]);
 
-        $coursesByIndustry = collect($industries)
-            ->mapWithKeys(fn (array $industry) => [
-                (string) $industry['id'] => collect($courses)
-                    ->where('category_slug', $industry['slug'])
-                    ->map(fn (array $course) => [
-                        'code' => $course['code'],
-                        'name' => $course['name'],
-                    ])
-                    ->values(),
-            ]);
+        $query = EligibilityApplication::query()->select(['id', 'first_name', 'last_name', 'email', 'phone', 'industry', 'qualification', 'experience_years', 'experience_location', 'has_formal_qualification', 'state'])->orderBy('id');
 
-        return view(
-            'frontend.pages.check-eligibility.index',
-            compact('industries', 'coursesByIndustry')
-        );
+        if (!empty($validated['application_ids'])) {
+            $query->whereIn('id', $validated['application_ids']);
+        }
+
+        return response()->streamDownload(function () use ($query) {
+            $output = fopen('php://output', 'w');
+            fwrite($output, "\xEF\xBB\xBF");
+            fputcsv($output, ['ID', 'First Name', 'Last Name', 'Email', 'Phone', 'Industry', 'Qualification', 'Experience Years', 'Experience Location', 'Has Formal Qualification', 'State']);
+
+            $query->chunk(500, function ($applications) use ($output) {
+                foreach ($applications as $application) {
+                    fputcsv($output, [$application->id, $application->first_name, $application->last_name, $application->email, $application->phone, $application->industry, $application->qualification, $application->experience_years, $application->experience_location, $application->has_formal_qualification, $application->state]);
+                }
+            });
+
+            fclose($output);
+        }, 'eligibility-applications-' . now()->format('Y-m-d-His') . '.csv', [
+            'Content-Type' => 'text/csv; charset=UTF-8',
+        ]);
+    }
+   public function index(Request $request): View
+    {
+         $request->user()->can('eligibility.list') || abort(403);
+         
+         $eligibilityApplications = EligibilityApplication::query()
+            ->select([
+                'id',
+                'first_name',
+                'last_name',
+                'email',
+                'phone',
+                'industry',
+                'qualification',
+                'experience_years',
+                'experience_location',
+                'has_formal_qualification',
+                'state',
+            ])
+            ->orderByDesc('id')
+            ->paginate(25)
+            ->withQueryString();
+
+        return view('backend.pages.check-eligibility.index', compact('eligibilityApplications'));
     }
 
     public function submit(Request $request): JsonResponse
     {
+        $industries = json_decode(File::get(resource_path('data/industries.json')), true) ?? [];
+        $courses = json_decode(File::get(resource_path('data/qualifications.json')), true) ?? [];
+        $industrySlugs = collect($industries)->pluck('slug')->all();
+        $qualificationNames = collect($courses)->pluck('name')->all();
+
         $validator = Validator::make($request->all(), [
             'first_name' => ['required', 'string', 'max:255'],
             'last_name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'email', 'max:255'],
             'phone' => ['required', 'string', 'max:30'],
 
-            'industry' => ['required', 'string', 'max:255'],
-            'qualification' => ['required', 'string', 'max:255'],
+            'industry' => ['required', 'string', Rule::in($industrySlugs)],
+            'qualification' => ['required', 'string', Rule::in($qualificationNames)],
             'experience_years' => [
                 'required',
                 'integer',
                 'min:0',
                 'max:50',
             ],
+            'experience_location' => ['required', 'string', Rule::in(['Australia', 'Overseas', 'Both'])],
 
             'has_formal_qualification' => [
                 'required',
@@ -77,22 +116,19 @@ class CheckEligibilityController extends Controller
         }
 
         $data = $validator->validated();
-
-        $industries = json_decode(
-            File::get(resource_path('data/categories.json')),
-            true
+        $industry = collect($industries)->firstWhere('slug', $data['industry']);
+        $course = collect($courses)->first(fn ($course) =>
+            $course['name'] === $data['qualification'] && $course['category_slug'] === $data['industry']
         );
-        $courses = json_decode(
-            File::get(resource_path('data/courses.json')),
-            true
-        );
-
-        $industry = collect($industries)->firstWhere('id', (int) $data['industry']);
-        $course = collect($courses)->firstWhere('name', $data['qualification']);
+        if (! $course) {
+            return response()->json([
+                'success' => false,
+                'message' => 'The selected qualification does not belong to that industry.',
+                'errors' => ['qualification' => ['Please select a qualification for the chosen industry.']],
+            ], 422);
+        }
         $industryName = $industry['name'] ?? $data['industry'];
-        $qualificationName = $course
-            ? "{$course['code']} {$course['name']}"
-            : $data['qualification'];
+        $qualificationName = $course['name'];
 
         /*
         |--------------------------------------------------------------------------
@@ -107,8 +143,9 @@ class CheckEligibilityController extends Controller
             'phone' => $data['phone'],
 
             'industry' => $data['industry'],
-            'qualification' => $data['qualification'],
+            'qualification' => $qualificationName,
             'experience_years' => $data['experience_years'],
+            'experience_location' => $data['experience_location'],
             'has_formal_qualification' => $data['has_formal_qualification'],
             'state' => $data['state'],
             'terms_accepted' => $data['terms_accepted'],
@@ -129,14 +166,15 @@ class CheckEligibilityController extends Controller
                 "Industry: {$industryName}\n".
                 "Qualification: {$qualificationName}\n".
                 "Experience: {$application->experience_years} years\n".
+                "Experience Location: {$application->experience_location}\n".
                 "State: {$application->state}\n".
                 'Formal Qualification: '.
                 ($application->has_formal_qualification ? 'Yes' : 'No'),
                 function ($message) {
                     $message
-                        ->to('mannan.hbdservices@gmail.com')
+                        ->to('sadman@liacollege.edu.au')
                         ->subject(
-                            'New Eligibility Application - Open School Education'
+                            'New Eligibility Submission - 999 lia College'
                         );
                 }
             );

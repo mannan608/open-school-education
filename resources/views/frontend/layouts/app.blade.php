@@ -98,13 +98,9 @@
          @yield('content')
        </div>
     </main>
-
+ @include('frontend.layouts.footer-navigation')
     @include('frontend.layouts.footer')
-@auth
-    @if (auth()->user()->student)
-        @include('frontend.layouts.mobile-navigation')
-    @endif
-@endauth
+
 
     @stack('scripts')
     <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>

@@ -7,7 +7,7 @@
 
 
     @include('frontend.pages.industry.intro')
-    @include('frontend.pages.industry.work-process')
+    @include('frontend.pages.common-section.work-process')
 
     {{-- FAQ SECTION --}}
     @include('frontend.pages.industry.faqs')
