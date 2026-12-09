@@ -8,13 +8,11 @@
 
         {{-- Background Image --}}
         <div class="absolute inset-0 -z-20">
-            <img src="{{ $industry['image'] }}" alt="{{ $industry['name'] }}" class="h-full w-full object-cover">
+            <img src="{{ asset('images/industry/automotive-retail-service.jpeg') }}" alt="{{ $industry['name'] }}" class="h-full w-full object-cover">
         </div>
 
         {{-- Brand Overlay --}}
-        <div
-            class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(2,17,38,0.88)_0%,rgba(4,25,59,0.65)_45%,rgba(13,82,181,0.35)_100%)]">
-        </div>
+     
 
         {{-- Bottom Fade --}}
         <div class="absolute inset-x-0 bottom-0 -z-10 h-32  bg-gradient-to-t from-brand-950/50 to-transparent">
@@ -313,4 +311,10 @@
 
         </div>
     </section>
+
+      {{--  Reviews --}}
+    @include('frontend.pages.common-section.reviews')
+    {{--  FINAL CTA --}}
+    @include('frontend.pages.common-section.cta')
+    @include('frontend.pages.common-section.patner')
 @endsection
