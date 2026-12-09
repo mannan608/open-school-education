@@ -3,13 +3,14 @@
         $qualifications = json_decode(file_get_contents(resource_path('data/qualifications.json')), true);
 
     @endphp
-    <header class="fixed top-0 left-0 w-full z-50 border-0  bg-white backdrop-blur-md dark:bg-neutral-900/95">
+    <header class="fixed top-0 left-0 w-full z-50 border-0  bg-white backdrop-blur-md shadow-sm dark:bg-neutral-900/95">
 
         <div class="bg-brand-100">
             <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between h-10 text-xs">
                 <div class="flex items-center gap-2">
                     <span class="text-brand-500 text-xs font-medium hidden sm:inline">Nationally Recognised Australian
                         Qualifications accredited by AQF</span>
+                       <span class="text-brand-500 text-xs font-bold inline sm:hidden">RTO : 8524</span> 
                 </div>
                 <div class="flex items-center gap-4 text-brand-500 font-bold">
                     <a href="#">How IT Work</a> |

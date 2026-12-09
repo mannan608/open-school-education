@@ -3,220 +3,192 @@
 @section('title', $course['name'])
 
 @section('content')
-    {{-- =========================================================
-    HERO SECTION
-========================================================== --}}
-    <section class="relative overflow-hidden bg-brand-50">
 
-        {{-- Small decorative color accents --}}
-        <div class="pointer-events-none absolute right-0 top-0 h-72 w-72 rounded-full bg-secondary-100/60 blur-3xl"></div>
-        <div class="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full bg-brand-100/70 blur-3xl"></div>
+<section
+    x-data="{
+        selectedQualification: 'AUR32120',
+        qualifications: [
+            { code: 'AUR32120', title: 'Certificate III in Automotive Body Repair Technology' },
+            { code: 'AUR30620', title: 'Certificate III in Light Vehicle Mechanical Technology' },
+            { code: 'AUR32420', title: 'Certificate III in Automotive Refinishing Technology' },
+        ]
+    }"
+    class="bg-brand-50 py-10 md:py-14"
+>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">      
 
-        <div class="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        {{-- Main Two-Column Layout --}}
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
 
-            <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-
-                {{-- LEFT CONTENT --}}
-                <div class="lg:col-span-7">
-
-                    {{-- Badge --}}
-                    <div
-                        class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-4 py-2 shadow-sm">
-
-                        <span class="flex h-6 w-6 items-center justify-center rounded-full bg-brand-100">
-                            <iconify-icon icon="lucide:award" class="text-sm text-brand-600"></iconify-icon>
-                        </span>
-
-                        <span class="text-[10px] font-black uppercase tracking-[0.18em] text-brand-700">
-                            Nationally Recognised Qualification
-                        </span>
-
-                    </div>
-
-
-                    {{-- Heading --}}
-                    <h1
-                        class="mt-5 max-w-3xl text-2xl font-black leading-tight tracking-tight text-brand-950 sm:text-3xl lg:text-4xl">
-
-                        {{ $course['code'] }} – {{ $course['level'] }} in
-                        <span class="text-brand-600">
-                            {{ $course['name'] }}
-                        </span>
-
+            {{-- Left Column: Title, Notice & Visual --}}
+            <div class="space-y-6 lg:col-span-7">
+                <div>
+                    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                       Automotive Body Repair Technology
                     </h1>
 
-
-                    {{-- Description --}}
-                    <p class="mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-                        {{ $course['hero_description'] }}
+                    <p class="mt-2.5 text-base text-slate-600">
+                        Trade qualification for panel beaters and vehicle structural repairers.
+                        Trade qualification for panel beaters and vehicle structural repairers.
                     </p>
-
-
-                    {{-- CTA --}}
-                    <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-
-                        <a href="#assessment-form"
-                            class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-500 px-6 py-3.5 text-sm font-extrabold text-white shadow-md shadow-brand-500/20 transition hover:bg-brand-600 hover:shadow-lg">
-
-                            <iconify-icon icon="lucide:arrow-right" class="text-lg"></iconify-icon>
-
-                            Price Match Guarantee - Inquire Now
-
-                        </a>
-
-                        <a href="{{ $course['course_url'] }}"
-                            class="inline-flex items-center justify-center gap-2 rounded-xl border border-secondary-200 bg-white px-6 py-3.5 text-sm font-bold text-secondary-700 transition hover:border-secondary-300 hover:bg-secondary-50">
-
-                            <iconify-icon icon="lucide:circle-help" class="text-lg"></iconify-icon>
-
-                            Learn More
-
-                        </a>
-
-                    </div>
-
-
-                    {{-- INFORMATION CARDS --}}
-                    <div class="mt-9 grid grid-cols-1 gap-4 sm:grid-cols-2">
-
-                        {{-- Course Info --}}
-                        <div
-                            class="rounded-2xl border border-secondary-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
-
-                            <div class="flex items-center gap-3">
-
-                                <div
-                                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary-100 text-secondary-700">
-                                    <iconify-icon icon="lucide:book-open" class="text-xl"></iconify-icon>
-                                </div>
-
-                                <h3 class="text-sm font-extrabold text-secondary-950">
-                                    Key Information
-                                </h3>
-
-                            </div>
-                            <div class="mt-5 space-y-3 text-sm">
-
-                                <div class="flex items-center justify-between gap-4">
-                                    <span class="text-slate-500">Course Code</span>
-                                    <strong class="text-slate-900">
-                                        {{ $course['code'] }}
-                                    </strong>
-                                </div>
-
-                                <div class="flex items-center justify-between gap-4">
-                                    <span class="text-slate-500">Duration</span>
-                                    <strong class="text-slate-900">
-                                        {{ $course['key_information']['duration'] }}
-                                    </strong>
-                                </div>
-
-                                <div class="flex items-center justify-between gap-4">
-                                    <span class="text-slate-500">Delivery</span>
-                                    <strong class="text-slate-900">
-                                        {{ $course['key_information']['delivery'] }}
-                                    </strong>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-
-                        {{-- RTO Info --}}
-                        <div
-                            class="rounded-2xl border border-secondary-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
-
-                            <div class="flex items-center gap-3">
-
-                                <div
-                                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary-100 text-secondary-600">
-                                    <iconify-icon icon="lucide:shield-check" class="text-xl"></iconify-icon>
-                                </div>
-
-                                <h3 class="text-sm font-extrabold text-secondary-950">
-                                    Offered By
-                                </h3>
-
-                            </div>
-
-                            <div class="mt-5 space-y-3">
-                                @foreach ($course['providers'] as $provider)
-                                    <div class="flex items-center justify-between gap-4">
-                                        <p class="text-sm font-bold text-slate-900 line-clamp-1 w-[70%]">
-                                            {{ $provider['name'] }}
-                                        </p>
-
-                                        <p class="mt-0.5 text-xs text-slate-500">
-                                            RTO: {{ $provider['rto_code'] }}
-                                        </p>
-                                    </div>
-                                @endforeach
-                            </div>
-
-
-                        </div>
-
-                    </div>
-
                 </div>
-
-                <div class="lg:col-span-5" id="assessment-form">
-                    <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 shadow-2xl border border-brand-100 relative">
-                        <div
-                            class="absolute -top-3 right-6 bg-secondary-500 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
-                            Fast & Free
+                {{-- Hero Image --}}
+                <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs">
+                    <div class="relative aspect-16/10 w-full overflow-hidden bg-slate-100">
+                        <img
+                            src="{{ asset('images/qualification/AUR32120.jpg') }}"
+                            alt="Technician sanding vehicle panel in automotive workshop"
+                            class="h-full w-full object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-medium text-white/95">
+                            <span class="rounded-lg bg-slate-950/65 px-3 py-1.5 backdrop-blur-xs">
+                                Automotive Body & Structural Repair
+                            </span>
+                            <span class="rounded-lg bg-slate-950/65 px-3 py-1.5 font-mono backdrop-blur-xs">
+                                AQF Level 3
+                            </span>
                         </div>
-
-                        <h2 class="text-xl font-extrabold text-brand-700 leading-snug">Start Your Free Assessment Today!
-                        </h2>
-                        <p class="text-xs text-slate-500 mt-1 mb-6">Find out if you qualify for RPL in 60 seconds.</p>
-
-                        <form class="space-y-4">
-                            <div>
-                                <label class="block text-xs font-bold text-brand-900 uppercase tracking-wider mb-1">Full
-                                    Name *</label>
-                                <input type="text" placeholder="Full Name *"
-                                    class="w-full px-4 py-3 rounded-lg bg-brand-25 border border-brand-200 focus:outline-none focus:ring-1 focus:ring-secondary-500 focus:bg-white text-sm transition placeholder-slate-400"
-                                    required />
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-bold text-brand-900 uppercase tracking-wider mb-1">Your
-                                    Email *</label>
-                                <input type="email" placeholder="Your Email *"
-                                    class="w-full px-4 py-3 rounded-lg bg-brand-25 border border-brand-200 focus:outline-none focus:ring-1 focus:ring-secondary-500 focus:bg-white text-sm transition placeholder-slate-400"
-                                    required />
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-bold text-brand-900 uppercase tracking-wider mb-1">Phone
-                                    Number *</label>
-                                <input type="tel" placeholder="Phone Number *"
-                                    class="w-full px-4 py-3 rounded-lg bg-brand-25 border border-brand-200 focus:outline-none focus:ring-1 focus:ring-secondary-500 focus:bg-white text-sm transition placeholder-slate-400"
-                                    required />
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-bold text-brand-900 uppercase tracking-wider mb-1">Message
-                                    (Optional)</label>
-                                <textarea rows="3" placeholder="Message (Optional)"
-                                    class="w-full px-4 py-3 rounded-lg bg-brand-25 border border-brand-200 focus:outline-none focus:ring-1 focus:ring-secondary-500 focus:bg-white text-sm transition placeholder-slate-400"></textarea>
-                            </div>
-
-                            <button type="submit"
-                                class="w-full py-3.5 px-6 rounded-lg bg-brand-500 hover:bg-brand-600 text-white font-extrabold text-sm uppercase tracking-wider transition duration-200 shadow-lg shadow-brand-500/25">
-                                Submit
-                            </button>
-                        </form>
                     </div>
                 </div>
-
+                {{-- Nationally Accredited Trust Callout (from screenshot) --}}
+                <div class="flex items-start gap-3.5 -mt-2 rounded-2xl border border-slate-200/80 bg-white px-5 py-4 shadow-2xs">
+                    <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
+                        <iconify-icon icon="lucide:shield-check" class="text-xl"></iconify-icon>
+                    </span>
+                    <div>
+                        <h3 class="text-sm font-bold text-brand-700">
+                            100% Nationally Accredited Australian Framework
+                        </h3>
+                        <p class="mt-0.5 text-xs text-slate-500">
+                            Issued exclusively by Registered Training Organisations (RTOs)
+                        </p>
+                    </div>
+                </div>
             </div>
 
-        </div>
+            {{-- Right Column: Sticky "At a Glance" Summary Card --}}
+            <aside class="lg:sticky lg:top-6 lg:col-span-5">
+                <div class="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-7">
 
-    </section>
+                    {{-- Card Header --}}
+                    <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
+                        <div>
+                            <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-brand-600">
+                                AUR32120 · Certificate III · At a Glance
+                            </p>
+                            <h2 class="mt-1 text-xl font-extrabold leading-snug text-slate-900">
+                               Qualification Fast Facts
+                            </h2>
+                        </div>
+                        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
+                            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    {{-- 3 Highlight Pills --}}
+                    <div class="mt-5 grid grid-cols-3 gap-2.5">
+                        <div class="rounded-xl border border-slate-200/80 bg-slate-50/80 p-3 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Level</span>
+                            <span class="mt-1 block text-sm font-bold text-slate-900">AQF 3</span>
+                        </div>
+
+                        <div class="rounded-xl border border-slate-200/80 bg-slate-50/80 p-3 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Units</span>
+                            <span class="mt-1 block text-xs font-bold leading-tight text-slate-900">RTO confirmed</span>
+                        </div>
+
+                        <div class="rounded-xl border border-amber-200/80 bg-amber-50/70 p-3 text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-wider text-amber-700/80">Status</span>
+                            <span class="mt-1 block text-sm font-bold text-amber-800">Interest</span>
+                        </div>
+                    </div>
+
+                    {{-- Key-Value Details --}}
+                    <dl class="mt-5 divide-y divide-slate-100 text-sm">
+                        <div class="flex items-start justify-between gap-4 py-3">
+                            <dt class="font-medium text-slate-500">Training package</dt>
+                            <dd class="max-w-[60%] text-right font-semibold text-slate-800">
+                                AUR: Automotive Retail, Service and Repair Training Package
+                            </dd>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 py-3">
+                            <dt class="font-medium text-slate-500">Unit structure</dt>
+                            <dd>
+                                <a href="https://training.gov.au" target="_blank" rel="noopener noreferrer"
+                                   class="font-semibold text-brand-600 hover:text-brand-700 hover:underline">
+                                    See training.gov.au
+                                </a>
+                            </dd>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 py-3">
+                            <dt class="font-medium text-slate-500">Delivering RTO</dt>
+                            <dd class="text-right font-semibold text-slate-800">
+                                Partner confirmed before enrolment
+                            </dd>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 py-3">
+                            <dt class="font-medium text-slate-500">Timeframe</dt>
+                            <dd class="text-right font-semibold text-slate-800">
+                                4–6 weeks (indicative)
+                            </dd>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 py-3">
+                            <dt class="font-medium text-slate-500">Fees</dt>
+                            <dd class="text-right font-semibold text-slate-800">
+                                Personalised quote before enrolment
+                            </dd>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-4 py-3">
+                            <dt class="font-medium text-slate-500">Status</dt>
+                            <dd class="text-right font-bold text-amber-700">
+                                Expressions of Interest Open
+                            </dd>
+                        </div>
+                    </dl>
+
+                    {{-- Actions --}}
+                    <div class="mt-6 space-y-3">
+                        <a
+                            href="#register-interest"
+                            class="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3.5 text-sm font-bold text-white shadow-sm transition-all hover:bg-brand-700 focus:ring-4 focus:ring-brand-500/20 focus:outline-hidden"
+                        >
+                            <span>Register Your Interest</span>
+                            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </a>
+
+                        <a
+                            href="https://training.gov.au"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex w-full items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900"
+                        >
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                            </svg>
+                            <span>View on training.gov.au</span>
+                            <span>→</span>
+                        </a>
+                    </div>
+
+                </div>
+            </aside>
+
+        </div>
+    </div>
+</section>
+
+@include('frontend.pages.industry.work-process')
+
 
 
     {{-- =========================================================
