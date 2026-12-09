@@ -86,13 +86,118 @@
                  </div>
 
                  {{-- Description Paragraph --}}
-                 <p class="max-w-xl text-base leading-8 text-slate-200/95 sm:text-lg font-normal">
+                 <p class="max-w-xl text-sm sm:text-base leading-6 text-slate-200/95 md:text-lg">
                      Develop real-world skills, earn nationally recognized credentials,
                      and receive personalized guidance to prepare for a successful and
                      rewarding career in Australia.
                  </p>
+                 {{-- Action Buttons --}}
+                 <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5 sm:pt-2">
+                     <a href=""
+                         class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-500 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-500/20 transition-all duration-300 hover:scale-[1.02] hover:bg-brand-600 hover:shadow-brand-500/30 active:scale-95 sm:w-auto sm:px-6">
+                         <span>All Qualifications</span>
+                         <iconify-icon icon="lucide:arrow-right" class="text-lg"></iconify-icon>
+                     </a>
+                      <a href=""
+                         class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-brand-800 shadow-lg transition-all duration-300 hover:scale-[1.02]  active:scale-95 sm:w-auto sm:px-6">
+                         <iconify-icon icon="lucide:clock-7" class="text-lg"></iconify-icon>
+                         <span>Free 40 Sec. RPL Skill Assessment</span>
+                     </a>
 
-                 <div class=" bg-white px-3 py-3.5 sm:px-6 mt-5 sm:mt-6 rounded-2xl max-w-sm">
+                 </div>
+
+                 {{-- <div class=" bg-white px-3 py-3.5 sm:px-6 mt-5 sm:mt-6 rounded-2xl max-w-sm">
+                     <div class="flex flex-nowrap items-center justify-center gap-3 sm:gap-6">
+
+                         <!-- Google Rating -->
+                         <div class="flex shrink-0 items-center gap-2 sm:gap-2.5">
+                             <span
+                                 class="text-base font-extrabold tracking-tight text-[#182F5A] sm:text-xl">4.9/5</span>
+
+                             <div class="flex flex-col leading-none">
+                                 <!-- 5 Stars (Lucide via Iconify) -->
+                                 <div class="flex items-center gap-0.5 text-amber-400"
+                                     aria-label="4.9 out of 5 stars on Google">
+                                     <iconify-icon icon="lucide:star"
+                                         class="h-3 w-3 fill-current sm:h-3.5 sm:w-3.5"></iconify-icon>
+                                     <iconify-icon icon="lucide:star"
+                                         class="h-3 w-3 fill-current sm:h-3.5 sm:w-3.5"></iconify-icon>
+                                     <iconify-icon icon="lucide:star"
+                                         class="h-3 w-3 fill-current sm:h-3.5 sm:w-3.5"></iconify-icon>
+                                     <iconify-icon icon="lucide:star"
+                                         class="h-3 w-3 fill-current sm:h-3.5 sm:w-3.5"></iconify-icon>
+                                     <iconify-icon icon="lucide:star"
+                                         class="h-3 w-3 fill-current sm:h-3.5 sm:w-3.5"></iconify-icon>
+                                 </div>
+
+                                 <!-- Google Wordmark -->
+                                 <span class="mt-0.5 text-xs font-bold tracking-tight sm:text-sm">
+                                     <span class="text-[#4285F4]">G</span><span class="text-[#EA4335]">o</span><span
+                                         class="text-[#FBBC05]">o</span><span class="text-[#4285F4]">g</span><span
+                                         class="text-[#34A853]">l</span><span class="text-[#EA4335]">e</span>
+                                 </span>
+                             </div>
+                         </div>
+
+                         <!-- Vertical Divider -->
+                         <div class="h-7 w-px shrink-0 bg-slate-200 sm:h-8" aria-hidden="true"></div>
+
+                         <!-- Trustpilot Rating -->
+                         <div class="flex shrink-0 items-center gap-2 sm:gap-2.5">
+                             <span
+                                 class="text-base font-extrabold tracking-tight text-[#182F5A] sm:text-xl">4.7/5</span>
+
+                             <div class="flex flex-col leading-none">
+                                 <!-- 5 Trustpilot Boxes (Lucide Star via Iconify) -->
+                                 <div class="flex items-center gap-0.5" aria-label="4.7 out of 5 stars on Trustpilot">
+                                     <span
+                                         class="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[2px] bg-[#00B67A] text-white sm:h-4 sm:w-4">
+                                         <iconify-icon icon="lucide:star"
+                                             class="h-2.5 w-2.5 fill-current"></iconify-icon>
+                                     </span>
+                                     <span
+                                         class="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[2px] bg-[#00B67A] text-white sm:h-4 sm:w-4">
+                                         <iconify-icon icon="lucide:star"
+                                             class="h-2.5 w-2.5 fill-current"></iconify-icon>
+                                     </span>
+                                     <span
+                                         class="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[2px] bg-[#00B67A] text-white sm:h-4 sm:w-4">
+                                         <iconify-icon icon="lucide:star"
+                                             class="h-2.5 w-2.5 fill-current"></iconify-icon>
+                                     </span>
+                                     <span
+                                         class="inline-flex h-3.5 w-3.5 items-center justify-center rounded-[2px] bg-[#00B67A] text-white sm:h-4 sm:w-4">
+                                         <iconify-icon icon="lucide:star"
+                                             class="h-2.5 w-2.5 fill-current"></iconify-icon>
+                                     </span>
+                                     <span
+                                         class="relative inline-flex h-3.5 w-3.5 items-center justify-center overflow-hidden rounded-[2px] bg-slate-200 text-white sm:h-4 sm:w-4">
+                                         <span class="absolute inset-y-0 left-0 w-3/4 bg-[#00B67A]"></span>
+                                         <iconify-icon icon="lucide:star"
+                                             class="relative z-10 h-2.5 w-2.5 fill-current"></iconify-icon>
+                                     </span>
+                                 </div>
+
+                                 <!-- Trustpilot Brand -->
+                                 <span
+                                     class="mt-0.5 inline-flex items-center gap-1 text-[11px] font-bold tracking-tight text-slate-800 sm:text-xs">
+                                     <iconify-icon icon="lucide:star"
+                                         class="h-3 w-3 fill-current text-[#00B67A] sm:h-3.5 sm:w-3.5"></iconify-icon>
+                                     <span>Trustpilot</span>
+                                 </span>
+                             </div>
+                         </div>
+
+                     </div>
+                 </div> --}}
+
+             </div>
+
+             {{-- Right Column Completely Empty & Open to Showcase the Background Photography --}}
+             <div class="hidden lg:block lg:col-span-6 h-full" aria-hidden="true">
+                 <div class="px-8 pt-11 pb-8  absolute bottom-0 right-0">                    
+
+                     <div class=" bg-white px-3 py-3.5 sm:px-6 mt-5 sm:mt-6 rounded-2xl max-w-sm">
                      <div class="flex flex-nowrap items-center justify-center gap-3 sm:gap-6">
 
                          <!-- Google Rating -->
@@ -177,10 +282,8 @@
                      </div>
                  </div>
 
+                 </div>
              </div>
-
-             {{-- Right Column Completely Empty & Open to Showcase the Background Photography --}}
-             <div class="hidden lg:block lg:col-span-6" aria-hidden="true"></div>
 
          </div>
      </div>

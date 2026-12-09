@@ -1,0 +1,164 @@
+[
+    {
+        "name": "Automotive Electrical Technology",
+        "slug": "certificate-iii-in-automotive-electrical-technology-aur30320",
+        "code": "AUR30320",
+        "industry": "automotive-retail-service",
+        "level": "Certificate III",
+        "image": "/industry/automotive/AUR30320.jpg",
+        "short_description": "This qualification reflects the role of individuals who perform a broad range of tasks on a variety of light vehicles in the automotive retail, service and repair industry."
+    },
+    {
+        "name": "Light Vehicle Mechanical",
+        "slug": "certificate-iii-in-light-vehicle-mechanical-aur30620",
+        "code": "AUR30620",
+        "industry": "automotive-retail-service",
+        "level": "Certificate III",
+        "image": "/industry/automotive/AUR30620.jpg",
+        "short_description": "This qualification reflects the role of individuals who perform a broad range of tasks on a variety of light vehicles in the automotive retail, service and repair industry."
+    },
+    {
+        "name": "Automotive Mechanical Diagnosis",
+        "slug": "automotive-mechanical-diagnosis-aur40226",
+        "code": "AUR40226",
+        "industry": "automotive-retail-service",
+        "level": "Certificate IV",
+        "image": "/industry/automotive/AUR40226.jpg",
+        "short_description": "This qualification reflects the role of individuals who perform a broad range of tasks on a variety of light vehicles in the automotive retail, service and repair industry."
+    },
+    {
+        "name": "Diploma of Automotive Technology",
+        "slug": "certificate-iv-in-automotive-technology-aur50216",
+        "code": "AUR50216",
+        "industry": "automotive-retail-service",
+        "level": "Certificate IV",
+        "image": "/industry/automotive/AUR50216.jpg",
+        "short_description": "This qualification reflects the role of individuals who perform a broad range of tasks on a variety of light vehicles in the automotive retail, service and repair industry."
+    },
+    {
+        "name": "Business Services",
+        "slug": "certificate-iii-in-business-bsb30120",
+        "code": "BSB30120",
+        "industry": "business-services",
+        "level": "Certificate III",
+        "image": "/industry/business/BSB30120.jpg",
+        "short_description": "This qualification reflects the role of individuals in a variety of Business Services job roles."
+    },
+    {
+        "name": "Professional in Business",
+        "slug": "certificate-iv-in-business-bsb40120",
+        "code": "BSB40120",
+        "industry": "business-services",
+        "level": "Certificate IV",
+        "image": "/industry/business/BSB40120.jpg",
+        "short_description": "This qualification reflects the role of individuals in a variety of Business Services job roles."
+    },
+    {
+        "name": "Human Resource Management",
+        "slug": "certificate-iv-in-human-resource-management-bsb40420",
+        "code": "BSB40420",
+        "industry": "business-services",
+        "level": "Certificate IV",
+        "image": "/industry/business/BSB40420.jpg",
+        "short_description": "This qualification reflects the role of individuals who provide leadership and support strategic direction in the human resources activities of an organisation. Their knowledge base may be highly specialised or broad within the human resources field."
+    },
+    {
+        "name": "Leadership and Management",
+        "slug": "certificate-iv-in-leadership-and-management-bsb40520",
+        "code": "BSB40520",
+        "industry": "business-services",
+        "level": "Certificate IV",
+        "image": "/industry/business/BSB40520.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply project management skills and knowledge in a variety of contexts, across a number of industry sectors."
+    },
+    {
+        "name": "Project Management Practice",
+        "slug": "certificate-iv-in-project-management-practice-bsb40920",
+        "code": "BSB40920",
+        "industry": "business-services",
+        "level": "Certificate IV",
+        "image": "/industry/business/BSB40920.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply project management skills and knowledge in a variety of contexts, across a number of industry sectors."
+    },
+    {
+        "name": "Business",
+        "slug": "diploma-of-business-bsb50120",
+        "code": "BSB50120",
+        "industry": "business-services",
+        "level": "Diploma",
+        "image": "/industry/business/BSB50120.jpg",
+        "short_description": "This qualification reflects the role of individuals in a variety of Business Services job roles."
+    },
+    {
+        "name": "Human Resource Management",
+        "slug": "diploma-of-human-resource-management-bsb50320",
+        "code": "BSB50320",
+        "industry": "business-services",
+        "level": "Diploma",
+        "image": "/industry/business/BSB50320.jpg",
+        "short_description": "This qualification reflects the role of individuals who provide leadership and support strategic direction in the human resources activities of an organisation. Their knowledge base may be highly specialised or broad within the human resources field."
+    },
+    {
+        "name": "Diploma of Project Management",
+        "slug": "diploma-of-project-management-bsb50820",
+        "code": "BSB50820",
+        "industry": "business-services",
+        "level": "Diploma",
+        "image": "/industry/business/BSB50820.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply project management skills and knowledge in a variety of contexts, across a number of industry sectors."
+    },
+    {
+        "name": "Advanced Diploma of Business",
+        "slug": "advanced-diploma-of-business-bsb60120",
+        "code": "BSB60120",
+        "industry": "business-services",
+        "level": "Advanced Diploma",
+        "image": "/industry/business/BSB60120.jpg",
+        "short_description": "This qualification reflects the role of individuals in a variety of Business Services job roles. These individuals may have general management accountabilities."
+    },
+    {
+        "name": "Human Resource Management",
+        "slug": "advanced-diploma-of-human-resource-management-bsb60320",
+        "code": "BSB60320",
+        "industry": "business-services",
+        "level": "Advanced Diploma",
+        "image": "/industry/business/BSB60320.jpg",
+        "short_description": "This qualification reflects the role of individuals who provide leadership and support strategic direction in the human resources activities of an organisation. Their knowledge base may be highly specialised or broad within the human resources field."
+    },
+    {
+        "name": "Leadership and Management",
+        "slug": "advanced-diploma-of-leadership-and-management-bsb60420",
+        "code": "BSB60420",
+        "industry": "business-services",
+        "level": "Advanced Diploma",
+        "image": "/industry/business/BSB60420.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply planning and implementation skills across a range of leadership and management functions, with accountability for personal and team outcomes within broad parameters."
+    },
+    {
+        "name": "Program Management",
+        "slug": "advanced-diploma-of-program-management-bsb60720",
+        "code": "BSB60720",
+        "industry": "business-services",
+        "level": "Advanced Diploma",
+        "image": "/industry/business/BSB60720.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply program and project management skills and knowledge in a variety of contexts, across a number of industry sectors."
+    },
+    {
+        "name": "Management (Learning)",
+        "slug": "graduate-diploma-of-management-learning-bsb80120",
+        "code": "BSB80120",
+        "industry": "business-services",
+        "level": "Graduate Diploma",
+        "image": "/industry/business/BSB80120.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply highly specialised knowledge and skills in the field of organisational learning and capability development. Individuals in these roles generate and evaluate complex ideas."
+    },
+    {
+        "name": "Strategic Leadership",
+        "slug": "graduate-diploma-of-strategic-leadership-bsb80320",
+        "code": "BSB80320",
+        "industry": "business-services",
+        "level": "Graduate Diploma",
+        "image": "/industry/business/BSB80320.jpg",
+        "short_description": "This qualification reflects the role of individuals who apply strategic leadership and management skills and knowledge in a variety of contexts, across a number of industry sectors."
+    }
+]
