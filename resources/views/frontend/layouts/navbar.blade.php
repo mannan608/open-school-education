@@ -52,11 +52,11 @@
                 </div>
 
                 <!-- Desktop Menu -->
-                <div class="hidden lg:flex items-center gap-4 md:gap-6 lg:gap-8 text-sm font-medium uppercase">
+                <div class="hidden lg:flex items-center gap-4 md:gap-6 lg:gap-8 text-[13px] font-bold uppercase">
                     {{-- about --}}
                     <a href="{{ route('about') }}"
-                        class="relative font-medium transition-all duration-300
-                            {{ request()->routeIs('about') ? 'text-brand-600 font-medium after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
+                        class="relative transition-all duration-300
+                            {{ request()->routeIs('about') ? 'text-brand-600 after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
                             after:absolute after:left-0 after:-bottom-1.5
                             after:h-0.5 after:bg-brand-600 after:transition-all after:duration-300">
                         About Us
@@ -65,8 +65,8 @@
                     {{-- Industry --}}
                     <a href="#" id="dropdownHoverButton" data-dropdown-toggle="industryDropdownHover"
                         data-dropdown-trigger="hover"
-                        class="flex items-center relative font-medium transition-all duration-300
-                        {{ request()->routeIs('courses.*') ? 'text-brand-600 font-medium after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
+                        class="flex items-center relative transition-all duration-300
+                        {{ request()->routeIs('courses.*') ? 'text-brand-600 after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
                         after:absolute after:left-0 after:-bottom-1.5
                         after:h-0.5 after:bg-brand-600 after:transition-all after:duration-300"
                         type="button">
@@ -235,8 +235,8 @@
                     {{-- Courses --}}
                     <a href="#" id="dropdownHoverButton" data-dropdown-toggle="courseDropdownHover"
                         data-dropdown-trigger="hover"
-                        class="flex items-center relative font-medium transition-all duration-300
-                        {{ request()->routeIs('courses.*') ? 'text-brand-600 font-medium after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
+                        class="flex items-center relative  transition-all duration-300
+                        {{ request()->routeIs('courses.*') ? 'text-brand-600  after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
                         after:absolute after:left-0 after:-bottom-1.5
                         after:h-0.5 after:bg-brand-600 after:transition-all after:duration-300"
                         type="button">
@@ -432,8 +432,8 @@
 
                     </div>
                     <a href="{{route('patners')}}"
-                        class="relative font-medium transition-all duration-300
-                        {{ request()->routeIs('patners') ? 'text-brand-600 font-medium after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
+                        class="relative transition-all duration-300
+                        {{ request()->routeIs('patners') ? 'text-brand-600 after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
                         after:absolute after:left-0 after:-bottom-1.5
                         after:h-0.5 after:bg-brand-600 after:transition-all after:duration-300">
                         Our Partners
@@ -441,8 +441,8 @@
 
                     {{-- contact --}}
                     <a href="{{ route('contact') }}"
-                        class="relative font-medium transition-all duration-300
-                            {{ request()->routeIs('contact') ? 'text-brand-600 font-medium after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
+                        class="relative  transition-all duration-300
+                            {{ request()->routeIs('contact') ? 'text-brand-600 after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
                             after:absolute after:left-0 after:-bottom-1.5
                             after:h-0.5 after:bg-brand-600 after:transition-all after:duration-300">
                         Contact Us
@@ -468,7 +468,7 @@
 
             <div class="max-h-[calc(100vh-7rem)] overflow-y-auto px-4 py-5 sm:px-6">
 
-                <div class="flex flex-col gap-2 text-sm font-medium" x-data="{ industryOpen: false, qualificationOpen: false }">
+                <div class="flex flex-col gap-2 text-sm font-bold" x-data="{ industryOpen: false, qualificationOpen: false }">
 
                     {{-- About Us --}}
                     <a href="{{ route('about') }}"
@@ -620,7 +620,7 @@
                     {{-- Eligibility CTA --}}
                     <div class="pt-3">
                         <a href="{{ route('eligibility') }}"
-                            class="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wide text-white shadow-md shadow-brand-600/20 transition hover:bg-brand-700">
+                            class="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3.5 text-xs font-bold uppercase tracking-wide text-white shadow-md shadow-brand-600/20 transition hover:bg-brand-700">
 
                             Check Your Eligibility
 

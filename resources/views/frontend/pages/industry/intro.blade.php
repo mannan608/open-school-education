@@ -7,7 +7,7 @@
             { code: 'AUR32420', title: 'Certificate III in Automotive Refinishing Technology' },
         ]
     }"
-    class="bg-brand-50 py-10 md:py-14"
+    class="bg-brand-50 py-8 sm:py-10 md:py-12"
 >
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">      
 
@@ -63,7 +63,7 @@
 
             {{-- Right Column: Sticky "At a Glance" Summary Card --}}
             <aside class="lg:sticky lg:top-6 lg:col-span-5">
-                <div class="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-7">
+                <div class="rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 shadow-sm md:p-7">
 
                     {{-- Card Header --}}
                     <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
@@ -105,7 +105,7 @@
                         <div class="flex items-start justify-between gap-4 py-3">
                             <dt class="font-medium text-slate-500">Training package</dt>
                             <dd class="max-w-[60%] text-right font-semibold text-slate-800">
-                                AUR: Automotive Retail, Service and Repair Training Package
+                               Automotive Retail & Repair Service 
                             </dd>
                         </div>
 

@@ -12,15 +12,16 @@
                 class="h-full w-full object-cover">
         </div>
 
+       {{-- Responsive Dark Overlay (Darker on small screens, lighter on desktop) --}}
+        <div class="absolute inset-0 -z-10 bg-brand-950/85 sm:bg-brand-950/75 lg:bg-brand-950/45"></div>
+
         {{-- Bottom Fade --}}
-        <div class="absolute inset-x-0 bottom-0 -z-10 h-32  bg-gradient-to-t from-brand-950/50 to-transparent">
+        <div class="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-t from-brand-950/80 to-transparent">
         </div>
-
-
-        <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-7xl px-4 py-8 sm:py-10 md:py-12 sm:px-6 lg:px-8">
 
             {{-- Breadcrumb --}}
-            <nav class="mb-8 flex items-center gap-2 text-xs font-semibold text-brand-200">
+            <nav class="mb-4 sm:mb--6 md:mb-8 flex items-center gap-2 text-xs font-semibold text-brand-200">
                 <a href="{{ url('/') }}" class="transition hover:text-white">Home</a>
                 <span class="text-brand-500">/</span>
                 <a href="{{ url('/industries') }}" class="transition hover:text-white">Industries</a>
@@ -31,7 +32,7 @@
             </nav>
 
             {{-- Main 2-Column Hero Grid --}}
-            <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
+            <div class="grid grid-cols-1 items-center gap-6 md:gap-8 lg:grid-cols-12 lg:gap-10">
 
                 {{-- Left Column: Core Copy, CTA & Benefits (7 cols) --}}
                 <div class="lg:col-span-7">
@@ -45,17 +46,17 @@
 
                     {{-- Heading --}}
                     <h1
-                        class="mt-5 text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl">
+                        class="mt-3 sm:mt-4 md:mt-5 text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl">
                         Health and Community Services
                     </h1>
 
                     {{-- Description --}}
-                    <p class="mt-5 text-base leading-relaxed text-brand-100 sm:text-lg">
+                    <p class="mt-3 sm:mt-4 md:mt-5 text-base leading-5 sm:leading-6 text-brand-100 sm:text-lg">
                         {{ $industry['description'] ?? 'Looking to formalize your skills and experience in Health and Community Services? With Recognition of Prior Learning (RPL), you can earn nationally recognized qualifications awarded by Registered Training Organizations (RTOs). Whether your expertise lies in aged care, disability support, health services, or early childhood education, RPL offers a streamlined path to certification recognized across Australia.' }}
                     </p>
 
                     {{-- Primary Call to Action --}}
-                    <div class="mt-8 flex flex-wrap items-center gap-4">
+                    <div class="mt-6 md:mt-8 flex flex-wrap items-center gap-4">
                         {{-- <a href="#rpl-assessment"
                             class="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-secondary-500 px-6 py-3.5 text-sm font-bold text-brand-950 shadow-lg shadow-secondary-500/20 transition-all duration-200 hover:bg-secondary-400 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-secondary-400 focus:ring-offset-2 focus:ring-offset-brand-950">
                             <span>Free 40 Sec. RPL Skill Assessment</span>
@@ -77,12 +78,12 @@
                     </div>
 
                     {{-- Value Propositions List --}}
-                    <div class="mt-10 border-t border-white/10 pt-8">
+                    <div class="mt-5 sm:mt-7 md:mt-9 border-t border-white/10 pt-4 sm:pt-6 md:pt-8">
                     <p class="text-xs font-bold uppercase tracking-wider text-brand-200">
                         By achieving your qualifications through RPL, you can:
                     </p>
 
-                    <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                    <div class="mt-3 sm:mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
                         <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
                             <div class="flex items-center gap-2 text-secondary-400">
                                 <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
@@ -126,7 +127,7 @@
                 {{-- Right Column: Glassmorphism Highlights & Trust Card (5 cols) --}}
                 <div class="lg:col-span-5 h-full flex items-end">
                       {{-- 3-Column Metrics Grid --}}
-                        <div class="mt-6 grid grid-cols-3 gap-3 sm:gap-4">
+                        <div class="mt-0 sm:mt-4 md:mt-6 grid grid-cols-3 gap-3 sm:gap-4">
                             <div
                                 class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
                                 <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
