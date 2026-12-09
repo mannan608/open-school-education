@@ -28,7 +28,7 @@
                 <!-- Mobile Menu Button -->
                 <button id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-controls="mobileMenu"
                     aria-expanded="false"
-                    class="flex h-10 w-10 items-center justify-center rounded-lg text-slate-700 transition hover:bg-slate-100 lg:hidden">
+                    class="flex h-10 w-10 border border-brand-500 items-center justify-center rounded-lg text-slate-700 transition hover:bg-slate-100 lg:hidden">
 
                     <svg id="menuOpenIcon" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"

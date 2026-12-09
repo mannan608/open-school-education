@@ -41,13 +41,7 @@ class FrontendController extends Controller
     {
         return view('frontend.pages.login');
     }
-    public function achieve(){
-        return view('frontend.pages.achieve.achieve');
-    }
-
-    public function destinations(){
-        return view('frontend.pages.destinations.index');
-    }
+   
      public function howWeWork(){
         return view('frontend.pages.how-we-works.index');
     }

@@ -73,141 +73,7 @@
     </section>
 
 
-    {{-- INDUSTRY DETAILS & OVERVIEW --}}
-    <section class="relative  bg-slate-50/50 pt-12 md:pt-16 lg:pt-20">
 
-        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-
-            <div class="grid grid-cols-1 items-stretch gap-6 md:gap-8 lg:grid-cols-12 lg:gap-12">
-
-                {{-- =================================================
-                LEFT — INDUSTRY OVERVIEW
-            ================================================== --}}
-                <div class="flex flex-col justify-center lg:col-span-7">
-
-                    {{-- Section Badge --}}
-                    <div class="mb-6 flex items-center">
-                        <span
-                            class="inline-flex items-center gap-2 rounded-full border border-brand-200/60 bg-brand-50/80 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-700 shadow-sm backdrop-blur-md">
-                            <span class="h-1.5 w-1.5 rounded-full bg-brand-600"></span>
-                            Industry Background
-                        </span>
-                    </div>
-
-                    {{-- Main Heading --}}
-                    <h2
-                        class="max-w-2xl text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-[44px] lg:leading-[1.15]">
-                        Understanding the
-                        <span
-                            class="bg-gradient-to-r from-brand-600 via-brand-600 to-brand-700 bg-clip-text text-transparent">
-                            Industry
-                        </span>
-                    </h2>
-
-                    {{-- Subtitle / Intro --}}
-                    <p class="mt-5 max-w-2xl text-sm font-medium leading-relaxed text-slate-600 sm:text-base">
-                        Discover the skills, knowledge, and professional capabilities recognised across the
-                        <span class="font-bold text-slate-900   ">
-                            {{ $industry['name'] }}
-                        </span>
-                        sector.
-                    </p>
-
-                    {{-- Overview Content Block --}}
-                    <div class="relative mt-4 ">
-                        <p class="text-sm leading-8 text-slate-600 sm:text-base sm:leading-8">
-                            {{ $industry['overview'] }}
-                        </p>
-                    </div>
-
-                </div>
-
-
-                {{-- =================================================
-                RIGHT — SKILLS & PROFICIENCIES
-            ================================================== --}}
-                <div class="flex flex-col justify-center lg:col-span-5">
-
-                    <div class="grid gap-4 sm:gap-5">
-
-                        {{-- Card 1: Industry Skills --}}
-                        <div
-                            class="group relative overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-500/5">
-                            <div class="flex items-start gap-4">
-                                <div
-                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-500/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-brand-600 group-hover:text-white group-hover:shadow-md group-hover:shadow-brand-500/20">
-                                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <h3
-                                        class="text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">
-                                        Industry Skills
-                                    </h3>
-                                    <p class="mt-1 text-sm leading-relaxed text-slate-500">
-                                        Practical skills aligned directly with modern workplace requirements.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        {{-- Card 2: Recognition --}}
-                        <div
-                            class="group relative overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-emerald-300 hover:shadow-xl hover:shadow-emerald-500/5">
-                            <div class="flex items-start gap-4">
-                                <div
-                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600 ring-1 ring-emerald-500/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-emerald-600 group-hover:text-white group-hover:shadow-md group-hover:shadow-emerald-500/20">
-                                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <h3
-                                        class="text-base font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
-                                        Formal Recognition
-                                    </h3>
-                                    <p class="mt-1 text-sm leading-relaxed text-slate-500">
-                                        Official recognition pathways for your existing skills and prior experience.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        {{-- Card 3: Career Growth --}}
-                        <div
-                            class="group relative overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-violet-300 hover:shadow-xl hover:shadow-violet-500/5">
-                            <div class="flex items-start gap-4">
-                                <div
-                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-violet-50 text-violet-600 ring-1 ring-violet-500/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-violet-600 group-hover:text-white group-hover:shadow-md group-hover:shadow-violet-500/20">
-                                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M13 10V3L4 14h7v7l9-11h-7z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <h3
-                                        class="text-base font-bold text-slate-900 group-hover:text-violet-600 transition-colors">
-                                        Career Growth
-                                    </h3>
-                                    <p class="mt-1 text-sm leading-relaxed text-slate-500">
-                                        Qualification pathways designed strategically to accelerate your career.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
 
     {{-- COURSE SECTION --}}
     <section id="courses" x-data="{
@@ -254,37 +120,66 @@
                 </div>
 
             </div>
-            {{--  FILTER --}}
-            <div class="mb-10 rounded-xl border border-slate-200 bg-white p-2">
 
-                <div class="flex gap-2 overflow-x-auto p-1 scrollbar-hide">
+            <div class="mb-8">
+                <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
 
-                    @foreach ($courseLevels as $level)
-                        <button type="button" @click="activeFilter = '{{ $level }}'"
-                            :class="activeFilter === '{{ $level }}'
-                                ?
-                                'bg-brand-600 text-white shadow-lg shadow-brand-600/20' :
-                                'bg-transparent text-slate-600 hover:bg-slate-100 hover:text-slate-900'"
-                            class="group inline-flex shrink-0 items-center gap-2 rounded-2xl px-4 py-3 text-sm font-bold transition-all duration-300">
-
-                            @if ($level === 'All')
-                                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"
-                                        stroke-width="2" />
+                    {{-- Search Input (Left) --}}
+                    <div class="w-full md:w-5/12 lg:w-5/12">
+                        <div class="relative flex items-center">
+                            {{-- Search Icon --}}
+                            <span class="pointer-events-none absolute left-3.5 text-gray-400 dark:text-gray-500">
+                                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="1.75">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
                                 </svg>
-                            @else
+                            </span>
+
+                            <input type="text" name="search" value="{{ request('search') }}"
+                                placeholder="Search courses by title, keyword, or topic..."
+                                class="h-11 w-full rounded-xl border border-gray-200 bg-gray-50/50 pl-11 pr-10 text-sm text-gray-800 transition-all duration-200 placeholder:text-gray-400 hover:border-gray-300 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-white/30 dark:hover:border-gray-600 dark:focus:border-brand-500 dark:focus:bg-gray-900">
+
+                            {{-- Optional Clear Search Button --}}
+                            @if (request('search'))
+                                <a href="{{ url()->current() }}" title="Clear search"
+                                    class="absolute right-3 rounded-md p-1 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800 dark:hover:text-gray-300">
+                                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                                    </svg>
+                                </a>
                             @endif
+                        </div>
+                    </div>
 
-                            {{ $level }}
+                    {{-- Level Select Dropdown (Right) --}}
+                    <div class="w-full md:w-3/12 lg:w-3/12">
+                        <div class="relative flex items-center">
+                            {{-- Leading Filter Icon --}}
+                            <span class="pointer-events-none absolute left-3.5 text-gray-400 dark:text-gray-500">
+                                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="1.75">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
+                                </svg>
+                            </span>
 
-                        </button>
-                    @endforeach
+                            <select name="level" x-model="selectedLevel"
+                                class="h-11 w-full cursor-pointer appearance-none rounded-xl border border-gray-200 bg-gray-50/50 pl-10 pr-10 text-sm font-medium text-gray-700 transition-all duration-200 hover:border-gray-300 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:hover:border-gray-600 dark:focus:border-brand-500">
+                                <option value="">All Levels</option>
+                                <template x-for="level in levels" :key="level">
+                                    <option :value="level" x-text="level"></option>
+                                </template>
+                            </select>
+                        </div>
+                    </div>
 
                 </div>
-
             </div>
+
             {{-- Cards Grid --}}
-            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-2">
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
 
                 <template x-for="course in filteredCourses" :key="course.slug">
                     <article
@@ -295,8 +190,7 @@
                             <img :src="course.image" :alt="course.name"
                                 class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
 
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-brand-950/70 via-transparent to-transparent">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-950/70 via-transparent to-transparent">
                             </div>
 
                             <span
@@ -320,7 +214,7 @@
                                 </h3>
 
                                 <!-- FIXED: Changed course.description to course.short_description -->
-                                <p class="mt-3 text-sm leading-relaxed text-slate-600 line-clamp-3"
+                                <p class="mt-3 text-sm leading-relaxed text-slate-600 line-clamp-2"
                                     x-text="course.short_description"></p>
 
                                 {{-- Provider & Assessment details --}}
@@ -348,7 +242,8 @@
                                             d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                                     </svg>
                                     <!-- FIXED: Mapped rto_codes from the providers array -->
-                                    <span class="text-sm"><strong class="font-semibold text-slate-700 uppercase">RTO CODE :</strong>
+                                    <span class="text-sm"><strong class="font-semibold text-slate-700 uppercase">RTO CODE
+                                            :</strong>
                                         <span x-text="course.providers.map(p => p.rto_code).join(' & ')"></span></span>
                                 </div>
 
