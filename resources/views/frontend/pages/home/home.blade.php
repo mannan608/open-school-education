@@ -77,7 +77,7 @@
     @include('frontend.pages.home.section.industry'  )
     @include('frontend.pages.home.section.chapter')
     @include('frontend.pages.home.section.blogs')
-    @include('frontend.pages.home.section.patner')
+    @include('frontend.pages.home.common-section.patner')
 @endsection
 
 

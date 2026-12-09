@@ -277,7 +277,7 @@
                                 </div>
 
                                 <a :href="'{{ route('course.show', ['slug' => '__SLUG__']) }}'.replace('__SLUG__', course.slug)"
-                                    class="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-brand-600 px-3.5 py-2 text-xs font-semibold text-white shadow-xs transition-all hover:bg-brand-700 focus:ring-4 focus:ring-brand-500/20 focus:outline-hidden">
+                                    class="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-brand-600 px-3.5 py-2 text-sm font-bold text-white shadow-xs transition-all hover:bg-brand-700 focus:ring-4 focus:ring-brand-500/20 focus:outline-hidden">
                                     <span>View Details</span>
                                     <svg class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
                                         fill="none" stroke="currentColor" viewBox="0 0 24 24">

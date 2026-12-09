@@ -103,7 +103,7 @@
                 :style="'height: ' + lineHeight + 'px'">
             </div>
 
-            <div class="space-y-8 md:space-y-12">
+            <div class="space-y-6 md:space-y-8">
                 <template x-for="(step, index) in steps" :key="step.number">
                     <div
                         class="relative flex flex-col md:flex-row md:items-center"
