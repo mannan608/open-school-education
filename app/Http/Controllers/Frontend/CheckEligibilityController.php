@@ -195,4 +195,8 @@ class CheckEligibilityController extends Controller
             'message' => 'Thank you! Your eligibility check has been submitted successfully.',
         ]);
     }
+
+    public function admission(){
+        return view('frontend.pages.admission');
+    }
 }

@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\AuthController;
+use App\Http\Controllers\Frontend\BlogController;
 use App\Http\Controllers\Student\StudentController;
 use App\Http\Controllers\Frontend\CheckEligibilityController;
 use App\Http\Controllers\Frontend\ContactController;
@@ -31,6 +32,7 @@ Route::get('/privacy-policy', [FrontendController::class, 'privacyPolicy'])->nam
 Route::get('/terms-conditions', [FrontendController::class, 'termsConditions'])->name('terms-conditions');
 Route::get('/points-100', [FrontendController::class, 'Points'])->name('points');
 Route::get('/claim-your-referral-fee', [ClaimController::class, 'Points'])->name('claim-referral');
+Route::get('/admission', [CheckEligibilityController::class, 'admission'])->name('admission');
 
 Route::post('/inquiry-us', [ContactController::class, 'store'])->name('contact.store');
 
@@ -46,6 +48,9 @@ Route::get('/check-eligibility', [CheckEligibilityController::class, 'show'])
 
 Route::post('/eligibility/submit', [CheckEligibilityController::class, 'submit'])
     ->name('eligibility.submit');
+
+Route::get('/blogs', [BlogController::class, 'index'])->name('blogs');
+Route::get('/blogs/{slug}', [BlogController::class, 'show'])->name('blog-details');
 
 //student routes
 Route::prefix('student')

@@ -551,7 +551,7 @@
                                 <p>
                                     <span class="font-medium text-slate-400">Email:</span>
                                     <a href="mailto:info@openschooleducation.com"
-                                        class="text-brand-400 hover:underline ml-1">info@openschool education.com</a>
+                                        class="text-brand-400 hover:underline ml-1">info@openschooleducation.com</a>
                                 </p>
                                 <p>
                                     <span class="font-medium text-slate-400">Website:</span>

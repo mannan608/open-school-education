@@ -3,7 +3,8 @@
     <!-- Subtle Brand-Tinted Ambient Glows -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
         <div class="absolute -top-32 -left-32 h-[28rem] w-[28rem] rounded-full bg-brand-500/[0.045] blur-3xl"></div>
-        <div class="absolute -bottom-32 -right-32 h-[28rem] w-[28rem] rounded-full bg-secondary-500/[0.05] blur-3xl"></div>
+        <div class="absolute -bottom-32 -right-32 h-[28rem] w-[28rem] rounded-full bg-secondary-500/[0.05] blur-3xl">
+        </div>
     </div>
 
     <div class="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
@@ -11,25 +12,29 @@
         <!-- Section Header -->
         <div class="flex flex-col justify-between gap-6 pb-10 sm:flex-row sm:items-end sm:pb-12">
             <div class="max-w-2xl space-y-3.5">
-                <div class="inline-flex items-center gap-2 rounded-full border border-brand-200/80 bg-brand-50/90 px-3.5 py-1.5 shadow-2xs">
+                <div
+                    class="inline-flex items-center gap-2 rounded-full border border-brand-200/80 bg-brand-50/90 px-3.5 py-1.5 shadow-2xs">
                     <span class="h-1.5 w-1.5 rounded-full bg-secondary-500"></span>
                     <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-700">
                         RPL Advisory &amp; Briefings
                     </span>
                 </div>
-                <h2 class="text-2xl font-extrabold leading-[1.15] tracking-tight text-brand-950 sm:text-3xl lg:text-4xl">
+                <h2
+                    class="text-2xl font-extrabold leading-[1.15] tracking-tight text-brand-950 sm:text-3xl lg:text-4xl">
                     Latest Career &amp; Licensing Briefings
                 </h2>
                 <p class="text-sm leading-relaxed text-slate-600 sm:text-base">
-                    Practical insights, qualification pathways, and policy updates to turn your workplace experience into accredited credentials.
+                    Practical insights, qualification pathways, and policy updates to turn your workplace experience
+                    into accredited credentials.
                 </p>
             </div>
 
             <a href="#all-briefings"
                 class="group/link hidden shrink-0 items-center gap-2 self-start rounded-xl border border-brand-200/80 bg-white px-4.5 py-2.5 text-sm font-semibold text-brand-800 shadow-2xs transition-all duration-200 hover:border-brand-400 hover:bg-brand-50/60 hover:text-brand-600 sm:inline-flex sm:self-end">
                 <span>View all briefings</span>
-                <svg class="h-4 w-4 transition-transform duration-200 group-hover/link:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg class="h-4 w-4 transition-transform duration-200 group-hover/link:translate-x-0.5"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14m-6-6 6 6-6 6" />
                 </svg>
             </a>
@@ -49,7 +54,8 @@
                         class="h-full w-full object-cover opacity-95 transition-transform duration-700 ease-out group-hover:scale-105">
 
                     <!-- Deep Navy Editorial Scrim -->
-                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950/75 via-brand-950/15 to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950/75 via-brand-950/15 to-transparent">
+                    </div>
 
                     <!-- Top Floating Badges -->
                     <div class="absolute top-4 right-4 left-4 flex items-center justify-between gap-2">
@@ -66,7 +72,8 @@
 
                     <!-- Bottom Qualification Code Pill -->
                     <div class="absolute bottom-4 left-4">
-                        <span class="inline-flex items-center rounded-lg border border-brand-400/30 bg-brand-600/95 px-3 py-1 font-mono text-[11px] font-bold tracking-wider text-white shadow-sm backdrop-blur-sm">
+                        <span
+                            class="inline-flex items-center rounded-lg border border-brand-400/30 bg-brand-600/95 px-3 py-1 font-mono text-[11px] font-bold tracking-wider text-white shadow-sm backdrop-blur-sm">
                             CHC62015 · ADVANCED DIPLOMA
                         </span>
                     </div>
@@ -75,7 +82,8 @@
                 <!-- Card Body -->
                 <div class="flex flex-1 flex-col justify-between gap-6 p-5 sm:p-7">
                     <div class="space-y-3.5">
-                        <div class="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-600">
+                        <div
+                            class="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-600">
                             <span>Leadership</span>
                             <span class="text-slate-300">•</span>
                             <span class="text-slate-500">Community Sector</span>
@@ -83,14 +91,16 @@
 
                         <h3
                             class="line-clamp-2 text-lg font-extrabold leading-[1.25] tracking-tight text-brand-950 transition-colors group-hover:text-brand-600 sm:text-xl lg:text-2xl">
-                            <button type="button" @click="openAssessment('CHC62015 Advanced Diploma')" class="text-left focus:outline-none">
+                            <button type="button" @click="openAssessment('CHC62015 Advanced Diploma')"
+                                class="text-left focus:outline-none">
                                 <span class="absolute inset-0 z-10" aria-hidden="true"></span>
                                 Can Senior Community Services Leaders Get Their Advanced Diploma Through RPL?
                             </button>
                         </h3>
 
                         <p class="text-sm leading-relaxed text-slate-600">
-                            Explore how program coordinators, case managers, and team leads convert existing operational oversight into a nationally recognised CHC62015 qualification without classroom attendance.
+                            Explore how program coordinators, case managers, and team leads convert existing operational
+                            oversight into a nationally recognised CHC62015 qualification without classroom attendance.
                         </p>
                     </div>
 
@@ -106,8 +116,10 @@
                             </svg>
                         </span>
 
-                        <span class="inline-flex items-center gap-1.5 rounded-md bg-brand-25 px-2.5 py-1 text-xs font-semibold text-brand-800">
-                            <svg class="h-3.5 w-3.5 text-secondary-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                        <span
+                            class="inline-flex items-center gap-1.5 rounded-md bg-brand-25 px-2.5 py-1 text-xs font-semibold text-brand-800">
+                            <svg class="h-3.5 w-3.5 text-secondary-600" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                             </svg>
                             <span>Nationally Recognised</span>
@@ -127,14 +139,16 @@
                         <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=600&auto=format&fit=crop"
                             alt="Supervisor reviewing accreditation documents"
                             class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105">
-                        <span class="absolute top-2.5 left-2.5 rounded-full bg-brand-600 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm sm:hidden">
+                        <span
+                            class="absolute top-2.5 left-2.5 rounded-full bg-brand-600 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white shadow-sm sm:hidden">
                             Limited Offer
                         </span>
                     </div>
 
                     <div class="flex min-w-0 flex-1 flex-col gap-2">
                         <div class="flex items-center justify-between gap-2">
-                            <span class="inline-flex items-center gap-1.5 rounded-md border border-secondary-200 bg-secondary-50 px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-brand-700">
+                            <span
+                                class="inline-flex items-center gap-1.5 rounded-md border border-secondary-200 bg-secondary-50 px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-brand-700">
                                 <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-secondary-500"></span>
                                 Seasonal Offer · RPL
                             </span>
@@ -143,14 +157,16 @@
 
                         <h3
                             class="text-base font-extrabold leading-snug tracking-tight text-brand-950 transition-colors group-hover:text-brand-600 sm:text-lg">
-                            <button type="button" @click="openAssessment('Seasonal RPL Offer')" class="text-left focus:outline-none">
+                            <button type="button" @click="openAssessment('Seasonal RPL Offer')"
+                                class="text-left focus:outline-none">
                                 <span class="absolute inset-0 z-10" aria-hidden="true"></span>
                                 Save up to $200 on Your Accredited Qualification This Month
                             </button>
                         </h3>
 
                         <p class="line-clamp-2 text-xs leading-relaxed text-slate-600 sm:text-[13px]">
-                            Fast-track your skills assessment before the end-of-month intake closes across trade and community qualifications.
+                            Fast-track your skills assessment before the end-of-month intake closes across trade and
+                            community qualifications.
                         </p>
 
                         <span
@@ -185,14 +201,16 @@
 
                         <h3
                             class="text-base font-extrabold leading-snug tracking-tight text-brand-950 transition-colors group-hover:text-brand-600 sm:text-lg">
-                            <button type="button" @click="openAssessment('CHC52021 Diploma')" class="text-left focus:outline-none">
+                            <button type="button" @click="openAssessment('CHC52021 Diploma')"
+                                class="text-left focus:outline-none">
                                 <span class="absolute inset-0 z-10" aria-hidden="true"></span>
                                 Diploma of Community Services Through RPL Without Going Back to Study
                             </button>
                         </h3>
 
                         <p class="line-clamp-2 text-xs leading-relaxed text-slate-600 sm:text-[13px]">
-                            Learn what workplace evidence, case notes, and supervisor references are required for CHC52021 certification.
+                            Learn what workplace evidence, case notes, and supervisor references are required for
+                            CHC52021 certification.
                         </p>
 
                         <span
@@ -227,14 +245,16 @@
 
                         <h3
                             class="text-base font-extrabold leading-snug tracking-tight text-brand-950 transition-colors group-hover:text-brand-600 sm:text-lg">
-                            <button type="button" @click="openAssessment('CHC43015 Certificate IV')" class="text-left focus:outline-none">
+                            <button type="button" @click="openAssessment('CHC43015 Certificate IV')"
+                                class="text-left focus:outline-none">
                                 <span class="absolute inset-0 z-10" aria-hidden="true"></span>
                                 How Aged Care Workers Upgrade to Certificate IV Through Prior Learning
                             </button>
                         </h3>
 
                         <p class="line-clamp-2 text-xs leading-relaxed text-slate-600 sm:text-[13px]">
-                            Step into team leader and senior support roles by mapping your hands-on care hours to CHC43015 units.
+                            Step into team leader and senior support roles by mapping your hands-on care hours to
+                            CHC43015 units.
                         </p>
 
                         <span
@@ -257,7 +277,8 @@
             <a href="#all-briefings"
                 class="group/link inline-flex w-full items-center justify-center gap-2 rounded-xl border border-brand-200/80 bg-white px-5 py-3 text-sm font-semibold text-brand-800 shadow-2xs transition-all duration-200 hover:border-brand-400 hover:bg-brand-50/60 hover:text-brand-600">
                 <span>View all briefings</span>
-                <svg class="h-4 w-4 transition-transform duration-200 group-hover/link:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                <svg class="h-4 w-4 transition-transform duration-200 group-hover/link:translate-x-0.5"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14m-6-6 6 6-6 6" />
                 </svg>

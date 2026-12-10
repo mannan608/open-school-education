@@ -1,0 +1,243 @@
+[
+ {
+    "id": 1,  
+    "title": "Save up to $200 on Your Accredited Qualification This Month",
+      "slug": "save-200-accredited-qualification-rpl-offer",
+      "category": "Seasonal Offer",
+      "qualification_code": "CHC52021",
+      "reading_time_minutes": 3,
+      "sort_description": "Fast-track your skills assessment before the end-of-month intake closes across trade and community qualifications.",
+      "image": "/images/industry/automotive-retail-service.jpeg",
+      "author_name": "Md Abdul Mannan",
+      "author_image": "/images/industry/automotive-retail-service.jpeg",
+      "created_at":"12/10/2026",
+      "featured": false
+    },
+    {
+      "id": 2,
+       "title": "Diploma of Community Services Through RPL Without Going Back to Study",
+      "slug": "diploma-community-services-rpl-no-study",
+      "category": "Career Pathways",
+      "qualification_code": "CHC52021",
+      "reading_time_minutes": 4,
+      "sort_description": "Learn what workplace evidence, case notes, and supervisor references are required for CHC52021 certification.",     
+      "image": "/images/industry/automotive-retail-service.jpeg",
+      "author_name": "Md Abdul Mannan",
+      "author_image": "/images/industry/automotive-retail-service.jpeg",
+      "created_at":"12/10/2026",
+      "featured": false
+    },
+
+{
+    "tags": [
+        "Recognition of Prior Learning",
+        "RPL Australia",
+        "Australian Qualifications",
+        "Career Development"
+    ],
+  
+    "content": [
+        {
+            "id": "introduction",
+            "type": "section",
+            "heading": "Introduction to RPL",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Recognition of Prior Learning (RPL) is an assessment process that recognises the skills, knowledge and experience you have gained through previous work, training and life experience."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "In Australia, RPL provides individuals with an opportunity to have their existing competencies assessed against nationally recognised qualification standards without unnecessarily repeating learning they already know."
+                },
+                {
+                    "type": "image",
+                    "src": "/images/blogs/rpl-introduction.jpg",
+                    "alt": "Professional discussing RPL qualifications",
+                    "caption": "RPL recognises existing workplace skills and knowledge."
+                }
+            ]
+        },
+        {
+            "id": "what-is-rpl",
+            "type": "section",
+            "heading": "What Is Recognition of Prior Learning?",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "RPL is a formal assessment pathway that evaluates whether your existing skills and knowledge meet the requirements of a particular Australian qualification."
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "How RPL Works"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "An assessor reviews your previous experience, supporting documents and practical competencies to determine whether you meet the required standards."
+                },
+                {
+                    "type": "list",
+                    "style": "bullet",
+                    "items": [
+                        "Previous employment and work experience.",
+                        "Industry training and professional development.",
+                        "Existing qualifications and certificates.",
+                        "Practical workplace skills and knowledge."
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "who-can-apply",
+            "type": "section",
+            "heading": "Who Can Apply for RPL?",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "RPL may be suitable for individuals who have developed relevant skills through employment, previous education, informal training or other practical experiences."
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Common Applicant Groups"
+                },
+                {
+                    "type": "list",
+                    "style": "number",
+                    "items": [
+                        "Experienced professionals without formal qualifications.",
+                        "Workers with overseas qualifications or training.",
+                        "Individuals seeking formal recognition of workplace skills.",
+                        "Professionals looking to upgrade their qualifications."
+                    ]
+                },
+                {
+                    "type": "callout",
+                    "style": "info",
+                    "title": "Important Note",
+                    "text": "Eligibility depends on the qualification requirements and evidence available. RPL does not guarantee a qualification."
+                }
+            ]
+        },
+        {
+            "id": "rpl-assessment-process",
+            "type": "section",
+            "heading": "Understanding the RPL Assessment Process",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "The RPL assessment process involves reviewing your skills and experience against the competency requirements of your chosen qualification."
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Step-by-Step Process"
+                },
+                {
+                    "type": "list",
+                    "style": "number",
+                    "items": [
+                        "Initial eligibility assessment.",
+                        "Selection of the appropriate qualification.",
+                        "Collection of supporting evidence.",
+                        "Assessment by a qualified assessor.",
+                        "Additional evidence or practical assessment if required.",
+                        "Assessment outcome and qualification issuance where all requirements are met."
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "required-documents",
+            "type": "section",
+            "heading": "Documents Required for RPL",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Supporting evidence helps assessors verify your experience, knowledge and practical competencies."
+                },
+                {
+                    "type": "list",
+                    "style": "bullet",
+                    "items": [
+                        "Updated resume or CV.",
+                        "Employment reference letters.",
+                        "Previous qualifications and certificates.",
+                        "Work samples and project documents.",
+                        "Training records and professional development certificates.",
+                        "Other relevant supporting evidence."
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "benefits-of-rpl",
+            "type": "section",
+            "heading": "Benefits of Recognition of Prior Learning",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "RPL can help experienced individuals gain formal recognition for their existing competencies and support their professional development."
+                },
+                {
+                    "type": "list",
+                    "style": "bullet",
+                    "items": [
+                        "Recognition of existing skills and experience.",
+                        "Potentially reduced study time.",
+                        "Improved career opportunities.",
+                        "Formal recognition of industry competencies.",
+                        "Greater confidence in professional development."
+                    ]
+                },
+                {
+                    "type": "quote",
+                    "text": "Your experience has value. RPL provides a pathway to have your existing skills formally assessed and recognised."
+                }
+            ]
+        },
+        {
+            "id": "conclusion",
+            "type": "section",
+            "heading": "Final Thoughts",
+            "show_in_toc": true,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Recognition of Prior Learning offers an alternative assessment pathway for individuals who already have relevant industry skills and experience."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Understanding the requirements, preparing appropriate evidence and choosing a suitable qualification can help make your RPL journey more effective."
+                },
+                {
+                    "type": "callout",
+                    "style": "success",
+                    "title": "Ready to Get Started?",
+                    "text": "Explore your RPL options and discover which qualification may match your professional experience."
+                }
+            ]
+        }
+    ],
+    "related_blogs": [
+        {
+            "title": "How to Choose the Right RPL Qualification",
+            "slug": "choose-right-rpl-qualification",
+            "image": "/images/blogs/related-1.jpg"
+        },
+        {
+            "title": "Top Benefits of RPL in Australia",
+            "slug": "benefits-of-rpl-australia",
+            "image": "/images/blogs/related-2.jpg"
+        }
+    ]
+}
+
+]

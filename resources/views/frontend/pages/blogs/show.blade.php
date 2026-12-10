@@ -1,5 +1,4 @@
 @extends('frontend.layouts.app')
-
 @php
     use Illuminate\Support\Facades\Storage;
 
@@ -9,8 +8,8 @@
 @endphp
 
 @section('content')
-<section class="py-2 bg-neutral-50 min-h-screen">
-    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+<section class="py-12 bg-neutral-50 min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
