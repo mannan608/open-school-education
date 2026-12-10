@@ -11,8 +11,7 @@
                 class="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3.5 py-1.5 text-xs font-semibold text-brand-700 shadow-sm">
 
                 <span class="relative flex h-2 w-2">
-                    <span
-                        class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-50">
+                    <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-50">
                     </span>
 
                     <span class="relative inline-flex h-2 w-2 rounded-full bg-brand-500"></span>
@@ -41,74 +40,70 @@
         <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
 
             {{-- Sidebar --}}
-            <aside class="space-y-6 lg:col-span-4">
+            <aside class="space-y-6 hidden lg:block lg:col-span-4">
 
-                <div
-                    class="sticky top-24 space-y-5"
-                    x-data="{
-                        activeSection: 'section-1',
-
-                        sections: [
-                            { id: 'section-1', label: 'About this Privacy Policy' },
-                            { id: 'section-2', label: 'Personal Information We Collect' },
-                            { id: 'section-3', label: 'How We Collect and Hold Information' },
-                            { id: 'section-4', label: 'How We Use Your Information' },
-                            { id: 'section-5', label: 'Disclosure of Personal Information' },
-                            { id: 'section-6', label: 'Disclosure Outside Australia' },
-                            { id: 'section-7', label: 'Security of Personal Information' },
-                            { id: 'section-8', label: 'Website Usage and Cookies' },
-                            { id: 'section-9', label: 'Access and Correction' },
-                            { id: 'section-10', label: 'Making a Complaint' },
-                            { id: 'section-11', label: 'Contact Us' }
-                        ],
-
-                        init() {
-                            const observer = new IntersectionObserver(
-                                (entries) => {
-                                    const visibleSections = entries
-                                        .filter(entry => entry.isIntersecting)
-                                        .sort((a, b) => {
-                                            return a.boundingClientRect.top - b.boundingClientRect.top;
-                                        });
-
-                                    if (visibleSections.length) {
-                                        this.activeSection = visibleSections[0].target.id;
-                                    }
-                                },
-                                {
-                                    root: null,
-                                    rootMargin: '-120px 0px -55% 0px',
-                                    threshold: 0
+                <div class="sticky top-34 space-y-5" x-data="{
+                    activeSection: 'section-1',
+                
+                    sections: [
+                        { id: 'section-1', label: 'About this Privacy Policy' },
+                        { id: 'section-2', label: 'Personal Information We Collect' },
+                        { id: 'section-3', label: 'How We Collect and Hold Information' },
+                        { id: 'section-4', label: 'How We Use Your Information' },
+                        { id: 'section-5', label: 'Disclosure of Personal Information' },
+                        { id: 'section-6', label: 'Disclosure Outside Australia' },
+                        { id: 'section-7', label: 'Security of Personal Information' },
+                        { id: 'section-8', label: 'Website Usage and Cookies' },
+                        { id: 'section-9', label: 'Access and Correction' },
+                        { id: 'section-10', label: 'Making a Complaint' },
+                        { id: 'section-11', label: 'Contact Us' }
+                    ],
+                
+                    init() {
+                        const observer = new IntersectionObserver(
+                            (entries) => {
+                                const visibleSections = entries
+                                    .filter(entry => entry.isIntersecting)
+                                    .sort((a, b) => {
+                                        return a.boundingClientRect.top - b.boundingClientRect.top;
+                                    });
+                
+                                if (visibleSections.length) {
+                                    this.activeSection = visibleSections[0].target.id;
                                 }
-                            );
-
-                            this.sections.forEach(section => {
-                                const element = document.getElementById(section.id);
-
-                                if (element) {
-                                    observer.observe(element);
-                                }
-                            });
-                        },
-
-                        scrollToSection(id) {
-                            const element = document.getElementById(id);
-
-                            if (!element) {
-                                return;
+                            }, {
+                                root: null,
+                                rootMargin: '-120px 0px -55% 0px',
+                                threshold: 0
                             }
-
-                            this.activeSection = id;
-
-                            element.scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'start'
-                            });
-
-                            history.replaceState(null, '', '#' + id);
+                        );
+                
+                        this.sections.forEach(section => {
+                            const element = document.getElementById(section.id);
+                
+                            if (element) {
+                                observer.observe(element);
+                            }
+                        });
+                    },
+                
+                    scrollToSection(id) {
+                        const element = document.getElementById(id);
+                
+                        if (!element) {
+                            return;
                         }
-                    }"
-                >
+                
+                        this.activeSection = id;
+                
+                        element.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                
+                        history.replaceState(null, '', '#' + id);
+                    }
+                }">
 
                     {{-- Table of Contents --}}
                     <div
@@ -118,41 +113,30 @@
                             On This Page
                         </h2>
 
-                        <nav
-                            class="space-y-1 text-sm font-medium text-slate-600"
-                            aria-label="Privacy Policy table of contents"
-                        >
+                        <nav class="space-y-1 text-sm font-medium text-slate-600"
+                            aria-label="Privacy Policy table of contents">
 
-                            <template
-                                x-for="(section, index) in sections"
-                                :key="section.id"
-                            >
+                            <template x-for="(section, index) in sections" :key="section.id">
 
-                                <a
-                                    href="#"
-                                    @click.prevent="scrollToSection(section.id)"
-                                    :class="activeSection === section.id
-                                        ? 'bg-blue-50 text-blue-700 font-semibold'
-                                        : 'text-slate-600 hover:bg-slate-100 hover:text-blue-600'"
-                                    class="group relative flex items-center rounded-lg px-3 py-2 transition-all duration-200"
-                                >
+                                <a href="#" @click.prevent="scrollToSection(section.id)"
+                                    :class="activeSection === section.id ?
+                                        'bg-brand-50 text-brand-700 font-semibold' :
+                                        'text-slate-600 hover:bg-slate-100 hover:text-brand-600'"
+                                    class="group relative flex items-center rounded-lg px-3 py-2 transition-all duration-200">
 
                                     {{-- Active Indicator --}}
                                     <span
-                                        class="absolute left-0 top-1/2 h-5 w-0.5 -translate-y-1/2 rounded-full bg-blue-600 transition-all duration-200"
-                                        :class="activeSection === section.id
-                                            ? 'opacity-100'
-                                            : 'opacity-0'"
-                                    ></span>
+                                        class="absolute left-0 top-1/2 h-5 w-0.5 -translate-y-1/2 rounded-full bg-brand-600 transition-all duration-200"
+                                        :class="activeSection === section.id ?
+                                            'opacity-100' :
+                                            'opacity-0'"></span>
 
                                     {{-- Section Number --}}
-                                    <span
-                                        class="mr-2 w-5 text-xs font-semibold"
-                                        :class="activeSection === section.id
-                                            ? 'text-blue-600'
-                                            : 'text-slate-400 group-hover:text-blue-600'"
-                                        x-text="(index + 1) + '.'"
-                                    ></span>
+                                    <span class="mr-2 w-5 text-xs font-semibold"
+                                        :class="activeSection === section.id ?
+                                            'text-brand-600' :
+                                            'text-slate-400 group-hover:text-brand-600'"
+                                        x-text="(index + 1) + '.'"></span>
 
                                     {{-- Section Name --}}
                                     <span x-text="section.label"></span>
@@ -174,18 +158,9 @@
                             <div
                                 class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
 
-                                <svg
-                                    class="h-4.5 w-4.5"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    viewBox="0 0 24 24"
-                                >
-                                    <path
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        stroke-width="1.8"
-                                        d="M12 15v2m-6 4h12a2 2 0 002-2V7a2 2 0 00-2-2h-1V4a3 3 0 00-6 0v1H9a2 2 0 00-2 2v12a2 2 0 002 2z"
-                                    />
+                                <svg class="h-4.5 w-4.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                                        d="M12 15v2m-6 4h12a2 2 0 002-2V7a2 2 0 00-2-2h-1V4a3 3 0 00-6 0v1H9a2 2 0 00-2 2v12a2 2 0 002 2z" />
                                 </svg>
 
                             </div>
@@ -216,26 +191,20 @@
             <article class="min-w-0 lg:col-span-8">
 
                 <div
-                    class="rounded-2xl border border-neutral-200 bg-white px-5 py-8 shadow-[0_8px_30px_rgb(16,24,40,0.03)] sm:px-8 sm:py-10 lg:px-10 lg:py-12"
-                >
+                    class="rounded-2xl border border-neutral-200 bg-white px-5 py-8 shadow-[0_8px_30px_rgb(16,24,40,0.03)] sm:px-8 sm:py-10 lg:px-10 lg:py-12">
 
 
                     {{-- ========================================================= --}}
                     {{-- SECTION 1 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-1"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-1" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 01
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             1. About this Privacy Policy
                         </h2>
 
@@ -276,18 +245,13 @@
                     {{-- SECTION 2 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-2"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-2" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 02
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             2. What Personal Information Do We Collect and Hold?
                         </h2>
 
@@ -299,60 +263,61 @@
                         <ol class="space-y-2 pl-0 list-none">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>your full name;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>residential, mailing, and billing address;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>email address;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>telephone and mobile numbers;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>identity details (e.g., ID proof, date of birth);</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>details of the services we have provided or that you have enquired about;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
-                                <span>information relating to your employment history, skills, and educational qualifications;</span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                                <span>information relating to your employment history, skills, and educational
+                                    qualifications;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
-                                <span>any information you provide directly through our website, email, or social media;</span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                                <span>any information you provide directly through our website, email, or social
+                                    media;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>feedback, testimonials, or enquiry details; and</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>other information necessary to facilitate your dealings with us.</span>
                             </li>
 
                         </ol>
 
                         <div
-                            class="my-4 rounded-xl border border-amber-200/80 bg-amber-50 p-4 text-sm font-medium text-amber-900"
-                        >
+                            class="my-4 rounded-xl border border-amber-200/80 bg-amber-50 p-4 text-sm font-medium text-amber-900">
                             We do not store credit card information directly. Payment details,
                             where applicable, are processed securely through our banking or
                             third-party payment providers.
@@ -365,18 +330,13 @@
                     {{-- SECTION 3 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-3"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-3" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 03
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             3. How Do We Collect and Hold Personal Information?
                         </h2>
 
@@ -392,22 +352,22 @@
                         <ol class="space-y-2 list-none pl-0">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>submit an enquiry via our website;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>communicate with us through phone, email, or in-person meetings;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>participate in a consultation or assessment process; or</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>engage with us on social media platforms or marketing campaigns.</span>
                             </li>
 
@@ -425,18 +385,13 @@
                     {{-- SECTION 4 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-4"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-4" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 04
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             4. Why and How Do We Use Your Personal Information?
                         </h2>
 
@@ -447,42 +402,43 @@
                         <ol class="space-y-2 list-none pl-0">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>providing consultation and related support services;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>matching your experience and skills to appropriate qualifications;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
-                                <span>coordinating with Registered Training Organisations (RTOs) for assessment and certification;</span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                                <span>coordinating with Registered Training Organisations (RTOs) for assessment and
+                                    certification;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>processing payments and issuing invoices;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>maintaining communication and responding to enquiries;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>improving our website, services, and marketing;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>generating internal reports and business analytics; and</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>complying with legal obligations and resolving disputes.</span>
                             </li>
 
@@ -495,20 +451,19 @@
                         <ul class="space-y-2 list-none pl-0">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>sending you updates, offers, or information about new services;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>contacting you via email, SMS, or phone for consultation follow-ups.</span>
                             </li>
 
                         </ul>
 
                         <div
-                            class="mt-4 rounded-xl border border-blue-100 bg-blue-50/70 p-4 text-sm font-medium text-blue-900"
-                        >
+                            class="mt-4 rounded-xl border border-brand-100 bg-brand-50/70 p-4 text-sm font-medium text-brand-900">
                             You can request to <strong>opt out</strong> of receiving marketing
                             communications at any time by contacting us.
                         </div>
@@ -520,18 +475,13 @@
                     {{-- SECTION 5 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-5"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-5" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 05
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             5. Who Do We Disclose Personal Information To?
                         </h2>
 
@@ -542,17 +492,18 @@
                         <ol class="space-y-2 list-none pl-0">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>our employees, contractors, and internal departments;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
-                                <span><strong>Registered Training Organisations (RTOs)</strong> for qualification assessment and certification;</span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                                <span><strong>Registered Training Organisations (RTOs)</strong> for qualification assessment
+                                    and certification;</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>third-party service providers who assist us in operations, such as:</span>
                             </li>
 
@@ -580,22 +531,23 @@
                         <ol start="4" class="space-y-2 list-none pl-0">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>professional advisers (lawyers, accountants, auditors);</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>payment service operators (banks, payment gateways);</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
-                                <span>government agencies, regulatory authorities, or law enforcement (as required by law); and</span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
+                                <span>government agencies, regulatory authorities, or law enforcement (as required by law);
+                                    and</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>other parties authorised by you.</span>
                             </li>
 
@@ -608,18 +560,13 @@
                     {{-- SECTION 6 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-6"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-6" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 06
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             6. Do We Disclose Personal Information Outside Australia?
                         </h2>
 
@@ -641,18 +588,13 @@
                     {{-- SECTION 7 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-7"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-7" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 07
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             7. Security of Your Personal Information
                         </h2>
 
@@ -668,8 +610,7 @@
                         </p>
 
                         <div
-                            class="mt-4 rounded-xl border border-amber-200/80 bg-amber-50 p-4 text-sm font-medium text-amber-900"
-                        >
+                            class="mt-4 rounded-xl border border-amber-200/80 bg-amber-50 p-4 text-sm font-medium text-amber-900">
                             While we strive to protect your data, no system can guarantee absolute
                             security, and you acknowledge that you provide information at your own risk.
                         </div>
@@ -681,18 +622,13 @@
                     {{-- SECTION 8 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-8"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-8" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 08
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             8. Website Usage and Cookies
                         </h2>
 
@@ -704,22 +640,22 @@
                         <ul class="space-y-2 list-none pl-0">
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>your IP address,</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>browser type,</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>date and time of visit, and</span>
                             </li>
 
                             <li class="flex items-start gap-3">
-                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"></span>
+                                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-600"></span>
                                 <span>pages viewed.</span>
                             </li>
 
@@ -743,18 +679,13 @@
                     {{-- SECTION 9 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-9"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-9" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 09
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             9. Access and Correction of Personal Information
                         </h2>
 
@@ -781,18 +712,13 @@
                     {{-- SECTION 10 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-10"
-                        class="scroll-mt-28 space-y-3 pb-12"
-                    >
+                    <section id="section-10" class="scroll-mt-34 space-y-3 pb-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 10
                         </span>
 
-                        <h2
-                            class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl"
-                        >
+                        <h2 class="border-b border-slate-100 pb-3 text-xl font-bold text-slate-900 sm:text-2xl">
                             10. Making a Complaint
                         </h2>
 
@@ -803,10 +729,8 @@
 
                         <p class="leading-relaxed">
                             You can make a complaint by emailing
-                            <a
-                                href="mailto:info@openschooleducation.com"
-                                class="font-bold text-blue-700 underline hover:text-blue-800"
-                            >
+                            <a href="mailto:info@openschooleducation.com"
+                                class="font-bold text-brand-700 underline hover:text-brand-800">
                                 info@openschooleducation.com
                             </a>
                             with your name, contact details, and a clear description of your concern.
@@ -826,12 +750,9 @@
                     {{-- SECTION 11 --}}
                     {{-- ========================================================= --}}
 
-                    <section
-                        id="section-11"
-                        class="scroll-mt-28 space-y-4 border-t border-slate-200 pt-8"
-                    >
+                    <section id="section-11" class="scroll-mt-34 space-y-4 border-t border-slate-200 pt-8">
 
-                        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
                             Section 11
                         </span>
 
@@ -843,9 +764,7 @@
                             For any questions regarding these Terms, please contact:
                         </p>
 
-                        <div
-                            class="space-y-3 rounded-2xl bg-slate-900 p-6 text-white"
-                        >
+                        <div class="space-y-3 rounded-2xl bg-slate-900 p-6 text-white">
 
                             <h3 class="text-lg font-bold">
                                 Open School Education
@@ -858,10 +777,8 @@
                                         Email:
                                     </span>
 
-                                    <a
-                                        href="mailto:info@openschool education.com"
-                                        class="ml-1 text-blue-400 hover:underline"
-                                    >
+                                    <a href="mailto:info@openschool education.com"
+                                        class="ml-1 text-brand-400 hover:underline">
                                         info@openschool education.com
                                     </a>
                                 </p>
@@ -871,12 +788,8 @@
                                         Website:
                                     </span>
 
-                                    <a
-                                        href="https://openschooleducation.com/"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        class="ml-1 text-blue-400 hover:underline"
-                                    >
+                                    <a href="https://openschooleducation.com/" target="_blank" rel="noopener noreferrer"
+                                        class="ml-1 text-brand-400 hover:underline">
                                         https://openschooleducation.com/
                                     </a>
                                 </p>

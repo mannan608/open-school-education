@@ -18,7 +18,8 @@
 
             </div>
             {{-- Heading --}}
-            <h1 class="text-2xl sm:text-3xl font-bold tracking-[-0.035em] text-neutral-950 md:text-4xl lg:text-5xl uppercase">
+            <h1
+                class="text-2xl sm:text-3xl font-bold tracking-[-0.035em] text-neutral-950 md:text-4xl lg:text-5xl uppercase">
 
                 Terms and Conditions
 
@@ -38,173 +39,151 @@
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
 
-            <aside class="lg:col-span-4 space-y-6">
-    <div
-        class="space-y-5 sticky top-24"
-        x-data="{
-            activeSection: 'section-1',
-
-            sections: [
-                { id: 'section-1', label: 'Introduction' },
-                { id: 'section-2', label: 'About Us' },
-                { id: 'section-3', label: 'Services' },
-                { id: 'section-4', label: 'Fees & Payments' },
-                { id: 'section-5', label: 'Refund Policy' },
-                { id: 'section-6', label: 'Client Responsibilities' },
-                { id: 'section-7', label: 'RTO Partnership' },
-                { id: 'section-8', label: 'Disclaimer' },
-                { id: 'section-9', label: 'Liability' },
-                { id: 'section-10', label: 'Privacy' },
-                { id: 'section-11', label: 'Intellectual Property' },
-                { id: 'section-12', label: 'Amendments' },
-                { id: 'section-13', label: 'Governing Law' },
-                { id: 'section-14', label: 'Contact Us' }
-            ],
-
-            init() {
-                const observer = new IntersectionObserver(
-                    (entries) => {
-                        const visibleSections = entries
-                            .filter(entry => entry.isIntersecting)
-                            .sort((a, b) => {
-                                return a.boundingClientRect.top - b.boundingClientRect.top;
-                            });
-
-                        if (visibleSections.length) {
-                            this.activeSection = visibleSections[0].target.id;
-                        }
+            <aside class="lg:col-span-4 space-y-6 hidden lg:block">
+                <div class="space-y-5 sticky top-34" x-data="{
+                    activeSection: 'section-1',
+                
+                    sections: [
+                        { id: 'section-1', label: 'Introduction' },
+                        { id: 'section-2', label: 'About Us' },
+                        { id: 'section-3', label: 'Services' },
+                        { id: 'section-4', label: 'Fees & Payments' },
+                        { id: 'section-5', label: 'Refund Policy' },
+                        { id: 'section-6', label: 'Client Responsibilities' },
+                        { id: 'section-7', label: 'RTO Partnership' },
+                        { id: 'section-8', label: 'Disclaimer' },
+                        { id: 'section-9', label: 'Liability' },
+                        { id: 'section-10', label: 'Privacy' },
+                        { id: 'section-11', label: 'Intellectual Property' },
+                        { id: 'section-12', label: 'Amendments' },
+                        { id: 'section-13', label: 'Governing Law' },
+                        { id: 'section-14', label: 'Contact Us' }
+                    ],
+                
+                    init() {
+                        const observer = new IntersectionObserver(
+                            (entries) => {
+                                const visibleSections = entries
+                                    .filter(entry => entry.isIntersecting)
+                                    .sort((a, b) => {
+                                        return a.boundingClientRect.top - b.boundingClientRect.top;
+                                    });
+                
+                                if (visibleSections.length) {
+                                    this.activeSection = visibleSections[0].target.id;
+                                }
+                            }, {
+                                root: null,
+                                rootMargin: '-120px 0px -55% 0px',
+                                threshold: 0
+                            }
+                        );
+                
+                        this.sections.forEach(section => {
+                            const element = document.getElementById(section.id);
+                
+                            if (element) {
+                                observer.observe(element);
+                            }
+                        });
+                
+                        this.$cleanup = () => observer.disconnect();
                     },
-                    {
-                        root: null,
-                        rootMargin: '-120px 0px -55% 0px',
-                        threshold: 0
+                
+                    scrollToSection(id) {
+                        const element = document.getElementById(id);
+                
+                        if (!element) {
+                            return;
+                        }
+                
+                        this.activeSection = id;
+                
+                        element.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                
+                        history.replaceState(null, '', '#' + id);
                     }
-                );
+                }">
 
-                this.sections.forEach(section => {
-                    const element = document.getElementById(section.id);
+                    {{-- Main Overview Card --}}
+                    <div
+                        class="overflow-hidden rounded-2xl border border-neutral-200 bg-white px-12 py-16 shadow-[0_8px_30px_rgb(16,24,40,0.04)] md:px-4 md:py-8">
 
-                    if (element) {
-                        observer.observe(element);
-                    }
-                });
+                        <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">
+                            On This Page
+                        </h2>
 
-                this.$cleanup = () => observer.disconnect();
-            },
+                        <nav class="space-y-1 text-sm font-medium text-slate-600" aria-label="Table of contents">
 
-            scrollToSection(id) {
-                const element = document.getElementById(id);
+                            <template x-for="(section, index) in sections" :key="section.id">
 
-                if (!element) {
-                    return;
-                }
+                                <a href="#" @click.prevent="scrollToSection(section.id)"
+                                    :class="activeSection === section.id ?
+                                        'bg-brand-50 text-brand-700 font-semibold' :
+                                        'text-slate-600 hover:bg-slate-100 hover:text-brand-600'"
+                                    class="group relative flex items-center rounded-lg px-3 py-2 transition-all duration-200">
 
-                this.activeSection = id;
+                                    {{-- Active Indicator --}}
+                                    <span
+                                        class="absolute left-0 top-1/2 h-5 w-0.5 -translate-y-1/2 rounded-full bg-brand-600 transition-all duration-200"
+                                        :class="activeSection === section.id ?
+                                            'opacity-100' :
+                                            'opacity-0'"></span>
 
-                element.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
+                                    {{-- Number --}}
+                                    <span class="mr-2 w-5 text-xs font-semibold"
+                                        :class="activeSection === section.id ?
+                                            'text-brand-600' :
+                                            'text-slate-400 group-hover:text-brand-600'"
+                                        x-text="(index + 1) + '.'"></span>
 
-                history.replaceState(null, '', '#' + id);
-            }
-        }"
-    >
+                                    {{-- Label --}}
+                                    <span x-text="section.label"></span>
 
-        {{-- Main Overview Card --}}
-        <div
-            class="overflow-hidden rounded-2xl border border-neutral-200 bg-white px-12 py-16 shadow-[0_8px_30px_rgb(16,24,40,0.04)] md:px-4 md:py-8">
+                                </a>
 
-            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">
-                On This Page
-            </h2>
+                            </template>
 
-            <nav
-                class="space-y-1 text-sm font-medium text-slate-600"
-                aria-label="Table of contents"
-            >
+                        </nav>
 
-                <template x-for="(section, index) in sections" :key="section.id">
-
-                    <a
-                        href="#"
-                        @click.prevent="scrollToSection(section.id)"
-                        :class="activeSection === section.id
-                            ? 'bg-blue-50 text-blue-700 font-semibold'
-                            : 'text-slate-600 hover:bg-slate-100 hover:text-blue-600'"
-                        class="group relative flex items-center rounded-lg px-3 py-2 transition-all duration-200"
-                    >
-
-                        {{-- Active Indicator --}}
-                        <span
-                            class="absolute left-0 top-1/2 h-5 w-0.5 -translate-y-1/2 rounded-full bg-blue-600 transition-all duration-200"
-                            :class="activeSection === section.id
-                                ? 'opacity-100'
-                                : 'opacity-0'"
-                        ></span>
-
-                        {{-- Number --}}
-                        <span
-                            class="mr-2 w-5 text-xs font-semibold"
-                            :class="activeSection === section.id
-                                ? 'text-blue-600'
-                                : 'text-slate-400 group-hover:text-blue-600'"
-                            x-text="(index + 1) + '.'"
-                        ></span>
-
-                        {{-- Label --}}
-                        <span x-text="section.label"></span>
-
-                    </a>
-
-                </template>
-
-            </nav>
-
-        </div>
+                    </div>
 
 
-        {{-- Security Note --}}
-        <div class="rounded-2xl border border-brand-100 bg-brand-50/60 p-5">
+                    {{-- Security Note --}}
+                    <div class="rounded-2xl border border-brand-100 bg-brand-50/60 p-5">
 
-            <div class="flex gap-3">
+                        <div class="flex gap-3">
 
-                <div
-                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600"
-                >
-                    <svg
-                        class="h-4.5 w-4.5"
-                        fill="none"
-                        stroke="currentColor"
-                        viewBox="0 0 24 24"
-                    >
-                        <path
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            stroke-width="1.8"
-                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622C17.176 19.29 21 14.591 21 9c0-1.042-.133-2.052-.382-3.016z"
-                        />
-                    </svg>
-                </div>
+                            <div
+                                class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-600">
+                                <svg class="h-4.5 w-4.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622C17.176 19.29 21 14.591 21 9c0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
 
-                <div>
+                            <div>
 
-                    <h3 class="text-sm font-semibold text-neutral-800">
-                        Read before continuing
-                    </h3>
+                                <h3 class="text-sm font-semibold text-neutral-800">
+                                    Read before continuing
+                                </h3>
 
-                    <p class="mt-1 text-xs leading-5 text-neutral-500">
-                        These terms govern your use of the Open School Education website and associated services.
-                    </p>
+                                <p class="mt-1 text-xs leading-5 text-neutral-500">
+                                    These terms govern your use of the Open School Education website and associated
+                                    services.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
 
                 </div>
-
-            </div>
-
-        </div>
-
-    </div>
-</aside>
+            </aside>
 
             <article class="min-w-0 lg:col-span-8">
 
@@ -214,8 +193,8 @@
                     class="rounded-2xl border border-neutral-200 bg-white px-5 py-8 shadow-[0_8px_30px_rgb(16,24,40,0.03)] sm:px-8 sm:py-10 lg:px-10 lg:py-12">
 
                     <!-- Section 1 -->
-                    <section id="section-1" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 01</span>
+                    <section id="section-1" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 01</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             1. Introduction
                         </h2>
@@ -237,8 +216,8 @@
                     </section>
 
                     <!-- Section 2 -->
-                    <section id="section-2" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 02</span>
+                    <section id="section-2" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 02</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             2. About Open School Education
                         </h2>
@@ -256,20 +235,20 @@
                         </p>
                         <ul class="space-y-2 list-none pl-0">
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Assessing their work experience and skills;</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Matching them to suitable qualifications under the Australian Qualifications Framework
                                     (AQF);</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Guiding them through the documentation and evidence submission process;</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Referring them to partnered or trusted RTOs for formal assessment and
                                     certification.</span>
                             </li>
@@ -281,8 +260,8 @@
                     </section>
 
                     <!-- Section 3 -->
-                    <section id="section-3" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 03</span>
+                    <section id="section-3" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 03</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             3. Services
                         </h2>
@@ -318,33 +297,33 @@
                     </section>
 
                     <!-- Section 4 -->
-                    <section id="section-4" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 04</span>
+                    <section id="section-4" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 04</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             4. Fees and Payments
                         </h2>
                         <ul class="space-y-3 list-none pl-0">
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>All fees are clearly communicated before service commencement.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Consultation fees (if applicable) are payable prior to initiating the Open School
                                     Education application process.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Open School Education may collect fees for consultation, administrative assistance, or
                                     document processing.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Qualification and assessment fees are payable directly to the RTO, unless otherwise
                                     arranged through Open School Education.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Fees may vary depending on qualification level, RTO requirements, and service
                                     scope.</span>
                             </li>
@@ -352,8 +331,8 @@
                     </section>
 
                     <!-- Section 5 -->
-                    <section id="section-5" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 05</span>
+                    <section id="section-5" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 05</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             5. Refund Policy
                         </h2>
@@ -363,31 +342,31 @@
                         </p>
                         <ul class="space-y-3 list-none pl-0 my-3">
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>If the consultation has not yet been conducted, a full refund may be issued upon
                                     written request within 7 days of payment.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Once consultation, qualification matching, or document preparation has commenced, fees
                                     are non-refundable.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>RTO-related fees are subject to the refund policies of the respective RTO.</span>
                             </li>
                         </ul>
                         <div
-                            class="p-4 rounded-xl bg-blue-50/70 border border-blue-100 text-blue-900 text-sm font-medium mt-4">
+                            class="p-4 rounded-xl bg-brand-50/70 border border-brand-100 text-brand-900 text-sm font-medium mt-4">
                             All refund requests must be submitted in writing to:
                             <a href="mailto:support@openschooleducation.com"
-                                class="underline font-bold text-blue-700 hover:text-blue-800">support@openschooleducation.com</a>.
+                                class="underline font-bold text-brand-700 hover:text-brand-800">support@openschooleducation.com</a>.
                         </div>
                     </section>
 
                     <!-- Section 6 -->
-                    <section id="section-6" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 06</span>
+                    <section id="section-6" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 06</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             6. Client Responsibilities
                         </h2>
@@ -396,22 +375,22 @@
                         </p>
                         <ul class="space-y-2 list-none pl-0">
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Provide accurate and truthful information regarding their work history, skills, and
                                     qualifications.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Supply all required documentation, such as resumes, work references, and
                                     identification, in a timely manner.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Understand that providing false or misleading information may result in
                                     disqualification or rejection by the RTO.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Cooperate with Open School Education and the RTO during the assessment process.</span>
                             </li>
                         </ul>
@@ -422,8 +401,8 @@
                     </section>
 
                     <!-- Section 7 -->
-                    <section id="section-7" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 07</span>
+                    <section id="section-7" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 07</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             7. Partnership with RTOs
                         </h2>
@@ -441,8 +420,8 @@
                     </section>
 
                     <!-- Section 8 -->
-                    <section id="section-8" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 08</span>
+                    <section id="section-8" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 08</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             8. Disclaimer
                         </h2>
@@ -464,8 +443,8 @@
                     </section>
 
                     <!-- Section 9 -->
-                    <section id="section-9" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 09</span>
+                    <section id="section-9" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 09</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             9. Limitation of Liability
                         </h2>
@@ -474,17 +453,17 @@
                         </p>
                         <ul class="space-y-3 list-none pl-0">
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Open School Education shall not be liable for any indirect, incidental, or
                                     consequential losses.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Total liability for any claim arising under these Terms shall not exceed the total
                                     amount paid by the client for our services.</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0"></span>
+                                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0"></span>
                                 <span>Clients agree to indemnify Open School Education against any loss or claim arising
                                     from their use of services or provision of false information.</span>
                             </li>
@@ -492,8 +471,8 @@
                     </section>
 
                     <!-- Section 10 -->
-                    <section id="section-10" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 10</span>
+                    <section id="section-10" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 10</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             10. Privacy and Data Protection
                         </h2>
@@ -514,8 +493,8 @@
                     </section>
 
                     <!-- Section 11 -->
-                    <section id="section-11" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 11</span>
+                    <section id="section-11" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 11</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             11. Intellectual Property
                         </h2>
@@ -529,8 +508,8 @@
                     </section>
 
                     <!-- Section 12 -->
-                    <section id="section-12" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 12</span>
+                    <section id="section-12" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 12</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             12. Amendments to Terms
                         </h2>
@@ -544,8 +523,8 @@
                     </section>
 
                     <!-- Section 13 -->
-                    <section id="section-13" class="scroll-mt-8 space-y-3">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 13</span>
+                    <section id="section-13" class="scroll-mt-34 space-y-3 pb-8">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 13</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-100 pb-3">
                             13. Governing Law
                         </h2>
@@ -558,8 +537,8 @@
                     </section>
 
                     <!-- Section 14 -->
-                    <section id="section-14" class="scroll-mt-8 space-y-4 pt-4 border-t border-slate-200">
-                        <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Section 14</span>
+                    <section id="section-14" class="scroll-mt-34 space-y-4 pt-4 border-t border-slate-200">
+                        <span class="text-xs font-bold text-brand-600 uppercase tracking-widest">Section 14</span>
                         <h2 class="text-xl sm:text-2xl font-bold text-slate-900">
                             14. Contact Us
                         </h2>
@@ -572,12 +551,12 @@
                                 <p>
                                     <span class="font-medium text-slate-400">Email:</span>
                                     <a href="mailto:info@openschooleducation.com"
-                                        class="text-blue-400 hover:underline ml-1">info@openschool education.com</a>
+                                        class="text-brand-400 hover:underline ml-1">info@openschool education.com</a>
                                 </p>
                                 <p>
                                     <span class="font-medium text-slate-400">Website:</span>
                                     <a href="https://openschooleducation.com/" target="_blank"
-                                        class="text-blue-400 hover:underline ml-1">https://openschooleducation.com/</a>
+                                        class="text-brand-400 hover:underline ml-1">https://openschooleducation.com/</a>
                                 </p>
                             </div>
                         </div>

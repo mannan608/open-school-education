@@ -14,16 +14,16 @@ class FrontendController extends Controller
     public function homePage()
     {
         $industries = json_decode(
-        file_get_contents(resource_path('data/industries.json')),
-        true
-    );
-// return $industries;
+            file_get_contents(resource_path('data/industries.json')),
+            true
+        );
+        // return $industries;
         return view('frontend.pages.home.home', compact('industries'));
     }
 
     public function aboutPage()
     {
-        
+
         return view('frontend.pages.about.about');
     }
 
@@ -31,34 +31,45 @@ class FrontendController extends Controller
     {
         return view('frontend.pages.contact');
     }
-   
+
     public function registration()
     {
         return view('frontend.pages.register');
     }
 
-      public function login()
+    public function login()
     {
         return view('frontend.pages.login');
     }
-   
-     public function howWeWork(){
+
+    public function howWeWork()
+    {
         return view('frontend.pages.how-we-works.index');
     }
-    public function privacyPolicy(){
+    public function privacyPolicy()
+    {
         return view('frontend.pages.privacy-policy');
     }
-    public function termsConditions(){
+    public function termsConditions()
+    {
         return view('frontend.pages.terms-conditions');
     }
 
-    public function owner(){
+    public function owner()
+    {
         return view('frontend.pages.teams.owner');
     }
-     public function patners(){
+    public function patners()
+    {
         return view('frontend.pages.patner.index');
     }
-      public function faqs(){
+    public function faqs()
+    {
         return view('frontend.pages.faq.index');
+    }
+
+     public function Points()
+    {
+        return view('frontend.pages.points');
     }
 }
