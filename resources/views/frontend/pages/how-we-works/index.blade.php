@@ -8,7 +8,7 @@
             class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none">
         </div>
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
             <!-- Section Header -->
             <div class="space-y-3 max-w-3xl mx-auto flex items-center flex-col text-center justify-center mb-8">
                 <div

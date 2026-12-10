@@ -1,7 +1,7 @@
 @extends('frontend.layouts.app')
 
 @section('content')
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <main class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-12 lg:py-16">
 
         {{-- Page Header --}}
         <header class="mx-auto max-w-4xl pb-8 text-center lg:pb-10">

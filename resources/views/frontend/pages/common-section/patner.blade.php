@@ -47,7 +47,7 @@
 
 <section id="partners" aria-label="Our RTO Partners and Affiliates"
     class="pt-10">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
         <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
 
             <!-- Left Label -->

@@ -6,7 +6,7 @@
         <div class="absolute bottom-0 -right-24 h-96 w-96 rounded-full bg-amber-500/[0.04] blur-3xl"></div>
     </div>
 
-    <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
 
         <!-- Section Header -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-8 sm:pb-10">

@@ -4,7 +4,7 @@
 
     @include('frontend.pages.home.section.hero')
   <!-- RPL Process Section -->
-    {{-- <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8">
+    {{-- <section class="py-16 md:py-24 px-5 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto">
 
             <!-- Section Header -->

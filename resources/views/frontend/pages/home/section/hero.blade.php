@@ -93,12 +93,12 @@
                  </p>
                  {{-- Action Buttons --}}
                  <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5 sm:pt-2">
-                     <a href=""
+                     <a href="{{route('qualifications')}}"
                          class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-500 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-500/20 transition-all duration-300 hover:scale-[1.02] hover:bg-brand-600 hover:shadow-brand-500/30 active:scale-95 sm:w-auto sm:px-6">
                          <span>All Qualifications</span>
                          <iconify-icon icon="lucide:arrow-right" class="text-lg"></iconify-icon>
                      </a>
-                      <a href=""
+                      <a href="{{route('eligibility.show')}}"
                          class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-brand-800 shadow-lg transition-all duration-300 hover:scale-[1.02]  active:scale-95 sm:w-auto sm:px-6">
                          <iconify-icon icon="lucide:clock-7" class="text-lg"></iconify-icon>
                          <span>Free 40 Sec. RPL Skill Assessment</span>

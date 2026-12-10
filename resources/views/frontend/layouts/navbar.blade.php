@@ -6,7 +6,7 @@
     <header class="fixed top-0 left-0 w-full z-50 border-0  bg-white backdrop-blur-md shadow-sm dark:bg-neutral-900/95">
 
         <div class="bg-brand-100">
-            <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between h-10 text-xs">
+            <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 flex items-center justify-between h-10 text-xs">
                 <div class="flex items-center gap-2">
                     <span class="text-brand-500 text-xs font-medium hidden sm:inline">Nationally Recognised Australian
                         Qualifications accredited by AQF</span>
@@ -23,7 +23,7 @@
             </div>
         </div>
 
-        <nav class="max-w-7xl mx-auto px-5 lg:px-8">
+        <nav class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
 
             <div class="flex justify-between items-center h-18 md:h-20">
                 <!-- Mobile Menu Button -->
@@ -87,7 +87,7 @@
                     <div id="industryDropdownHover"
                         class="z-10 hidden top-full left-0 w-full bg-white shadow-xl capitalize ">
 
-                        <div class="max-w-7xl mx-auto px-4 md:px-6 py-5 md:py-6 text-[#1C2826] font-sans antialiased">
+                        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-5 md:py-6 text-[#1C2826] font-sans antialiased">
                             <div class="grid grid-cols-12 gap-8">
                                <div class="col-span-4">
                                 @include('frontend.layouts.trust-rating')
@@ -156,7 +156,7 @@
                     <div id="courseDropdownHover"
                         class="z-10 hidden top-full left-0 w-full bg-white shadow-xl capitalize ">
 
-                        <div class="max-w-7xl mx-auto px-4 md:px-6 py-5 md:py-6 text-[#1C2826] font-sans antialiased">
+                        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-5 md:py-6 text-[#1C2826] font-sans antialiased">
                             <div class="grid grid-cols-12 gap-8">
                                 <div class="col-span-4">
                                 @include('frontend.layouts.trust-rating')

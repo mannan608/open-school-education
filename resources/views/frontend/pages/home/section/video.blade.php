@@ -1,6 +1,6 @@
   <!-- SECTION 4: VIDEO / STORY -->
         <section class="surface-hero text-white py-16 sm:py-24">
-            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                     <!-- Left 7 Cols: Cinematic Story Frame -->
                     <div class="lg:col-span-7">

@@ -1,6 +1,6 @@
  <!-- FOOTER -->
  <footer class="bg-slate-900 text-slate-400 pt-8 md:pt-16 pb-24 border-t border-slate-800">
-     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
          <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
              <div class="col-span-2">
                  <div class="flex items-center space-x-2 mb-4 -mt-5">

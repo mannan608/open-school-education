@@ -1,4 +1,4 @@
-<div class="max-w-7xl mx-auto px-5 lg:px-8">
+<div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
 
     <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 

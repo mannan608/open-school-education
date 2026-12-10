@@ -60,8 +60,8 @@
         <div class="absolute bottom-0 -left-24 h-80 w-80 rounded-full bg-blue-500/5 blur-3xl"></div>
     </div>
 
-    <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
 
             <!-- Left 5 Cols: Sticky Editorial Book Showcase & Download CTA -->
             <div class="lg:col-span-5 lg:sticky lg:top-10">

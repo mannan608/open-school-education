@@ -1,4 +1,4 @@
- <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+ <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 w-full">
             <div class="flex flex-col items-center justify-center">
                 <div class="h-1.5 w-14 bg-brand-500 rounded-full mb-3"></div>
                 <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 tracking-tight">Why Us?</h1>
