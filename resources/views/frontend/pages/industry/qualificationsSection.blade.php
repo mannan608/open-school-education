@@ -2,6 +2,7 @@
   <section id="courses" x-data="{
       searchQuery: @js(request('search', '')),
       selectedLevel: '',
+      visibleCount: 6,
       courses: {{ Illuminate\Support\Js::from($courses) }},
   
       get levels() {
@@ -35,10 +36,19 @@
               return searchableText.includes(query);
           });
       },
+
+      get visibleCourses() {
+          return this.filteredCourses.slice(0, this.visibleCount);
+      },
+
+      loadMore() {
+          this.visibleCount += 6;
+      },
   
       resetFilters() {
           this.searchQuery = '';
           this.selectedLevel = '';
+          this.visibleCount = 6;
       }
   }" class="bg-slate-50 py-14 md:py-20">
 
@@ -76,7 +86,7 @@
                               </svg>
                           </span>
 
-                          <input id="course-search" type="text" name="search" x-model="searchQuery"
+                          <input id="course-search" type="text" name="search" x-model="searchQuery" @input="visibleCount = 6"
                               placeholder="Search by title, code, keyword, or provider..."
                               class="h-11 w-full rounded-xl border border-slate-200 bg-slate-50/70 pl-11 pr-10 text-sm text-slate-800 placeholder:text-slate-400 transition-all duration-150 hover:border-slate-300 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/15 focus:outline-hidden">
 
@@ -103,7 +113,7 @@
                               </svg>
                           </span>
 
-                          <select id="course-level" name="level" x-model="selectedLevel"
+                          <select id="course-level" name="level" x-model="selectedLevel" @change="visibleCount = 6"
                               class="h-11 w-full cursor-pointer appearance-none rounded-xl border border-slate-200 bg-slate-50/70 pl-10 pr-10 text-sm font-medium text-slate-700 transition-all duration-150 hover:border-slate-300 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/15 focus:outline-hidden">
                               <option value="">All Levels</option>
                               <template x-for="level in levels" :key="level">
@@ -124,8 +134,8 @@
               <div
                   class="mt-3.5 flex items-center justify-between border-t border-slate-100 pt-3 text-xs text-slate-500">
                   <span>
-                      Showing <strong class="font-semibold text-slate-800" x-text="filteredCourses.length"></strong>
-                      of <strong class="font-semibold text-slate-800" x-text="courses.length"></strong> qualifications
+                      Showing <strong class="font-semibold text-slate-800" x-text="visibleCourses.length"></strong>
+                      of <strong class="font-semibold text-slate-800" x-text="filteredCourses.length"></strong> matching qualifications
                   </span>
                   <span x-show="selectedLevel" x-cloak class="font-medium text-brand-700"
                       x-text="'Level: ' + selectedLevel"></span>
@@ -134,7 +144,7 @@
 
           {{-- Cards Grid --}}
           <div x-show="filteredCourses.length > 0" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-              <template x-for="course in filteredCourses" :key="course.slug">
+              <template x-for="course in visibleCourses" :key="course.slug">
 
                   <article
                       class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-lg">
@@ -214,6 +224,13 @@
                   </article>
 
               </template>
+          </div>
+
+          <div class="mt-8 flex justify-center" x-show="visibleCourses.length < filteredCourses.length" x-cloak>
+              <button type="button" @click="loadMore()"
+                  class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white shadow-xs transition-colors hover:bg-brand-700 focus:ring-4 focus:ring-brand-500/20 focus:outline-hidden">
+                  Load More
+              </button>
           </div>
 
           {{-- Empty State --}}
