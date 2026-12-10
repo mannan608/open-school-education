@@ -77,6 +77,7 @@
 
     @include('frontend.pages.home.section.get-certificate-process')
     @include('frontend.pages.home.section.industry')
+    @include('frontend.pages.home.section.video')
     @include('frontend.pages.home.section.chapter')
     @include('frontend.pages.home.section.blogs')
     @include('frontend.pages.common-section.patner')

@@ -66,7 +66,7 @@
                                     d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
                             </svg>
                         </a> --}}
-                        <a href="#rpl-assessment"
+                        <a href="{{route('eligibility.show')}}"
                             class="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-secondary-500/20 transition-all duration-200 hover:bg-brand-600 hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-brand-950">
                             <span>Free 40 Sec. RPL Skill Assessment</span>
                             <svg class="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" fill="none"

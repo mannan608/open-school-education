@@ -52,7 +52,7 @@
 
             <!-- Left Label -->
             <div class="lg:pr-8 lg:border-r lg:border-slate-300 shrink-0">
-                <span class="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-brand-700 mb-1">
+                <span class="inline-flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wider text-brand-700 mb-1">
                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                     Verified Accreditation
                 </span>
