@@ -73,8 +73,10 @@
         </div>
     </section> --}}
 
+    {{-- , ['industries' => $industries] --}}
+
     @include('frontend.pages.home.section.get-certificate-process')
-    @include('frontend.pages.home.section.industry', ['industries' => $industries])
+    @include('frontend.pages.home.section.industry')
     @include('frontend.pages.home.section.chapter')
     @include('frontend.pages.home.section.blogs')
     @include('frontend.pages.common-section.patner')

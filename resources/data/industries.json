@@ -29,7 +29,7 @@
 
   
   {
-    "id": 2,
+    "id": 3,
     "name": "Civil Construction",
     "slug": "civil-construction",
     "short_name": "Civil Construction",
@@ -43,7 +43,7 @@
   },
   
   {
-    "id": 9,
+    "id": 4,
     "name": "Engineering",
     "slug": "engineering",
     "short_name": "Engineering",
@@ -56,7 +56,7 @@
     "banner": "/industry/engineering/engineering.jpg"
   },
   {
-    "id": 4,
+    "id": 5,
     "name": "Building and Construction Trades",
     "slug": "building-and-construction-trades",
     "short_name": "Building & Construction",
@@ -69,7 +69,7 @@
     "banner": "/industry/building-and-construction-trades/building-and-construction-trades.jpg"
   },
   {
-    "id": 1,
+    "id": 6,
     "name": "Health and Community Services",
     "slug": "health-and-community-services",
     "short_name": "Health & Community",
@@ -82,9 +82,9 @@
     "banner": "images/industry/health-and-community-services/health-and-community-services.webp"
   },
     {
-    "id": 13,
+    "id": 7,
     "name": "Business and Finance",
-    "slug": "business-services",
+    "slug": "business-and-finance",
     "short_name": "Business & Finance",
     "short_description": "Develop capabilities in business operations, administration, leadership and financial services.",
     "icon": "briefcase-business",
@@ -95,7 +95,7 @@
     "banner": "/industry/business-and-finance/business-and-finance.jpg"
   },
   {
-    "id": 14,
+    "id": 8,
     "name": "Retail Services",
     "slug": "retail-services",
     "short_name": "Retail Services",
@@ -108,7 +108,7 @@
     "banner": "/industry/retail-services/retail-services.jpg"
   },
   {
-    "id": 5,
+    "id": 9,
     "name": "Hospitality and Commercial Cookery",
     "slug": "hospitality-and-commercial-cookery",
     "short_name": "Hospitality & Cookery",
@@ -121,7 +121,7 @@
     "banner": "/industry/hospitality-and-commercial-cookery/hospitality-and-commercial-cookery.jpg"
   },
   {
-    "id": 11,
+    "id": 10,
     "name": "Beauty and Hairdressing",
     "slug": "beauty-and-hairdressing",
     "short_name": "Beauty & Hairdressing",
@@ -134,7 +134,7 @@
     "banner": "/industry/beauty-and-hairdressing/beauty-and-hairdressing.jpg"
   },
     {
-    "id": 12,
+    "id": 11,
     "name": "Information Technology",
     "slug": "information-technology",
     "short_name": "Information Technology",
