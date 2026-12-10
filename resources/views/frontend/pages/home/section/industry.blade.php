@@ -352,7 +352,7 @@
                                         </p>
                                     </div>
 
-                                     <a :href="selectedIndustry?.url"
+                                    <a :href="selectedIndustry?.slug ? '{{ url('/industries') }}/' + encodeURIComponent(selectedIndustry.slug) : '{{ url('/industries') }}'"
                                         class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#9F1239] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#881337]">
                                         <span>Explore Industry</span>
 
