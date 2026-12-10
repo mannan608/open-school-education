@@ -99,7 +99,7 @@
                 <div class="divide-y divide-slate-100">
 
                     <template x-for="(industry, index) in filteredIndustries" :key="industry.id">
-                        <a :href="industry.url || '#'"
+                        <a :href="'{{ url('/industries') }}/' + encodeURIComponent(industry.slug)"
                             class="group flex min-w-0 items-center justify-between gap-3 py-4 transition-colors duration-200 hover:bg-[#FAF8F5] active:bg-slate-100">
 
                             <div class="flex min-w-0 items-center gap-3.5">
@@ -352,7 +352,7 @@
                                         </p>
                                     </div>
 
-                                    <a :href="selectedIndustry?.url || '#contact'"
+                                     <a :href="selectedIndustry?.url"
                                         class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#9F1239] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#881337]">
                                         <span>Explore Industry</span>
 
