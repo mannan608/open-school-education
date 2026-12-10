@@ -97,7 +97,7 @@
                                     class="col-span-8 grid gap-x-6 lg:gap-x-8 grid-cols-1 md:grid-cols-2 border-t border-brand-300 pt-4">
 
                                     @foreach ($industries as $industry)
-                                        <a href=""
+                                        <a href="{{ route('industries.index', ['slug' => $industry['slug']]) }}"
                                             class="group/item relative flex items-start gap-3.5 p-3 rounded-xl border border-transparent bg-slate-50/50 hover:bg-brand-50/40 hover:border-brand-200/60 transition-all duration-200">
 
                                             <!-- industry Icon -->

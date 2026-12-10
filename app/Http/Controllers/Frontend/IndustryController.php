@@ -7,45 +7,85 @@ use Illuminate\Support\Facades\File;
 
 class IndustryController extends Controller
 {
-    public function index(string $slug)
+    // public function index(string $slug)
+    // {
+    //     $categories = json_decode(
+    //         File::get(resource_path('data/categories.json')),
+    //         true
+    //     );
+
+    //     $courses = json_decode(
+    //         File::get(resource_path('data/courses.json')),
+    //         true
+    //     );
+
+    //     // Find category
+    //     $industry = collect($categories)
+    //         ->firstWhere('slug', $slug);
+
+    //     abort_if(!$industry, 404);
+
+    //     // Get courses for this category
+    //     $categoryCourses = collect($courses)
+    //         ->where('category_slug', $slug)
+    //         ->values()
+    //         ->all();
+
+    //     $courseLevels = [
+    //         'All',
+    //         'Certificate II',
+    //         'Certificate III',
+    //         'Certificate IV',
+    //         'Diploma',
+    //         'Advance Diploma',
+    //         'Graduate Diploma',
+    //     ];
+
+    //     // return $categoryCourses;
+
+    //     return view('frontend.pages.industry.index', [
+    //         'industry' => $industry,
+    //         'courses' => $categoryCourses,
+    //         'courseLevels' => $courseLevels,
+    //     ]);
+    // }
+
+     public function index(string $slug)
     {
-        $categories = json_decode(
-            File::get(resource_path('data/categories.json')),
-            true
-        );
+        // Load industries
+    $industries = json_decode(
+        File::get(resource_path('data/industries.json')),
+        true
+    );
 
-        $courses = json_decode(
-            File::get(resource_path('data/courses.json')),
-            true
-        );
+    // Load qualifications
+    $allQualifications = json_decode(
+        File::get(resource_path('data/qualifications.json')),
+        true
+    );
 
-        // Find category
-        $industry = collect($categories)
-            ->firstWhere('slug', $slug);
+    // Find selected industry by slug
+    $industry = collect($industries)->firstWhere('slug', $slug);
 
-        abort_if(!$industry, 404);
+    abort_if(!$industry, 404);
 
-        // Get courses for this category
-        $categoryCourses = collect($courses)
-            ->where('category_slug', $slug)
-            ->values()
-            ->all();
+    // Get qualifications belonging to this industry
+    $qualifications = collect($allQualifications)
+        ->where('industry', $slug)
+        ->values();
 
-        $courseLevels = [
-            'All',
-            'Certificate II',
-            'Certificate III',
-            'Certificate IV',
-            'Diploma',
-            'Advance Diploma',
-            'Graduate Diploma',
-        ];
+    // Get available qualifications levels
+    $courseLevels = $qualifications
+        ->pluck('level')
+        ->filter()
+        ->unique()
+        ->values();
 
-        // return $categoryCourses;
+        // return $industry;
 
         return view('frontend.pages.industry.index', [
             'industry' => $industry,
-            'courses' => $categoryCourses,
+            'courses' => $qualifications,
             'courseLevels' => $courseLevels,
         ]);
     }
@@ -82,13 +122,13 @@ class IndustryController extends Controller
         ]);
     }
 
-    public function industryEnrollment()
-    {
-        return view('frontend.pages.industry.enrollment');
-    }
+    // public function industryEnrollment()
+    // {
+    //     return view('frontend.pages.industry.enrollment');
+    // }
 
-        public function courseEnrollment()
-    {
-        return view('frontend.pages.industry.enrollment');
-    }
+    //     public function courseEnrollment()
+    // {
+    //     return view('frontend.pages.industry.enrollment');
+    // }
 }

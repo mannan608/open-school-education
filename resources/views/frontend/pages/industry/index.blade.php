@@ -1,6 +1,6 @@
 @extends('frontend.layouts.app')
 
-@section('title', $industry['name'])
+{{-- @section('title', $industry['name']) --}}
 
 @section('content')
     {{-- Hero Section --}}
@@ -8,10 +8,10 @@
 
         {{-- Background Image --}}
         <div class="absolute inset-0 -z-20">
-            <img src="{{ asset('images/industry/automotive-retail-service.jpeg') }}" alt="{{ $industry['name'] }}"
+            <img src="{{ asset(($industry['image']) ? $industry['banner'] : 'images/industry/automotive-retail-service.jpeg') }}" alt="{{ $industry['name'] }}"
                 class="h-full w-full object-cover">
         </div>
-
+     
        {{-- Responsive Dark Overlay (Darker on small screens, lighter on desktop) --}}
         <div class="absolute inset-0 -z-10 bg-brand-950/85 sm:bg-brand-950/75 lg:bg-brand-950/45"></div>
 
