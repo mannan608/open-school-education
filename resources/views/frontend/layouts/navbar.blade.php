@@ -13,7 +13,7 @@
                        <span class="text-brand-500 text-xs font-bold inline sm:hidden">RTO : 8524</span> 
                 </div>
                 <div class="flex items-center gap-4 text-brand-500 font-bold">
-                    <a href="#">How IT Work</a> |
+                    <a href="{{ route('how-we-works') }}">How IT Work</a> |
                     <a href="#">Contact With Expert</a>
                     {{-- <span class=" items-center gap-1  font-semibold hidden sm:flex">
                         <iconify-icon icon="lucide:badge-check" class="text-base text-green-600"></iconify-icon>
@@ -89,110 +89,9 @@
 
                         <div class="max-w-7xl mx-auto px-4 md:px-6 py-5 md:py-6 text-[#1C2826] font-sans antialiased">
                             <div class="grid grid-cols-12 gap-8">
-                                <div class="col-span-4 bg-[#F2F2F2] rounded-xl px-8 pt-10 pb-14">
-
-                                    <!-- Heading -->
-                                    <h2 class="text-[28px] leading-[1.22] font-extrabold text-black tracking-tight">
-                                        Get your skills &amp;<br />
-                                        experience recognize<br />
-                                        with <span class="text-brand-500">RPL</span>
-                                    </h2>
-
-                                    <!-- CTA Button -->
-                                    <div class="mt-6">
-                                        <a href="#get-started"
-                                            class="inline-flex items-center gap-3 bg-black hover:bg-neutral-900 transition-colors rounded-full px-7 py-4 group">
-                                            <span class="text-white font-bold text-sm tracking-wider uppercase">
-                                                GET STARTED
-                                            </span>
-                                        </a>
-                                    </div>
-
-                                    <!-- Google / Trustindex Rating Badge -->
-                                    <div
-                                        class="mt-11 inline-flex items-center gap-4 bg-white rounded-2xl px-5 py-4 shadow-[0_2px_10px_rgba(0,0,0,0.03)]">
-
-                                        <!-- Google 'G' Multi-color SVG -->
-                                        <div class="shrink-0">
-                                            <svg class="w-12 h-12" viewBox="0 0 48 48"
-                                                xmlns="http://www.w3.org/2000/svg">
-                                                <defs>
-                                                    <linearGradient id="g-red-yellow" x1="0%" y1="0%"
-                                                        x2="0%" y2="100%">
-                                                        <stop offset="0%" stop-color="#EA4335" />
-                                                        <stop offset="100%" stop-color="#FBBC05" />
-                                                    </linearGradient>
-                                                    <linearGradient id="g-yellow-green" x1="0%" y1="0%"
-                                                        x2="100%" y2="0%">
-                                                        <stop offset="0%" stop-color="#FBBC05" />
-                                                        <stop offset="100%" stop-color="#34A853" />
-                                                    </linearGradient>
-                                                </defs>
-                                                <!-- Red Top -->
-                                                <path fill="#EA4335"
-                                                    d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
-                                                <!-- Blue Right -->
-                                                <path fill="#4285F4"
-                                                    d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
-                                                <!-- Yellow Left -->
-                                                <path fill="#FBBC05"
-                                                    d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
-                                                <!-- Green Bottom -->
-                                                <path fill="#34A853"
-                                                    d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
-                                            </svg>
-                                        </div>
-
-                                        <!-- Rating Info -->
-                                        <div class="flex flex-col">
-                                            <!-- Stars + Score -->
-                                            <div class="flex items-center gap-1.5">
-                                                <div class="flex items-center gap-0.5 text-[#F6B800]">
-                                                    <!-- 5 Rounded Stars -->
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                </div>
-                                                <span class="text-sm font-extrabold text-black ml-0.5">4.9</span>
-                                            </div>
-
-                                            <!-- Title -->
-                                            <p class="text-[13px] font-bold text-black leading-tight mt-0.5">
-                                                Top Rated Service
-                                            </p>
-
-                                            <!-- Subtitle + Info Icon -->
-                                            <div
-                                                class="flex items-center gap-1 mt-0.5 text-[11px] text-neutral-700 font-medium">
-                                                <span>verified by Trustindex</span>
-                                                <span
-                                                    class="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full border border-neutral-500 text-[9px] font-semibold text-neutral-700 leading-none cursor-pointer"
-                                                    title="Verified reviews by Trustindex">
-                                                    i
-                                                </span>
-                                            </div>
-                                        </div>
-
-                                    </div>
-
-                                </div>
+                               <div class="col-span-4">
+                                @include('frontend.layouts.trust-rating')
+                               </div>
 
                                 <div
                                     class="col-span-8 grid gap-x-6 lg:gap-x-8 grid-cols-1 md:grid-cols-2 border-t border-brand-300 pt-4">
@@ -259,111 +158,9 @@
 
                         <div class="max-w-7xl mx-auto px-4 md:px-6 py-5 md:py-6 text-[#1C2826] font-sans antialiased">
                             <div class="grid grid-cols-12 gap-8">
-                                <div class="col-span-4 bg-[#F2F2F2] rounded-xl px-8 pt-10 pb-14 h-fit">
-
-                                    <!-- Heading -->
-                                    <h2 class="text-[28px] leading-[1.22] font-extrabold text-black tracking-tight">
-                                        Get your skills &amp;<br />
-                                        experience recognize<br />
-                                        with <span class="text-brand-500">RPL</span>
-                                    </h2>
-
-                                    <!-- CTA Button -->
-                                    <div class="mt-6">
-                                        <a href="#get-started"
-                                            class="inline-flex items-center gap-3 bg-black hover:bg-neutral-900 transition-colors rounded-full px-7 py-4 group">
-                                            <span class="text-white font-bold text-sm tracking-wider uppercase">
-                                                GET STARTED
-                                            </span>
-                                        </a>
-                                    </div>
-
-                                    <!-- Google / Trustindex Rating Badge -->
-                                    <div
-                                        class="mt-11 inline-flex items-center gap-4 bg-white rounded-2xl px-5 py-4 shadow-[0_2px_10px_rgba(0,0,0,0.03)]">
-
-                                        <!-- Google 'G' Multi-color SVG -->
-                                        <div class="shrink-0">
-                                            <svg class="w-12 h-12" viewBox="0 0 48 48"
-                                                xmlns="http://www.w3.org/2000/svg">
-                                                <defs>
-                                                    <linearGradient id="g-red-yellow" x1="0%" y1="0%"
-                                                        x2="0%" y2="100%">
-                                                        <stop offset="0%" stop-color="#EA4335" />
-                                                        <stop offset="100%" stop-color="#FBBC05" />
-                                                    </linearGradient>
-                                                    <linearGradient id="g-yellow-green" x1="0%" y1="0%"
-                                                        x2="100%" y2="0%">
-                                                        <stop offset="0%" stop-color="#FBBC05" />
-                                                        <stop offset="100%" stop-color="#34A853" />
-                                                    </linearGradient>
-                                                </defs>
-                                                <!-- Red Top -->
-                                                <path fill="#EA4335"
-                                                    d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
-                                                <!-- Blue Right -->
-                                                <path fill="#4285F4"
-                                                    d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
-                                                <!-- Yellow Left -->
-                                                <path fill="#FBBC05"
-                                                    d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
-                                                <!-- Green Bottom -->
-                                                <path fill="#34A853"
-                                                    d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
-                                            </svg>
-                                        </div>
-
-                                        <!-- Rating Info -->
-                                        <div class="flex flex-col">
-                                            <!-- Stars + Score -->
-                                            <div class="flex items-center gap-1.5">
-                                                <div class="flex items-center gap-0.5 text-[#F6B800]">
-                                                    <!-- 5 Rounded Stars -->
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                                                        <path
-                                                            d="M12 2.5l2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.06l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.5z" />
-                                                    </svg>
-                                                </div>
-                                                <span class="text-sm font-extrabold text-black ml-0.5">4.9</span>
-                                            </div>
-
-                                            <!-- Title -->
-                                            <p class="text-[13px] font-bold text-black leading-tight mt-0.5">
-                                                Top Rated Service
-                                            </p>
-
-                                            <!-- Subtitle + Info Icon -->
-                                            <div
-                                                class="flex items-center gap-1 mt-0.5 text-[11px] text-neutral-700 font-medium">
-                                                <span>verified by Trustindex</span>
-                                                <span
-                                                    class="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full border border-neutral-500 text-[9px] font-semibold text-neutral-700 leading-none cursor-pointer"
-                                                    title="Verified reviews by Trustindex">
-                                                    i
-                                                </span>
-                                            </div>
-                                        </div>
-
-                                    </div>
-
-                                </div>
-
+                                <div class="col-span-4">
+                                @include('frontend.layouts.trust-rating')
+                               </div>
 
                                 <div
                                     class="col-span-8 grid grid-cols-1 gap-x-6 gap-y-1 border-t border-brand-200 pt-4 md:grid-cols-2 lg:gap-x-8">
@@ -453,7 +250,7 @@
 
                 <div class="hidden lg:flex items-center gap-4 lg:gap-6">
                     <!-- Right Side -->
-                    <a href="{{ route('eligibility') }}"
+                    <a href="{{ route('eligibility.show') }}"
                         class="hidden lg:flex text-sm uppercase bg-brand-600 text-white px-4 py-2 lg:px-6 lg:py-2.5 rounded-lg font-medium hover:bg-brand-600 transition">
                         Check Your Eligibility
                     </a>
@@ -619,7 +416,7 @@
 
                     {{-- Eligibility CTA --}}
                     <div class="pt-3">
-                        <a href="{{ route('eligibility') }}"
+                        <a href="{{ route('eligibility.show') }}"
                             class="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3.5 text-xs font-bold uppercase tracking-wide text-white shadow-md shadow-brand-600/20 transition hover:bg-brand-700">
 
                             Check Your Eligibility

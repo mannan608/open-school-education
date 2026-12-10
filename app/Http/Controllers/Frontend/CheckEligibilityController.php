@@ -76,6 +76,11 @@ class CheckEligibilityController extends Controller
         return view('backend.pages.check-eligibility.index', compact('eligibilityApplications'));
     }
 
+    public function show(){
+      
+       return view('frontend.pages.check-eligibility.index');
+    }
+
     public function submit(Request $request): JsonResponse
     {
         $industries = json_decode(File::get(resource_path('data/industries.json')), true) ?? [];
@@ -118,7 +123,7 @@ class CheckEligibilityController extends Controller
         $data = $validator->validated();
         $industry = collect($industries)->firstWhere('slug', $data['industry']);
         $course = collect($courses)->first(fn ($course) =>
-            $course['name'] === $data['qualification'] && $course['category_slug'] === $data['industry']
+            $course['name'] === $data['qualification'] && $course['industry'] === $data['industry']
         );
         if (! $course) {
             return response()->json([
@@ -172,7 +177,7 @@ class CheckEligibilityController extends Controller
                 ($application->has_formal_qualification ? 'Yes' : 'No'),
                 function ($message) {
                     $message
-                        ->to('sadman@liacollege.edu.au')
+                        ->to('mannan.hbdservices@gmail.com')
                         ->subject(
                             'New Eligibility Submission - 999 lia College'
                         );

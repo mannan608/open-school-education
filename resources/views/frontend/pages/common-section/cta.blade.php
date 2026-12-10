@@ -49,7 +49,7 @@
                     {{-- Buttons --}}
                     <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 
-                        <a href="#assessment-form"
+                        <a href="{{ route('eligibility.show') }}"
                             class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-secondary-500 px-7 py-3.5 text-sm font-black text-white shadow-lg shadow-secondary-950/20 transition hover:bg-secondary-600">
 
                             Check Your Eligibility

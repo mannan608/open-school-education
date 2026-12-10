@@ -1,7 +1,7 @@
 @extends('frontend.layouts.app')
 
 @section('content')
-    <section class="relative py-16 lg:py-24 bg-gradient-to-b from-slate-50/50 via-white to-slate-50/50 overflow-hidden">
+    {{-- <section class="relative py-16 lg:py-24 bg-gradient-to-b from-slate-50/50 via-white to-slate-50/50 overflow-hidden">
 
         <!-- Subtle Background Grid Pattern -->
         <div
@@ -24,6 +24,7 @@
                     process.
                 </p>
             </div>
+            
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
                 <!-- Left Column: Content & Step-by-Step Timeline -->
                 <div class="lg:col-span-7 space-y-10">
@@ -176,7 +177,11 @@
 
             </div>
         </div>
-    </section>
+    </section> --}}
+
+    @include('frontend.pages.common-section.work-process')
+     @include('frontend.pages.common-section.cta')
+    @include('frontend.pages.common-section.patner')
 
     
 @endsection

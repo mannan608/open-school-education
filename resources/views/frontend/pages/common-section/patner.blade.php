@@ -46,13 +46,13 @@
 @endphp
 
 <section id="partners" aria-label="Our RTO Partners and Affiliates"
-    class="bg-[#FAF9F6] pt-10">
+    class="pt-10">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
         <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
 
             <!-- Left Label -->
             <div class="lg:pr-8 lg:border-r lg:border-slate-300 shrink-0">
-                <span class="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-blue-700 mb-1">
+                <span class="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-brand-700 mb-1">
                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                     Verified Accreditation
                 </span>
@@ -71,7 +71,7 @@
                             @if ($copy) aria-hidden="true" @endif>
                             @foreach ($partners as $partner)
                                 <div
-                                    class="group flex items-center gap-3.5 bg-white px-4 py-2.5 rounded-xl border border-slate-200/80 shadow-2xs hover:border-blue-300 hover:shadow-sm transition-all duration-200 select-none">
+                                    class="group flex items-center gap-3.5 bg-white px-4 py-2.5 rounded-xl border border-slate-200/80 shadow-2xs hover:border-brand-300 hover:shadow-sm transition-all duration-200 select-none">
                                     <div class="h-10 w-24 shrink-0 flex items-center justify-center">
                                         <img src="{{ $partner['image'] }}" alt="{{ $partner['name'] }}"
                                             class="max-h-9 w-auto max-w-full object-contain group-hover:scale-105 transition-transform duration-200" />
@@ -87,7 +87,7 @@
                                             </span>
                                             @if ($partner['cricos'])
                                                 <span
-                                                    class="inline-flex items-center px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 font-mono text-[10px] font-semibold">
+                                                    class="inline-flex items-center px-1.5 py-0.5 rounded bg-brand-50 text-brand-700 font-mono text-[10px] font-semibold">
                                                     CRICOS: {{ $partner['cricos'] }}
                                                 </span>
                                             @endif

@@ -39,6 +39,9 @@ Route::get('/courses/{slug}', [IndustryController::class, 'show'])
 Route::get('/check-eligibility', [CheckEligibilityController::class, 'index'])
     ->name('eligibility');
 
+Route::get('/check-eligibility', [CheckEligibilityController::class, 'show'])
+    ->name('eligibility.show');
+
 Route::post('/eligibility/submit', [CheckEligibilityController::class, 'submit'])
     ->name('eligibility.submit');
 

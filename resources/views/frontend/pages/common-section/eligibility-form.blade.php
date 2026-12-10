@@ -5,7 +5,7 @@
             ->mapWithKeys(
                 fn($industry) => [
                     $industry['slug'] => collect($qualifications)
-                        ->where('category_slug', $industry['slug'])
+                        ->where('industry', $industry['slug'])
                         ->map(
                             fn($qualification) => [
                                 'code' => $qualification['code'],
