@@ -48,6 +48,17 @@ class IndustryController extends Controller
         ]);
     }
 
+    public function qualifications(){
+
+     $qualifications = json_decode(
+            File::get(resource_path('data/qualifications.json')),
+            true
+        );
+
+        return view('frontend.pages.industry.qualifications', ['courses' => $qualifications]);
+
+    }
+
     public function show(string $slug)
     {
         $qualifications = json_decode(
