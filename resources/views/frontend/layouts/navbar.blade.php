@@ -166,7 +166,7 @@
                                     class="col-span-8 grid grid-cols-1 gap-x-6 gap-y-1 border-t border-brand-200 pt-4 md:grid-cols-2 lg:gap-x-8">
 
                                     @foreach (array_slice($qualifications, 0, 12) as $qualification)
-                                        <a href=""
+                                        <a href="{{ route('course.show', ['slug' => $qualification['slug']]) }}"
                                             class="group/item flex items-start gap-3.5 rounded-xl border border-transparent bg-slate-50/50 p-3 transition-all duration-200 hover:border-brand-200/60 hover:bg-brand-50/50">
 
                                             <div class="min-w-0 flex-1">
@@ -300,7 +300,7 @@
                             <div class="space-y-1 p-2">
 
                                 @foreach ($industries as $industry)
-                                    <a href="#"
+                                    <a href="{{ route('industries.index', ['slug' => $industry['slug']]) }}"
                                         class="group flex items-center gap-3 rounded-lg p-3 transition hover:bg-brand-50">
 
                                         <div
@@ -360,7 +360,7 @@
                             <div class="space-y-1 p-2">
 
                                 @foreach (array_slice($qualifications, 0, 12) as $qualification)
-                                    <a href="#"
+                                    <a href="{{ route('course.show', ['slug' => $qualification['slug']]) }}"
                                         class="group flex items-start gap-3 rounded-lg p-3 transition hover:bg-brand-50">                                     
 
                                         <div class="min-w-0 flex-1">

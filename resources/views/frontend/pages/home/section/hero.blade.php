@@ -20,7 +20,7 @@
          }, 6000);
      }
  }"
-     class="relative isolate min-h-[620px] lg:min-h-[760px] flex items-center overflow-hidden bg-slate-950 text-white">
+     class="relative isolate min-h-[580px] lg:min-h-[660px] flex items-center overflow-hidden bg-slate-950 text-white">
 
      {{-- Full-Bleed Crossfading Cinematic Background Images --}}
      <div class="absolute inset-0 -z-20">
