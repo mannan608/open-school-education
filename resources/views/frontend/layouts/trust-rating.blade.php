@@ -12,14 +12,14 @@
         </div>
 
         <!-- Heading -->
-        <h2 class="text-3xl sm:text-[34px] leading-[1.18] font-extrabold text-[#f4f8fe] tracking-tight">
+        <h2 class="text-xl sm:text-2xl leading-[1.18] font-extrabold text-[#f4f8fe] tracking-tight">
             Get your skills &amp;<br />
             experience recognized<br />
             with <span class="bg-gradient-to-r from-[#5d91d4] via-[#22b5ff] to-[#bce9fd] bg-clip-text text-transparent">RPL</span>
         </h2>
 
         <!-- CTA Button -->
-        <div class="mt-7">
+        <div class="mt-5">
             <a href="{{ route('eligibility.show') }}"
                 class="group inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#0d52b5] via-[#22b5ff] to-[#45c1fa] p-[2px] shadow-lg shadow-[#22b5ff]/25 transition-all duration-300 hover:scale-[1.02] hover:shadow-[#22b5ff]/45">
                 <span class="inline-flex items-center gap-2.5 rounded-full bg-[#04193b] px-7 py-3.5 text-sm font-bold tracking-wider text-white uppercase transition-colors duration-300 group-hover:bg-transparent">
@@ -33,7 +33,7 @@
 
         <!-- Google / Trustindex Rating Badge -->
         <div
-            class="mt-10 inline-flex items-center gap-4 rounded-2xl bg-[#04193b]/70 backdrop-blur-xl px-5 py-4 border border-[#8eb5e6]/25 shadow-[0_8px_32px_rgba(2,17,38,0.45)] transition-transform duration-300 hover:-translate-y-0.5 hover:border-[#22b5ff]/50">
+            class="mt-8 inline-flex items-center gap-4 rounded-2xl bg-[#04193b]/70 backdrop-blur-xl px-5 py-4 border border-[#8eb5e6]/25 shadow-[0_8px_32px_rgba(2,17,38,0.45)] transition-transform duration-300 hover:-translate-y-0.5 hover:border-[#22b5ff]/50">
 
             <!-- Google 'G' Multi-color SVG inside crisp white tile -->
             <div class="shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-[#f4f8fe] shadow-md">

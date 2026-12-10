@@ -15,7 +15,7 @@
     },
     {
       "id": 2,
-       "title": "Diploma of Community Services Through RPL Without Going Back to Study",
+      "title": "Diploma of Community Services Through RPL Without Going Back to Study",
       "slug": "diploma-community-services-rpl-no-study",
       "category": "Career Pathways",
       "qualification_code": "CHC52021",
@@ -25,17 +25,13 @@
       "author_name": "Md Abdul Mannan",
       "author_image": "/images/industry/automotive-retail-service.jpeg",
       "created_at":"12/10/2026",
-      "featured": false
-    },
-
-{
+      "featured": false,
     "tags": [
         "Recognition of Prior Learning",
         "RPL Australia",
         "Australian Qualifications",
         "Career Development"
-    ],
-  
+    ],  
     "content": [
         {
             "id": "introduction",

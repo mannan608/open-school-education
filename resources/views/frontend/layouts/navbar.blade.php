@@ -165,7 +165,7 @@
                                 <div
                                     class="col-span-8 grid grid-cols-1 gap-x-6 gap-y-1 border-t border-brand-200 pt-4 md:grid-cols-2 lg:gap-x-8">
 
-                                    @foreach (array_slice($qualifications, 0, 12) as $qualification)
+                                    @foreach (array_slice($qualifications, 0, 10) as $qualification)
                                         <a href="{{ route('course.show', ['slug' => $qualification['slug']]) }}"
                                             class="group/item flex items-start gap-3.5 rounded-xl border border-transparent bg-slate-50/50 p-3 transition-all duration-200 hover:border-brand-200/60 hover:bg-brand-50/50">
 
@@ -210,7 +210,7 @@
                                             </div>
                                         </div>
 
-                                        <a href=""
+                                        <a href="{{route('qualifications')}}"
                                             class="group inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-brand-600/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-md">
 
                                             View All Qualifications
@@ -269,8 +269,23 @@
 
                     {{-- About Us --}}
                     <a href="{{ route('about') }}"
-                        class="flex items-center justify-between rounded-xl px-4 py-3 text-slate-700 transition hover:bg-brand-50 hover:text-brand-600">
+                        class="flex items-center justify-between rounded-xl px-4 py-1.5 text-slate-700 transition hover:bg-brand-50 hover:text-brand-600">
                         About Us
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-base text-slate-400"></iconify-icon>
+                    </a>
+                     <a href="{{ route('patners') }}"
+                        class="flex items-center justify-between rounded-xl px-4 py-1.5 text-slate-700 transition hover:bg-brand-50 hover:text-brand-600">
+
+                        Our Partners
+
+                        <iconify-icon icon="lucide:arrow-up-right" class="text-base text-slate-400"></iconify-icon>
+                    </a>
+                     {{-- Contact Us --}}
+                    <a href="{{ route('contact') }}"
+                        class="mb-3 flex items-center justify-between rounded-xl px-4 py-1.5 text-slate-700 transition hover:bg-brand-50 hover:text-brand-600">
+
+                        Contact Us
+
                         <iconify-icon icon="lucide:arrow-up-right" class="text-base text-slate-400"></iconify-icon>
                     </a>
 
@@ -301,14 +316,14 @@
 
                                 @foreach ($industries as $industry)
                                     <a href="{{ route('industries.index', ['slug' => $industry['slug']]) }}"
-                                        class="group flex items-center gap-3 rounded-lg p-3 transition hover:bg-brand-50">
+                                        class="group flex items-start gap-3 p-3 transition hover:bg-brand-50 border-b border-neutral-200 last:border-0">
 
-                                        <div
+                                        {{-- <div
                                             class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">
 
                                             <iconify-icon icon="lucide:{{ $industry['icon'] }}"
                                                 class="text-xl"></iconify-icon>
-                                        </div>
+                                        </div> --}}
 
                                         <div class="min-w-0 flex-1">
                                             <p
@@ -342,7 +357,7 @@
                                 <iconify-icon icon="lucide:graduation-cap"
                                     class="text-lg text-brand-600"></iconify-icon>
 
-                                Qualifications
+                                RPL Qualifications
 
                                 <span class="rounded-full bg-brand-100 px-2 py-0.5 text-xs text-brand-700">
                                     {{ count($qualifications) }}
@@ -361,7 +376,7 @@
 
                                 @foreach (array_slice($qualifications, 0, 12) as $qualification)
                                     <a href="{{ route('course.show', ['slug' => $qualification['slug']]) }}"
-                                        class="group flex items-start gap-3 rounded-lg p-3 transition hover:bg-brand-50">                                     
+                                        class="group flex items-start gap-3 p-3 transition hover:bg-brand-50 border-b border-neutral-200 last:border-0">                                     
 
                                         <div class="min-w-0 flex-1">
 
@@ -391,7 +406,7 @@
                             {{-- View All Qualifications --}}
                             <div class="border-t border-slate-200 bg-slate-50 p-3">
 
-                                <a href=""
+                                <a href="{{route('qualifications')}}"
                                     class="group flex w-full items-center justify-center gap-2 rounded-xl border border-brand-600 bg-brand-50 px-5 py-3 text-sm font-semibold text-brand-600 shadow-sm transition hover:bg-brand-600 hover:text-white">
 
                                     View All Qualifications
@@ -405,14 +420,7 @@
                         </div>
                     </div>
 
-                    {{-- Contact Us --}}
-                    <a href="{{ route('contact') }}"
-                        class="flex items-center justify-between rounded-xl px-4 py-3 text-slate-700 transition hover:bg-brand-50 hover:text-brand-600">
-
-                        Contact Us
-
-                        <iconify-icon icon="lucide:arrow-up-right" class="text-base text-slate-400"></iconify-icon>
-                    </a>
+                   
 
                     {{-- Eligibility CTA --}}
                     <div class="pt-3">

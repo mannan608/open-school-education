@@ -26,24 +26,9 @@
     "image": "/industry/business-and-finance/business-and-finance.jpg",
     "banner": "/industry/business-and-finance/business-and-finance.jpg"
   },
-
-  
+ 
   {
     "id": 3,
-    "name": "Civil Construction",
-    "slug": "civil-construction",
-    "short_name": "Civil Construction",
-    "short_description": "Develop practical skills in civil works, infrastructure projects, site operations and safety.",
-    "icon": "construction",
-    "description": "Explore civil construction training pathways covering infrastructure works, construction operations, plant-related tasks and site safety.",
-    "overview": "Build on your experience in Australia's civil construction industry. Practical skills gained through roadworks, earthworks, infrastructure projects and other civil works may be considered through an RPL assessment for a relevant nationally recognised qualification.",
-    "highlights": "Have relevant civil construction skills assessed and support your career in infrastructure and construction projects.",
-    "image": "/industry/civil-construction/civil-construction.jpg",
-    "banner": "/industry/civil-construction/civil-construction.jpg"
-  },
-  
-  {
-    "id": 4,
     "name": "Engineering",
     "slug": "engineering",
     "short_name": "Engineering",
@@ -56,7 +41,7 @@
     "banner": "/industry/engineering/engineering.jpg"
   },
   {
-    "id": 5,
+    "id": 4,
     "name": "Building and Construction Trades",
     "slug": "building-and-construction-trades",
     "short_name": "Building & Construction",
@@ -69,7 +54,7 @@
     "banner": "/industry/building-and-construction-trades/building-and-construction-trades.jpg"
   },
   {
-    "id": 6,
+    "id": 5,
     "name": "Health and Community Services",
     "slug": "health-and-community-services",
     "short_name": "Health & Community",
@@ -81,21 +66,9 @@
     "image": "images/industry/health-and-community-services/health-and-community-services.webp",
     "banner": "images/industry/health-and-community-services/health-and-community-services.webp"
   },
-    {
-    "id": 7,
-    "name": "Business and Finance",
-    "slug": "business-and-finance",
-    "short_name": "Business & Finance",
-    "short_description": "Develop capabilities in business operations, administration, leadership and financial services.",
-    "icon": "briefcase-business",
-    "description": "Explore business and finance qualifications covering administration, business operations, leadership, customer engagement and financial services.",
-    "overview": "Strengthen your professional pathway with qualifications aligned to Australia's business and finance sectors. Existing experience in administration, team coordination, business operations and financial services may be considered through RPL where it meets the relevant competency requirements.",
-    "highlights": "Formalise workplace experience in business administration, operations, leadership and financial services.",
-    "image": "/industry/business-and-finance/business-and-finance.jpg",
-    "banner": "/industry/business-and-finance/business-and-finance.jpg"
-  },
+    
   {
-    "id": 8,
+    "id": 6,
     "name": "Retail Services",
     "slug": "retail-services",
     "short_name": "Retail Services",
@@ -108,7 +81,7 @@
     "banner": "/industry/retail-services/retail-services.jpg"
   },
   {
-    "id": 9,
+    "id": 7,
     "name": "Hospitality and Commercial Cookery",
     "slug": "hospitality-and-commercial-cookery",
     "short_name": "Hospitality & Cookery",
@@ -121,7 +94,7 @@
     "banner": "/industry/hospitality-and-commercial-cookery/hospitality-and-commercial-cookery.jpg"
   },
   {
-    "id": 10,
+    "id": 8,
     "name": "Beauty and Hairdressing",
     "slug": "beauty-and-hairdressing",
     "short_name": "Beauty & Hairdressing",
@@ -134,7 +107,7 @@
     "banner": "/industry/beauty-and-hairdressing/beauty-and-hairdressing.jpg"
   },
     {
-    "id": 11,
+    "id": 9,
     "name": "Information Technology",
     "slug": "information-technology",
     "short_name": "Information Technology",
