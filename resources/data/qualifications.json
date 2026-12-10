@@ -6,7 +6,59 @@
         "industry": "automotive-retail-service",
         "level": "Certificate III",
         "image": "/images/qualification/AUR32120.jpg",
-        "short_description": "This qualification reflects the role of individuals who perform a broad range of tasks on a variety of light vehicles in the automotive retail, service and repair industry."
+        "short_description": "This qualification reflects the role of individuals who perform a broad range of tasks on a variety of light vehicles in the automotive retail, service and repair industry.",
+         "faq": [
+        {
+            "question": "Who can apply for RPL?",
+            "answer": [
+                "Seasoned Professionals: Individuals with extensive experience in their field but lacking a current formal qualification.",
+                "Experienced Workers: Workers who began their careers before formal qualifications became a requirement.",
+                "Qualification Upgraders: Professionals seeking to upgrade their qualifications by having their practical experience recognized.",
+                "Career Progressors (CPD): Employees aiming to advance in their careers by formally validating their skills.",
+                "Advanced Learners: Individuals looking to pursue further education who can obtain course credits by demonstrating existing expertise in the qualification units."
+            ]
+        },
+        {
+            "question": "Comprehensive Evidence for RPL in Certificate III in Individual Support?",
+            "answer": [
+                "100 Points of ID: Accepted documents include driver's license, passport, Medicare card, proof of age card, key pass, and utility bills.",
+                "Updated Resume: A current resume outlining your skills, experience, and employment history.",
+                "USI Number: A Unique Student Identifier (USI). If you don't have one, you can create one through the official USI website.",
+                "Employment Contracts or Job Offer Letters: Documents confirming your employment history.",
+                "Reference Letter: A letter from your employer or senior management detailing your job description. It must be provided on company letterhead.",
+                "Pay Slips or Invoices: Documents showing your name as evidence of employment or work experience. Optional.",
+                "Academic Documents: Educational certificates and transcripts, including First Aid, Diploma, Bachelor, Certificate II, III, IV, and Year 12 certificates.",
+                "Working with Children Check: Required if applicable.",
+                "Additional Supporting Evidence: Excel files, plans, work samples, or other documentation aligned with the unit outline to demonstrate your competency."
+            ],
+            "important_notes": [
+                "The RTO may contact you to request further evidence.",
+                "An RTO assessor might conduct a competency interview.",
+                "Gap training may be required to address areas of improvement and ensure a positive assessment outcome."
+            ]
+        },
+        {
+            "question": "Qualification Specialisations?",
+            "answer": [
+                "Certificate III in Individual Support (Ageing)",
+                "Certificate III in Individual Support (Disability)",
+                "Certificate III in Individual Support (Ageing and Disability)"
+            ]
+        },
+        {
+            "question": "What Are the Benefits of RPL?",
+            "answer": [
+                "Nationally Recognized Qualification awarded by a Registered Training Organization (RTO) in Australia.",
+                "Fast, easy, and cost-effective assessment process.",
+                "Career advancement opportunities.",
+                "Continuous Professional Development (CPD).",
+                "Meet industry and licensing standards and prerequisites.",
+                "Can assist in immigration and visa applications.",
+                "Recognition of volunteer experience.",
+                "Best Price Guaranteed by STUDYIN."
+            ]
+        }
+    ]
     },
     {
         "name": "Light Vehicle Mechanical",
