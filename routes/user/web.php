@@ -31,10 +31,8 @@ Route::get('/terms-conditions', [FrontendController::class, 'termsConditions'])-
 
 Route::post('/inquiry-us', [ContactController::class, 'store'])->name('contact.store');
 
-Route::get('/industries/{slug}', [IndustryController::class, 'index'])
-    ->name('industries.index');
-Route::get('/courses/{slug}', [IndustryController::class, 'show'])
-    ->name('course.show');
+Route::get('/industries/{slug}', [IndustryController::class, 'index'])->name('industries.index');
+Route::get('/qualification/{slug}', [IndustryController::class, 'show'])->name('course.show');
 
 Route::get('/check-eligibility', [CheckEligibilityController::class, 'index'])
     ->name('eligibility');

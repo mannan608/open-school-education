@@ -3,9 +3,6 @@
 @section('title', $course['name'])
 
 @section('content')
-
-
-
     @include('frontend.pages.industry.intro')
     @include('frontend.pages.common-section.work-process')
 

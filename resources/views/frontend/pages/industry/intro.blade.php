@@ -1,13 +1,4 @@
-<section
-    x-data="{
-        selectedQualification: 'AUR32120',
-        qualifications: [
-            { code: 'AUR32120', title: 'Certificate III in Automotive Body Repair Technology' },
-            { code: 'AUR30620', title: 'Certificate III in Light Vehicle Mechanical Technology' },
-            { code: 'AUR32420', title: 'Certificate III in Automotive Refinishing Technology' },
-        ]
-    }"
-    class="bg-brand-50 py-8 sm:py-10 md:py-12"
+<section class="bg-brand-50 py-8 sm:py-10 md:py-12"
 >
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">      
 
@@ -18,20 +9,19 @@
             <div class="space-y-6 lg:col-span-7">
                 <div>
                     <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-                       Automotive Body Repair Technology
+                      {{$course['name']}}
                     </h1>
 
                     <p class="mt-2.5 text-base text-slate-600">
-                        Trade qualification for panel beaters and vehicle structural repairers.
-                        Trade qualification for panel beaters and vehicle structural repairers.
+                         {{$course['short_description']}}
                     </p>
                 </div>
                 {{-- Hero Image --}}
                 <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs">
                     <div class="relative aspect-16/10 w-full overflow-hidden bg-slate-100">
                         <img
-                            src="{{ asset('images/qualification/AUR32120.jpg') }}"
-                            alt="Technician sanding vehicle panel in automotive workshop"
+                            src="{{ asset($course['image']) }}"
+                            alt="{{$course['name']}}"
                             class="h-full w-full object-cover"
                         >
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
@@ -69,7 +59,7 @@
                     <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
                         <div>
                             <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-brand-600">
-                                AUR32120 · Certificate III · At a Glance
+                                {{$course['code']}} ·  {{$course['level']}} · At a Glance
                             </p>
                             <h2 class="mt-1 text-xl font-extrabold leading-snug text-slate-900">
                                Qualification Fast Facts

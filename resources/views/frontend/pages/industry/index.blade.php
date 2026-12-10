@@ -1,6 +1,6 @@
 @extends('frontend.layouts.app')
 
-{{-- @section('title', $industry['name']) --}}
+@section('title', $industry['name'])
 
 @section('content')
     {{-- Hero Section --}}
@@ -8,11 +8,11 @@
 
         {{-- Background Image --}}
         <div class="absolute inset-0 -z-20">
-            <img src="{{ asset(($industry['image']) ? $industry['banner'] : 'images/industry/automotive-retail-service.jpeg') }}" alt="{{ $industry['name'] }}"
-                class="h-full w-full object-cover">
+            <img src="{{ asset($industry['image'] ?? 'images/industry/automotive-retail-service.jpeg') }}"
+                alt="{{ $industry['name'] }}" class="h-full w-full object-cover">
         </div>
-     
-       {{-- Responsive Dark Overlay (Darker on small screens, lighter on desktop) --}}
+
+        {{-- Responsive Dark Overlay (Darker on small screens, lighter on desktop) --}}
         <div class="absolute inset-0 -z-10 bg-brand-950/85 sm:bg-brand-950/75 lg:bg-brand-950/45"></div>
 
         {{-- Bottom Fade --}}
@@ -27,7 +27,7 @@
                 <a href="{{ url('/industries') }}" class="transition hover:text-white">Industries</a>
                 <span class="text-brand-500">/</span>
                 <span class="text-secondary-400">
-                    {{ $industry['short_name'] ?? 'Health & Community Services' }}
+                    {{ $industry['name'] ?? '' }}
                 </span>
             </nav>
 
@@ -47,12 +47,12 @@
                     {{-- Heading --}}
                     <h1
                         class="mt-3 sm:mt-4 md:mt-5 text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl">
-                        Health and Community Services
+                       {{ $industry['name']}}
                     </h1>
 
                     {{-- Description --}}
                     <p class="mt-3 sm:mt-4 md:mt-5 text-base leading-5 sm:leading-6 text-brand-100 sm:text-lg">
-                        {{ $industry['description'] ?? 'Looking to formalize your skills and experience in Health and Community Services? With Recognition of Prior Learning (RPL), you can earn nationally recognized qualifications awarded by Registered Training Organizations (RTOs). Whether your expertise lies in aged care, disability support, health services, or early childhood education, RPL offers a streamlined path to certification recognized across Australia.' }}
+                        {{ $industry['description'] ?? 'Looking to formalize your skills and experience With Recognition of Prior Learning (RPL)' }}
                     </p>
 
                     {{-- Primary Call to Action --}}
@@ -79,85 +79,91 @@
 
                     {{-- Value Propositions List --}}
                     <div class="mt-5 sm:mt-7 md:mt-9 border-t border-white/10 pt-4 sm:pt-6 md:pt-8">
-                    <p class="text-xs font-bold uppercase tracking-wider text-brand-200">
-                        By achieving your qualifications through RPL, you can:
-                    </p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-200">
+                            By achieving your qualifications through RPL, you can:
+                        </p>
 
-                    <div class="mt-3 sm:mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
-                        <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
-                            <div class="flex items-center gap-2 text-secondary-400">
-                                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-                                </svg>
-                                <span class="text-xs font-bold text-white">Formal Recognition</span>
+                        <div class="mt-3 sm:mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                            <div
+                                class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
+                                <div class="flex items-center gap-2 text-secondary-400">
+                                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                                        stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span class="text-xs font-bold text-white">Formal Recognition</span>
+                                </div>
+                                <p class="mt-1.5 text-xs leading-relaxed text-brand-200">
+                                    Validate your hands-on experience with national credentials.
+                                </p>
                             </div>
-                            <p class="mt-1.5 text-xs leading-relaxed text-brand-200">
-                                Validate your hands-on experience with national credentials.
-                            </p>
-                        </div>
 
-                        <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
-                            <div class="flex items-center gap-2 text-secondary-400">
-                                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-                                </svg>
-                                <span class="text-xs font-bold text-white">Career Mobility</span>
+                            <div
+                                class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
+                                <div class="flex items-center gap-2 text-secondary-400">
+                                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                                        stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span class="text-xs font-bold text-white">Career Mobility</span>
+                                </div>
+                                <p class="mt-1.5 text-xs leading-relaxed text-brand-200">
+                                    Unlock senior roles, pay brackets, and promotions faster.
+                                </p>
                             </div>
-                            <p class="mt-1.5 text-xs leading-relaxed text-brand-200">
-                                Unlock senior roles, pay brackets, and promotions faster.
-                            </p>
-                        </div>
 
-                        <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
-                            <div class="flex items-center gap-2 text-secondary-400">
-                                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-                                </svg>
-                                <span class="text-xs font-bold text-white">Industry Compliance</span>
+                            <div
+                                class="rounded-xl border border-white/10 bg-white/[0.03] p-3.5 backdrop-blur-xs transition hover:border-secondary-400/30 hover:bg-white/[0.06]">
+                                <div class="flex items-center gap-2 text-secondary-400">
+                                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                                        stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span class="text-xs font-bold text-white">Industry Compliance</span>
+                                </div>
+                                <p class="mt-1.5 text-xs leading-relaxed text-brand-200">
+                                    Meet regulatory standards for licensing and employer audits.
+                                </p>
                             </div>
-                            <p class="mt-1.5 text-xs leading-relaxed text-brand-200">
-                                Meet regulatory standards for licensing and employer audits.
-                            </p>
                         </div>
                     </div>
-                </div>
 
                 </div>
 
                 {{-- Right Column: Glassmorphism Highlights & Trust Card (5 cols) --}}
                 <div class="lg:col-span-5 h-full flex items-end">
-                      {{-- 3-Column Metrics Grid --}}
-                        <div class="mt-0 sm:mt-4 md:mt-6 grid grid-cols-3 gap-3 sm:gap-4">
-                            <div
-                                class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
-                                <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
-                                    45<span class="text-secondary-400">K+</span>
-                                </div>
-                                <div class="mt-1 text-xs font-medium text-brand-200">
-                                    Qualified
-                                </div>
+                    {{-- 3-Column Metrics Grid --}}
+                    <div class="mt-0 sm:mt-4 md:mt-6 grid grid-cols-3 gap-3 sm:gap-4">
+                        <div
+                            class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
+                            <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                                45<span class="text-secondary-400">K+</span>
                             </div>
-
-                            <div
-                                class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
-                                <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
-                                    30<span class="text-secondary-400">+</span>
-                                </div>
-                                <div class="mt-1 text-xs font-medium text-brand-200">
-                                    Industries
-                                </div>
-                            </div>
-
-                            <div
-                                class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
-                                <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
-                                    90<span class="text-secondary-400">%</span>
-                                </div>
-                                <div class="mt-1 text-xs font-medium text-brand-200">
-                                    Advanced Careers
-                                </div>
+                            <div class="mt-1 text-xs font-medium text-brand-200">
+                                Qualified
                             </div>
                         </div>
+
+                        <div
+                            class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
+                            <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                                30<span class="text-secondary-400">+</span>
+                            </div>
+                            <div class="mt-1 text-xs font-medium text-brand-200">
+                                Industries
+                            </div>
+                        </div>
+
+                        <div
+                            class="rounded-xl border border-white/10 bg-brand-900/50 p-4 text-center transition hover:border-secondary-400/40">
+                            <div class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                                90<span class="text-secondary-400">%</span>
+                            </div>
+                            <div class="mt-1 text-xs font-medium text-brand-200">
+                                Advanced Careers
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
             </div>
@@ -304,6 +310,7 @@
             {{-- Cards Grid --}}
             <div x-show="filteredCourses.length > 0" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
                 <template x-for="course in filteredCourses" :key="course.slug">
+                   
                     <article
                         class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-lg">
 
@@ -380,6 +387,7 @@
                         </div>
 
                     </article>
+                 
                 </template>
             </div>
 
@@ -404,7 +412,7 @@
 
         </div>
     </section>
-      {{--  Reviews --}}
+    {{--  Reviews --}}
     @include('frontend.pages.common-section.reviews')
     {{--  FINAL CTA --}}
     @include('frontend.pages.common-section.cta')
