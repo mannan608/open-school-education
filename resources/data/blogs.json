@@ -1,239 +1,587 @@
+
 [
- {
-    "id": 1,  
-    "title": "Save up to $200 on Your Accredited Qualification This Month",
-      "slug": "save-200-accredited-qualification-rpl-offer",
-      "category": "Seasonal Offer",
-      "qualification_code": "CHC52021",
-      "reading_time_minutes": 3,
-      "sort_description": "Fast-track your skills assessment before the end-of-month intake closes across trade and community qualifications.",
-      "image": "/images/industry/automotive-retail-service.jpeg",
-      "author_name": "Md Abdul Mannan",
-      "author_image": "/images/industry/automotive-retail-service.jpeg",
-      "created_at":"12/10/2026",
-      "featured": false
+    {
+        "id": 1,
+        "title": "Diploma of Community Services Through RPL Without Going Back to Study",
+        "slug": "diploma-community-services-rpl-no-study",
+        "category": "Career Pathways",
+        "qualification_code": "CHC52021",
+        "reading_time_minutes": 5,
+        "sort_description": "Discover how experienced community services workers can have their existing skills assessed through Recognition of Prior Learning.",
+        "image": "/images/blogs/automotive-retail-service.jpeg",
+        "author_name": "Alex Morgan",
+        "author_image": "/profile.png",
+        "created_at": "2026-11-12",
+        "featured": true,
+        "tags": [
+            "Recognition of Prior Learning",
+            "Community Services",
+            "CHC52021",
+            "Career Development"
+        ],
+        "content": [
+            {
+                "id": "introduction",
+                "type": "section",
+                "heading": "Introduction to Community Services RPL",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Community services professionals build valuable skills through supporting individuals, families and communities. Their day-to-day work may involve communication, advocacy, referrals, case coordination and practical support."
+                    },
+                    {
+                        "type": "paragraph",
+                        "text": "Recognition of Prior Learning (RPL) provides a formal way to assess whether skills and knowledge gained through work, training and life experience meet the requirements of a qualification."
+                    },
+                    {
+                        "type": "image",
+                        "src": "/images/blogs/community-services-work.jpg",
+                        "alt": "Community services professional speaking with a client",
+                        "caption": "Practical workplace experience can form part of an RPL assessment."
+                    }
+                ]
+            },
+            {
+                "id": "what-is-chc52021",
+                "type": "section",
+                "heading": "What Is the CHC52021 Diploma?",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "The CHC52021 Diploma of Community Services is a vocational qualification for people working in community services roles. The qualification covers knowledge and practical capabilities relevant to supporting people and coordinating services."
+                    },
+                    {
+                        "type": "heading",
+                        "level": 3,
+                        "text": "Skills That May Be Relevant"
+                    },
+                    {
+                        "type": "list",
+                        "style": "bullet",
+                        "items": [
+                            "Client communication and support planning.",
+                            "Maintaining accurate case notes and records.",
+                            "Working with referral pathways and community networks.",
+                            "Understanding professional boundaries and confidentiality.",
+                            "Contributing to safe and inclusive service delivery."
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "evidence-to-prepare",
+                "type": "section",
+                "heading": "Evidence You May Need to Prepare",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "An assessor needs enough relevant, authentic and current evidence to understand how your experience aligns with the qualification requirements. The exact evidence will depend on your background and the assessment process."
+                    },
+                    {
+                        "type": "heading",
+                        "level": 3,
+                        "text": "Examples of Supporting Evidence"
+                    },
+                    {
+                        "type": "list",
+                        "style": "number",
+                        "items": [
+                            "A current resume outlining relevant roles and responsibilities.",
+                            "Employer or supervisor references describing your duties.",
+                            "De-identified examples of case notes or support plans, where permitted.",
+                            "Records of relevant workplace training and professional development.",
+                            "Other work samples requested by the assessor."
+                        ]
+                    },
+                    {
+                        "type": "callout",
+                        "style": "warning",
+                        "title": "Protect Client Privacy",
+                        "text": "Never submit identifiable client information without proper authorisation. Follow workplace privacy policies and assessor instructions when preparing evidence."
+                    }
+                ]
+            },
+            {
+                "id": "assessment-process",
+                "type": "section",
+                "heading": "How the RPL Assessment Process Works",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "The assessment process usually begins with a discussion about your experience and the qualification you are seeking. You may then be asked to provide evidence, answer questions or demonstrate particular skills."
+                    },
+                    {
+                        "type": "list",
+                        "style": "number",
+                        "items": [
+                            "Discuss your work history and qualification goals.",
+                            "Review the qualification requirements with the provider.",
+                            "Collect and submit relevant evidence.",
+                            "Respond to assessor questions or requests for further evidence.",
+                            "Complete any additional assessment activities required.",
+                            "Receive an assessment outcome and information about any remaining learning needs."
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "final-thoughts",
+                "type": "section",
+                "heading": "Final Thoughts",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Your experience in community services may provide a useful foundation for an RPL assessment. Taking time to organise your work history and supporting evidence can make the process clearer."
+                    },
+                    {
+                        "type": "quote",
+                        "text": "Good evidence tells the story of what you know, what you can do and how you apply your skills at work."
+                    },
+                    {
+                        "type": "callout",
+                        "style": "success",
+                        "title": "Explore Your Options",
+                        "text": "Speak with an appropriately qualified training provider to understand the requirements, costs and assessment steps for your chosen qualification."
+                    }
+                ]
+            }
+        ],
+        "related_blogs": [
+            {
+                "title": "How to Prepare Evidence for an RPL Assessment",
+                "slug": "prepare-evidence-rpl-assessment",
+                "image": "/images/blogs/rpl-evidence.jpg"
+            },
+            {
+                "title": "Choosing a Qualification That Matches Your Experience",
+                "slug": "choose-qualification-matches-experience",
+                "image": "/images/blogs/choose-qualification.jpg"
+            }
+        ]
     },
     {
-      "id": 2,
-      "title": "Diploma of Community Services Through RPL Without Going Back to Study",
-      "slug": "diploma-community-services-rpl-no-study",
-      "category": "Career Pathways",
-      "qualification_code": "CHC52021",
-      "reading_time_minutes": 4,
-      "sort_description": "Learn what workplace evidence, case notes, and supervisor references are required for CHC52021 certification.",     
-      "image": "/images/industry/automotive-retail-service.jpeg",
-      "author_name": "Md Abdul Mannan",
-      "author_image": "/images/industry/automotive-retail-service.jpeg",
-      "created_at":"12/10/2026",
-      "featured": false,
-    "tags": [
-        "Recognition of Prior Learning",
-        "RPL Australia",
-        "Australian Qualifications",
-        "Career Development"
-    ],  
-    "content": [
-        {
-            "id": "introduction",
-            "type": "section",
-            "heading": "Introduction to RPL",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "Recognition of Prior Learning (RPL) is an assessment process that recognises the skills, knowledge and experience you have gained through previous work, training and life experience."
-                },
-                {
-                    "type": "paragraph",
-                    "text": "In Australia, RPL provides individuals with an opportunity to have their existing competencies assessed against nationally recognised qualification standards without unnecessarily repeating learning they already know."
-                },
-                {
-                    "type": "image",
-                    "src": "/images/blogs/rpl-introduction.jpg",
-                    "alt": "Professional discussing RPL qualifications",
-                    "caption": "RPL recognises existing workplace skills and knowledge."
-                }
-            ]
-        },
-        {
-            "id": "what-is-rpl",
-            "type": "section",
-            "heading": "What Is Recognition of Prior Learning?",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "RPL is a formal assessment pathway that evaluates whether your existing skills and knowledge meet the requirements of a particular Australian qualification."
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "How RPL Works"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "An assessor reviews your previous experience, supporting documents and practical competencies to determine whether you meet the required standards."
-                },
-                {
-                    "type": "list",
-                    "style": "bullet",
-                    "items": [
-                        "Previous employment and work experience.",
-                        "Industry training and professional development.",
-                        "Existing qualifications and certificates.",
-                        "Practical workplace skills and knowledge."
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "who-can-apply",
-            "type": "section",
-            "heading": "Who Can Apply for RPL?",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "RPL may be suitable for individuals who have developed relevant skills through employment, previous education, informal training or other practical experiences."
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Common Applicant Groups"
-                },
-                {
-                    "type": "list",
-                    "style": "number",
-                    "items": [
-                        "Experienced professionals without formal qualifications.",
-                        "Workers with overseas qualifications or training.",
-                        "Individuals seeking formal recognition of workplace skills.",
-                        "Professionals looking to upgrade their qualifications."
-                    ]
-                },
-                {
-                    "type": "callout",
-                    "style": "info",
-                    "title": "Important Note",
-                    "text": "Eligibility depends on the qualification requirements and evidence available. RPL does not guarantee a qualification."
-                }
-            ]
-        },
-        {
-            "id": "rpl-assessment-process",
-            "type": "section",
-            "heading": "Understanding the RPL Assessment Process",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "The RPL assessment process involves reviewing your skills and experience against the competency requirements of your chosen qualification."
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Step-by-Step Process"
-                },
-                {
-                    "type": "list",
-                    "style": "number",
-                    "items": [
-                        "Initial eligibility assessment.",
-                        "Selection of the appropriate qualification.",
-                        "Collection of supporting evidence.",
-                        "Assessment by a qualified assessor.",
-                        "Additional evidence or practical assessment if required.",
-                        "Assessment outcome and qualification issuance where all requirements are met."
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "required-documents",
-            "type": "section",
-            "heading": "Documents Required for RPL",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "Supporting evidence helps assessors verify your experience, knowledge and practical competencies."
-                },
-                {
-                    "type": "list",
-                    "style": "bullet",
-                    "items": [
-                        "Updated resume or CV.",
-                        "Employment reference letters.",
-                        "Previous qualifications and certificates.",
-                        "Work samples and project documents.",
-                        "Training records and professional development certificates.",
-                        "Other relevant supporting evidence."
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "benefits-of-rpl",
-            "type": "section",
-            "heading": "Benefits of Recognition of Prior Learning",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "RPL can help experienced individuals gain formal recognition for their existing competencies and support their professional development."
-                },
-                {
-                    "type": "list",
-                    "style": "bullet",
-                    "items": [
-                        "Recognition of existing skills and experience.",
-                        "Potentially reduced study time.",
-                        "Improved career opportunities.",
-                        "Formal recognition of industry competencies.",
-                        "Greater confidence in professional development."
-                    ]
-                },
-                {
-                    "type": "quote",
-                    "text": "Your experience has value. RPL provides a pathway to have your existing skills formally assessed and recognised."
-                }
-            ]
-        },
-        {
-            "id": "conclusion",
-            "type": "section",
-            "heading": "Final Thoughts",
-            "show_in_toc": true,
-            "content": [
-                {
-                    "type": "paragraph",
-                    "text": "Recognition of Prior Learning offers an alternative assessment pathway for individuals who already have relevant industry skills and experience."
-                },
-                {
-                    "type": "paragraph",
-                    "text": "Understanding the requirements, preparing appropriate evidence and choosing a suitable qualification can help make your RPL journey more effective."
-                },
-                {
-                    "type": "callout",
-                    "style": "success",
-                    "title": "Ready to Get Started?",
-                    "text": "Explore your RPL options and discover which qualification may match your professional experience."
-                }
-            ]
-        }
-    ],
-    "related_blogs": [
-        {
-            "title": "How to Choose the Right RPL Qualification",
-            "slug": "choose-right-rpl-qualification",
-            "image": "/images/blogs/related-1.jpg"
-        },
-        {
-            "title": "Top Benefits of RPL in Australia",
-            "slug": "benefits-of-rpl-australia",
-            "image": "/images/blogs/related-2.jpg"
-        }
-    ]
-}
-
+        "id": 2,
+        "title": "How to Prepare Evidence for an RPL Assessment",
+        "slug": "prepare-evidence-rpl-assessment",
+        "category": "RPL Guide",
+        "qualification_code": "GENERAL RPL",
+        "reading_time_minutes": 4,
+        "sort_description": "Use a practical checklist to organise work samples, references, training records and other evidence before an RPL assessment.",
+        "image": "/images/blogs/beauty-and-hairdressing.jpeg",
+        "author_name": "Jordan Lee",
+        "author_image": "/profile.png",
+        "created_at": "2026-11-08",
+        "featured": false,
+        "tags": [
+            "RPL Evidence",
+            "Assessment Preparation",
+            "Work Experience",
+            "RPL Australia"
+        ],
+        "content": [
+            {
+                "id": "why-evidence-matters",
+                "type": "section",
+                "heading": "Why Evidence Matters",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "RPL assessment relies on evidence that demonstrates your existing skills and knowledge. A clear collection of relevant documents can help an assessor understand the work you have performed and the responsibilities you have held."
+                    },
+                    {
+                        "type": "paragraph",
+                        "text": "Evidence requirements differ between qualifications and individual applicants. Always use the instructions supplied by your training provider or assessor."
+                    }
+                ]
+            },
+            {
+                "id": "types-of-evidence",
+                "type": "section",
+                "heading": "Common Types of Supporting Evidence",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "heading",
+                        "level": 3,
+                        "text": "Build a Balanced Evidence Portfolio"
+                    },
+                    {
+                        "type": "list",
+                        "style": "bullet",
+                        "items": [
+                            "Resume or employment history.",
+                            "Position descriptions and supervisor references.",
+                            "Work samples, project records or completed tasks.",
+                            "Relevant certificates and training records.",
+                            "Professional licences or industry memberships, where applicable.",
+                            "A short explanation of your role in each submitted work sample."
+                        ]
+                    },
+                    {
+                        "type": "image",
+                        "src": "/images/blogs/evidence-folder.jpg",
+                        "alt": "Organised folders containing work documents",
+                        "caption": "Organise evidence by job role, skill area or assessment requirement."
+                    }
+                ]
+            },
+            {
+                "id": "organise-documents",
+                "type": "section",
+                "heading": "How to Organise Your Documents",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Start by creating a folder for each relevant role or project. Give files clear names and add a brief note explaining what each item demonstrates."
+                    },
+                    {
+                        "type": "list",
+                        "style": "number",
+                        "items": [
+                            "Read the evidence checklist provided by your assessor.",
+                            "Group documents into relevant skill areas.",
+                            "Check that dates, names and details are consistent.",
+                            "Remove confidential information unless you have permission to share it.",
+                            "Keep a backup copy of your submitted documents."
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "common-mistakes",
+                "type": "section",
+                "heading": "Common Evidence Preparation Mistakes",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Submitting a large number of unrelated documents does not necessarily make an application stronger. Evidence should be relevant, genuine and connected to the skills being assessed."
+                    },
+                    {
+                        "type": "callout",
+                        "style": "info",
+                        "title": "Helpful Tip",
+                        "text": "Ask your assessor whether a document is suitable before spending time collecting or preparing additional material."
+                    }
+                ]
+            },
+            {
+                "id": "wrap-up",
+                "type": "section",
+                "heading": "A More Confident Start",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "A well-organised evidence portfolio can make it easier to explain your experience and respond to assessment questions. Focus on quality, relevance and accuracy rather than simply collecting as many files as possible."
+                    },
+                    {
+                        "type": "quote",
+                        "text": "The best evidence is clear, relevant and genuinely reflects the work you have done."
+                    }
+                ]
+            }
+        ],
+        "related_blogs": [
+            {
+                "title": "Diploma of Community Services Through RPL Without Going Back to Study",
+                "slug": "diploma-community-services-rpl-no-study",
+                "image": "/images/blogs/community-services-rpl.jpg"
+            },
+            {
+                "title": "Choosing a Qualification That Matches Your Experience",
+                "slug": "choose-qualification-matches-experience",
+                "image": "/images/blogs/choose-qualification.jpg"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Choosing a Qualification That Matches Your Experience",
+        "slug": "choose-qualification-matches-experience",
+        "category": "Career Pathways",
+        "qualification_code": "QUALIFICATION GUIDE",
+        "reading_time_minutes": 5,
+        "sort_description": "Learn how to compare your job responsibilities, skills and career goals with the requirements of a suitable vocational qualification.",
+        "image": "/images/blogs/building-and-construction-trades.jpeg",
+        "author_name": "Taylor Bennett",
+        "author_image": "/profile.png",
+        "created_at": "2026-10-29",
+        "featured": false,
+        "tags": [
+            "Career Planning",
+            "Qualification Selection",
+            "RPL",
+            "Skills Recognition"
+        ],
+        "content": [
+            {
+                "id": "start-with-experience",
+                "type": "section",
+                "heading": "Start With Your Work Experience",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Choosing a qualification is easier when you begin with the work you have actually performed. Consider your regular duties, the level of responsibility you hold and the skills you use in different situations."
+                    },
+                    {
+                        "type": "paragraph",
+                        "text": "Job titles can be useful, but they do not always describe the full range of your responsibilities. Focus on practical tasks and outcomes when reviewing possible qualification pathways."
+                    }
+                ]
+            },
+            {
+                "id": "compare-requirements",
+                "type": "section",
+                "heading": "Compare Your Skills With Qualification Requirements",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "heading",
+                        "level": 3,
+                        "text": "Questions to Ask"
+                    },
+                    {
+                        "type": "list",
+                        "style": "bullet",
+                        "items": [
+                            "Does the qualification relate to your current or previous work?",
+                            "Have you performed tasks connected to its core competencies?",
+                            "Can you provide evidence of your skills and knowledge?",
+                            "Are there particular licences, placements or practical requirements?",
+                            "Does the qualification support your longer-term career plans?"
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "understand-pathways",
+                "type": "section",
+                "heading": "Understand Available Pathways",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Depending on your circumstances, you may consider a full training program, a recognition assessment or a combination of assessment and further learning. The right pathway depends on your existing competencies and the qualification requirements."
+                    },
+                    {
+                        "type": "callout",
+                        "style": "warning",
+                        "title": "Avoid Assumptions",
+                        "text": "Having experience in an industry does not automatically mean you meet every requirement of a particular qualification. An appropriate assessment is needed to determine your outcome."
+                    }
+                ]
+            },
+            {
+                "id": "speak-to-provider",
+                "type": "section",
+                "heading": "Speak With an Appropriate Training Provider",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Before making a decision, ask the provider about qualification details, entry requirements, assessment methods, fees, expected timeframes and any additional evidence you may need."
+                    },
+                    {
+                        "type": "list",
+                        "style": "number",
+                        "items": [
+                            "Confirm the qualification code and current status.",
+                            "Discuss your work history and career goals.",
+                            "Request an explanation of the assessment process.",
+                            "Ask about fees, refunds and possible additional costs.",
+                            "Make sure you understand what happens if further learning is required."
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "conclusion",
+                "type": "section",
+                "heading": "Make an Informed Choice",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "A suitable qualification should reflect your demonstrated skills and align with your goals. Taking time to compare requirements and ask clear questions can help you choose a realistic pathway."
+                    },
+                    {
+                        "type": "quote",
+                        "text": "Choose a qualification based on your skills, evidence and goals—not just its title."
+                    }
+                ]
+            }
+        ],
+        "related_blogs": [
+            {
+                "title": "How to Prepare Evidence for an RPL Assessment",
+                "slug": "prepare-evidence-rpl-assessment",
+                "image": "/images/blogs/rpl-evidence.jpg"
+            },
+            {
+                "title": "Understanding the RPL Assessment Process",
+                "slug": "understanding-rpl-assessment-process",
+                "image": "/images/blogs/rpl-process.jpg"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Understanding the RPL Assessment Process",
+        "slug": "understanding-rpl-assessment-process",
+        "category": "RPL Guide",
+        "qualification_code": "GENERAL RPL",
+        "reading_time_minutes": 4,
+        "sort_description": "Follow the typical stages of an RPL assessment, from an initial discussion to evidence review and the final assessment outcome.",
+        "image": "/images/blogs/retail-services.jpeg",
+        "author_name": "Casey Williams",
+        "author_image": "/profile.png",
+        "created_at": "2026-10-18",
+        "featured": false,
+        "tags": [
+            "RPL Process",
+            "Assessment",
+            "Australian Qualifications",
+            "Career Development"
+        ],
+        "content": [
+            {
+                "id": "rpl-overview",
+                "type": "section",
+                "heading": "An Overview of Recognition of Prior Learning",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Recognition of Prior Learning is an assessment pathway that considers skills and knowledge gained through work, previous study, training and other relevant experience."
+                    },
+                    {
+                        "type": "paragraph",
+                        "text": "The process is designed to assess existing competence against the requirements of a particular qualification. It is not simply an application based on years of experience."
+                    }
+                ]
+            },
+            {
+                "id": "initial-discussion",
+                "type": "section",
+                "heading": "Stage One: Initial Discussion",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "An initial discussion helps identify your work background, the qualification you are interested in and whether an RPL pathway may be appropriate."
+                    },
+                    {
+                        "type": "list",
+                        "style": "bullet",
+                        "items": [
+                            "Describe your current and previous roles.",
+                            "Explain the tasks you perform regularly.",
+                            "Discuss relevant training and qualifications.",
+                            "Ask about the provider's assessment requirements."
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "evidence-review",
+                "type": "section",
+                "heading": "Stage Two: Evidence Collection and Review",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "You may be asked to provide documents and work samples that demonstrate your skills. The assessor reviews the material and may ask questions to clarify your experience."
+                    },
+                    {
+                        "type": "image",
+                        "src": "/images/blogs/assessor-review.jpg",
+                        "alt": "Assessor reviewing a portfolio of documents",
+                        "caption": "Evidence is reviewed against the relevant qualification requirements."
+                    }
+                ]
+            },
+            {
+                "id": "further-assessment",
+                "type": "section",
+                "heading": "Stage Three: Further Assessment if Needed",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "If the submitted evidence does not fully demonstrate a particular skill, the assessor may request additional information or another suitable assessment activity. This may include an interview, practical demonstration or further work samples."
+                    },
+                    {
+                        "type": "callout",
+                        "style": "info",
+                        "title": "Every Applicant Is Different",
+                        "text": "Assessment activities depend on the qualification, the evidence supplied and the assessor's judgement. Not every applicant will follow exactly the same steps."
+                    }
+                ]
+            },
+            {
+                "id": "outcome",
+                "type": "section",
+                "heading": "Stage Four: Assessment Outcome",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "After reviewing the evidence and any required assessment activities, the assessor determines whether the relevant requirements have been met. You should receive information about the outcome and any further steps."
+                    },
+                    {
+                        "type": "list",
+                        "style": "bullet",
+                        "items": [
+                            "Requirements demonstrated and outcome confirmed.",
+                            "Further evidence or assessment activities required.",
+                            "Additional training or learning recommended for unmet requirements."
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "final-checklist",
+                "type": "section",
+                "heading": "Prepare for Your Next Step",
+                "show_in_toc": true,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "text": "Understanding each stage can help you prepare realistic expectations and communicate effectively with your provider. Ask questions whenever you are unsure about evidence, assessment activities or fees."
+                    },
+                    {
+                        "type": "quote",
+                        "text": "A clear understanding of the process helps you prepare; your evidence and assessment determine the outcome."
+                    },
+                    {
+                        "type": "callout",
+                        "style": "success",
+                        "title": "Ready to Learn More?",
+                        "text": "Contact an appropriate training provider to discuss your experience and the assessment options available for your chosen qualification."
+                    }
+                ]
+            }
+        ],
+        "related_blogs": [
+            {
+                "title": "Diploma of Community Services Through RPL Without Going Back to Study",
+                "slug": "diploma-community-services-rpl-no-study",
+                "image": "/images/blogs/community-services-rpl.jpg"
+            },
+            {
+                "title": "How to Prepare Evidence for an RPL Assessment",
+                "slug": "prepare-evidence-rpl-assessment",
+                "image": "/images/blogs/rpl-evidence.jpg"
+            }
+        ]
+    }
 ]
